@@ -12,6 +12,7 @@ import '../data/dashboard_models.dart';
 import '../data/resume_link.dart';
 import '../data/resume_models.dart';
 import 'resume_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Waar je gebleven was": the banner that says where the reader is, first on
 /// the Start tab, in the look of the banner above the learning path.
@@ -100,13 +101,13 @@ class ResumeCardView extends StatelessWidget {
     // "Les 6 van 50 · Gerechtvaardigd door geloof" -> "Les 6 van 50".
     final line = chapter == null
         ? (item.subtitle?.split(' · ').first.trim() ?? '')
-        : 'Hoofdstuk ${chapter.chapter}';
+        : tr('dashboard.continue_study_card.hoofdstuk', {'chapter': chapter.chapter});
     final progress = item.kind == ResumeKind.study ? item.progress : null;
     void open() => onOpen(item.href);
 
     return Semantics(
       button: true,
-      label: ['Waar je gebleven was', title, line, 'Verder'].where((s) => s.isNotEmpty).join(', '),
+      label: [tr('dashboard.continue_study_card.waar-je-gebleven-was'), title, line, tr('dashboard.continue_study_card.verder')].where((s) => s.isNotEmpty).join(', '),
       excludeSemantics: true,
       onTap: open,
       child: Pressable(
@@ -121,7 +122,7 @@ class ResumeCardView extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
-                    'Waar je gebleven was',
+                    tr('dashboard.continue_study_card.waar-je-gebleven-was'),
                     style: AppTheme.meta.copyWith(
                       fontWeight: FontWeight.w600,
                       color: const Color(0xFFCCFBF1),
@@ -207,7 +208,7 @@ class _Verder extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
-            'Verder',
+            tr('dashboard.continue_study_card.verder'),
             style: AppTheme.buttonLabel.copyWith(color: StudyBannerSurface.fill),
           ),
           const SizedBox(width: 4),

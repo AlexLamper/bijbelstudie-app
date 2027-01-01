@@ -11,6 +11,7 @@ import '../data/music_tracks.dart';
 import '../domain/music_models.dart';
 import 'music_player_controller.dart';
 import 'music_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// The music menu: what is playing, stop / previous / play-pause / next /
 /// sleep timer, volume, the three playlists and the tracks of this one.
@@ -22,10 +23,10 @@ class _MusicMenuSheet extends ConsumerWidget {
   const _MusicMenuSheet();
 
   static String _status(MusicState state) {
-    if (state.paused) return 'Gepauzeerd';
+    if (state.paused) return tr('music.music_menu_sheet.gepauzeerd');
     final minutes = state.timerMinutes;
-    if (minutes != null) return 'Stopt na $minutes min';
-    return 'Speelt door';
+    if (minutes != null) return tr('music.music_menu_sheet.stopt-na-min', {'minutes': minutes});
+    return tr('music.music_menu_sheet.speelt-door');
   }
 
   @override
@@ -65,7 +66,7 @@ class _MusicMenuSheet extends ConsumerWidget {
                       child: Align(
                         alignment: Alignment.centerLeft,
                         child: _IconTap(
-                          semantics: 'Sluiten',
+                          semantics: tr('music.music_menu_sheet.sluiten'),
                           onTap: () => Navigator.of(context).pop(),
                           child: LucideIcon(
                             LucideIcons.chevronDown,
@@ -77,7 +78,7 @@ class _MusicMenuSheet extends ConsumerWidget {
                     ),
                     Expanded(
                       child: Text(
-                        'ACHTERGRONDMUZIEK',
+                        tr('music.music_menu_sheet.achtergrondmuziek'),
                         textAlign: TextAlign.center,
                         style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
                       ),
@@ -142,7 +143,7 @@ class _MusicMenuSheet extends ConsumerWidget {
                     if (state.offline) ...[
                       const SizedBox(height: 6),
                       Text(
-                        'Geen verbinding. Zonder internet speelt alleen dit nummer.',
+                        tr('music.music_menu_sheet.geen-verbinding-zonder-internet-speelt-alleen'),
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontFamily: AppTheme.sansFontName,
@@ -158,10 +159,10 @@ class _MusicMenuSheet extends ConsumerWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         _SideControl(
-                          semantics: 'Muziek stoppen',
+                          semantics: tr('music.music_menu_sheet.muziek-stoppen'),
                           icon: LucideIcon(MusicIcons.stop, size: 22, color: AppTheme.danger),
                           label: Text(
-                            'Stop',
+                            tr('music.music_menu_sheet.stop'),
                             style: label.copyWith(color: AppTheme.danger),
                           ),
                           onTap: () {
@@ -172,14 +173,14 @@ class _MusicMenuSheet extends ConsumerWidget {
                         ),
                         const SizedBox(width: 4),
                         _SkipButton(
-                          semantics: 'Vorige',
+                          semantics: tr('music.music_menu_sheet.vorige'),
                           icon: MusicIcons.skipBack,
                           onTap: controller.previous,
                         ),
                         const SizedBox(width: 8),
                         Semantics(
                           button: true,
-                          label: state.paused ? 'Afspelen' : 'Pauzeren',
+                          label: state.paused ? tr('music.music_menu_sheet.afspelen') : tr('music.music_menu_sheet.pauzeren'),
                           excludeSemantics: true,
                           child: PressDown(
                             depth: 6,
@@ -207,18 +208,18 @@ class _MusicMenuSheet extends ConsumerWidget {
                         ),
                         const SizedBox(width: 8),
                         _SkipButton(
-                          semantics: 'Volgende',
+                          semantics: tr('music.music_menu_sheet.volgende'),
                           icon: MusicIcons.skipForward,
                           onTap: controller.next,
                         ),
                         const SizedBox(width: 4),
                         _SideControl(
                           semantics: state.timerMinutes == null
-                              ? 'Slaaptimer: uit'
-                              : 'Slaaptimer: ${state.timerMinutes} minuten',
+                              ? tr('music.music_menu_sheet.slaaptimer-uit')
+                              : tr('music.music_menu_sheet.slaaptimer-minuten', {'timerMinutes': state.timerMinutes}),
                           icon: LucideIcon(LucideIcons.timer, size: 20, color: AppTheme.inkSoft),
                           label: Text(
-                            state.timerMinutes == null ? 'Timer' : '${state.timerMinutes} min',
+                            state.timerMinutes == null ? tr('music.music_menu_sheet.timer') : tr('music.music_menu_sheet.min', {'timerMinutes': state.timerMinutes}),
                             style: label,
                           ),
                           onTap: () {
@@ -245,7 +246,7 @@ class _MusicMenuSheet extends ConsumerWidget {
                             child: Slider(
                               value: state.volume,
                               semanticFormatterCallback: (v) =>
-                                  'Volume ${(v * 100).round()} procent',
+                                  tr('music.music_menu_sheet.volume-procent', {'v': (v * 100).round()}),
                               onChanged: controller.setVolume,
                             ),
                           ),
@@ -426,7 +427,7 @@ class _PlaylistChip extends StatelessWidget {
     return Semantics(
       button: true,
       selected: selected,
-      label: 'Lijst ${category.label}',
+      label: tr('music.music_menu_sheet.lijst', {'label': category.label}),
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
@@ -489,7 +490,7 @@ class _PlaylistRow extends StatelessWidget {
     return Semantics(
       button: true,
       selected: current,
-      label: '${track.title}, ${track.artist}${current ? ', speelt nu' : ''}',
+      label: '${track.title}, ${track.artist}${current ? tr('music.music_menu_sheet.speelt-nu') : ''}',
       excludeSemantics: true,
       child: InkWell(
         onTap: onTap,

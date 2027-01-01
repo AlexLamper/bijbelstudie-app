@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/theme/app_theme.dart';
 import '../data/verse_widget_sync.dart';
 import 'widget_tutorial_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// The home-screen widget as Flutter draws it: the daily verse card's look
 /// (`daily_verse_card.dart`) - the day's photo, a flat dark layer plus a
@@ -54,9 +55,9 @@ class VerseWidgetCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const Text(
-                  'TEKST VAN DE DAG',
-                  style: TextStyle(
+                Text(
+                  tr('widget.widget_setup.tekst-van-de-dag'),
+                  style: const TextStyle(
                     fontFamily: 'Inter',
                     fontSize: 9.5,
                     fontWeight: FontWeight.w700,
@@ -107,19 +108,19 @@ class VerseWidgetCard extends StatelessWidget {
 class WidgetPhonePreview extends StatelessWidget {
   const WidgetPhonePreview({super.key});
 
-  static const _apps = [
-    ('Agenda', Icons.calendar_today_rounded, [Color(0xFFFFFFFF), Color(0xFFFFFFFF)], Color(0xFFE5484D)),
-    ('Mail', Icons.mail_rounded, [Color(0xFF5AA9F6), Color(0xFF2F7CF0)], Colors.white),
-    ('Kaarten', Icons.place_rounded, [Color(0xFF7FD17A), Color(0xFF3FAE5A)], Colors.white),
-    ('Weer', Icons.wb_sunny_rounded, [Color(0xFF5FB3F7), Color(0xFF2D6FD8)], Colors.white),
-    ('Notities', Icons.notes_rounded, [Color(0xFFFFF6C8), Color(0xFFFDE68A)], Color(0xFFA16207)),
-    ('Muziek', Icons.music_note_rounded, [Color(0xFFFB7185), Color(0xFFE11D48)], Colors.white),
-    ('Camera', Icons.photo_camera_rounded, [Color(0xFFD1D5DB), Color(0xFF9CA3AF)], Color(0xFF1F2937)),
-    ('BijbelStudie', null, [Color(0xFF152229), Color(0xFF152229)], Colors.white),
-    ('Klok', Icons.schedule_rounded, [Color(0xFF111111), Color(0xFF111111)], Colors.white),
-    ('Rekenmachine', Icons.calculate_rounded, [Color(0xFF4B5563), Color(0xFF1F2937)], Colors.white),
-    ('Foto\'s', Icons.local_florist_rounded, [Color(0xFFFFFFFF), Color(0xFFFFFFFF)], Color(0xFFF59E0B)),
-    ('Instellingen', Icons.settings_rounded, [Color(0xFF9CA3AF), Color(0xFF6B7280)], Colors.white),
+  static final _apps = [
+    (tr('widget.widget_setup.agenda'), Icons.calendar_today_rounded, const [Color(0xFFFFFFFF), Color(0xFFFFFFFF)], const Color(0xFFE5484D)),
+    (tr('widget.widget_setup.mail'), Icons.mail_rounded, const [Color(0xFF5AA9F6), Color(0xFF2F7CF0)], Colors.white),
+    (tr('widget.widget_setup.kaarten'), Icons.place_rounded, const [Color(0xFF7FD17A), Color(0xFF3FAE5A)], Colors.white),
+    (tr('widget.widget_setup.weer'), Icons.wb_sunny_rounded, const [Color(0xFF5FB3F7), Color(0xFF2D6FD8)], Colors.white),
+    (tr('widget.widget_setup.notities'), Icons.notes_rounded, const [Color(0xFFFFF6C8), Color(0xFFFDE68A)], const Color(0xFFA16207)),
+    (tr('widget.widget_setup.muziek'), Icons.music_note_rounded, const [Color(0xFFFB7185), Color(0xFFE11D48)], Colors.white),
+    (tr('widget.widget_setup.camera'), Icons.photo_camera_rounded, const [Color(0xFFD1D5DB), Color(0xFF9CA3AF)], const Color(0xFF1F2937)),
+    (tr('widget.widget_setup.bijbelstudie'), null, const [Color(0xFF152229), Color(0xFF152229)], Colors.white),
+    (tr('widget.widget_setup.klok'), Icons.schedule_rounded, const [Color(0xFF111111), Color(0xFF111111)], Colors.white),
+    (tr('widget.widget_setup.rekenmachine'), Icons.calculate_rounded, const [Color(0xFF4B5563), Color(0xFF1F2937)], Colors.white),
+    (tr('widget.widget_setup.foto-s'), Icons.local_florist_rounded, const [Color(0xFFFFFFFF), Color(0xFFFFFFFF)], const Color(0xFFF59E0B)),
+    (tr('widget.widget_setup.instellingen'), Icons.settings_rounded, const [Color(0xFF9CA3AF), Color(0xFF6B7280)], Colors.white),
   ];
 
   @override
@@ -202,7 +203,7 @@ class WidgetPhonePreview extends StatelessWidget {
                           ],
                         ),
                       ),
-                      const Positioned(
+                      Positioned(
                         top: 50,
                         left: 17,
                         right: 17,
@@ -215,17 +216,17 @@ class WidgetPhonePreview extends StatelessWidget {
                             height: 158,
                             child: VerseWidgetCard(
                               photoAsset: 'assets/images/daytext/120.jpg',
-                              reference: 'Psalmen 119:105 SV',
-                              text: 'Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.',
+                              reference: tr('widget.widget_setup.psalmen-119-105-sv'),
+                              text: tr('widget.widget_setup.uw-woord-is-een-lamp-voor'),
                             ),
                           ),
                         ),
                       ),
-                      const Positioned(
+                      Positioned(
                         top: 171,
                         left: 0,
                         right: 0,
-                        child: Text('BijbelStudie', textAlign: TextAlign.center, style: label),
+                        child: Text(tr('widget.widget_setup.bijbelstudie'), textAlign: TextAlign.center, style: label),
                       ),
                       Positioned(
                         top: 196,

@@ -1,5 +1,6 @@
 import '../../studies/data/enrollment_models.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// Everything one lesson needs, exactly as `GET /studies/:id/lessons/:day`
 /// sends it.
@@ -705,9 +706,9 @@ enum QuizUnavailableReason {
 
   String get message => switch (this) {
     QuizUnavailableReason.unavailable =>
-      'De quizvragen zijn nu even niet op te halen. Je kunt de les gewoon afronden.',
+      tr('study.lesson_models.de-quizvragen-zijn-nu-even-niet'),
     _ =>
-      'Voor dit bijbelgedeelte zijn nog geen vragen beschikbaar. Rond de les af om verder te gaan.',
+      tr('study.lesson_models.voor-dit-bijbelgedeelte-zijn-nog-geen'),
   };
 }
 
@@ -757,24 +758,24 @@ class LessonQuiz {
 
 /// How well the reader did, in the words the website uses.
 String quizScoreLabel(int score, int total) {
-  if (total <= 0) return 'Geen vragen';
+  if (total <= 0) return tr('study.lesson_models.geen-vragen');
   final ratio = score / total;
-  if (ratio >= 1) return 'Alles goed';
-  if (ratio >= 0.8) return 'Sterk gedaan';
-  if (ratio >= 0.6) return 'Goed bezig';
-  if (ratio >= 0.4) return 'Op de helft';
-  return 'Nog even teruglezen';
+  if (ratio >= 1) return tr('study.lesson_models.alles-goed');
+  if (ratio >= 0.8) return tr('study.lesson_models.sterk-gedaan');
+  if (ratio >= 0.6) return tr('study.lesson_models.goed-bezig');
+  if (ratio >= 0.4) return tr('study.lesson_models.op-de-helft');
+  return tr('study.lesson_models.nog-even-teruglezen');
 }
 
 /// `45 min`, or `1,5 uur` once a study runs long. Mirrors the website's
 /// `formatStudyMinutes` so the same study never quotes two different lengths.
 String formatStudyMinutes(int minutes) {
-  if (minutes < 90) return '$minutes min';
+  if (minutes < 90) return tr('study.lesson_models.min', {'minutes': minutes});
   final halves = (minutes / 30).round() / 2;
   final text = halves == halves.roundToDouble()
       ? halves.round().toString()
       : localDecimal(halves.toStringAsFixed(1));
-  return '$text uur';
+  return tr('study.lesson_models.uur', {'text': text});
 }
 
 DateTime? _date(Object? value) {

@@ -10,6 +10,7 @@ import '../../profile/present/profile_provider.dart';
 import '../../profile/present/profile_screen.dart' show ProfileSectionHeading;
 import '../data/referral_repository.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 String _day(DateTime date) => dayMonth(date);
 
@@ -32,7 +33,7 @@ class InviteSection extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 22),
-        const ProfileSectionHeading('Nodig een vriend uit'),
+        ProfileSectionHeading(tr('referral.invite_section.nodig-een-vriend-uit')),
         const SizedBox(height: 10),
         _InviteCard(overview: overview),
       ],
@@ -68,7 +69,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
     } on Exception {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Delen is niet gelukt.')),
+          SnackBar(content: Text(tr('referral.invite_section.delen-is-niet-gelukt'))),
         );
       }
     }
@@ -78,7 +79,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
     await Clipboard.setData(ClipboardData(text: widget.overview.url));
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Link gekopieerd')),
+        SnackBar(content: Text(tr('referral.invite_section.link-gekopieerd'))),
       );
     }
   }
@@ -122,13 +123,10 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
           // friend's week is promised.
           _HighlightWeek(
             overview.youEarn
-                ? 'Maakt een vriend via jouw link een account, dan krijgen jullie '
-                      'allebei een week Pro.'
+                ? tr('referral.invite_section.maakt-een-vriend-via-jouw-link')
                 : isPro
-                ? 'Geef een vriend een week Pro cadeau. Maakt die via jouw link een '
-                      'account, dan gaat de week meteen in.'
-                : 'Maakt een vriend via jouw link een account, dan krijgt die meteen '
-                      'een week Pro.',
+                ? tr('referral.invite_section.geef-een-vriend-een-week-pro')
+                : tr('referral.invite_section.maakt-een-vriend-via-jouw-link-2'),
             style: AppTheme.bodyMuted.copyWith(
               fontSize: 14.5,
               height: 1.5,
@@ -138,7 +136,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
           const SizedBox(height: 12),
           Builder(
             builder: (buttonContext) => SiteButton(
-              label: 'Deel je link',
+              label: tr('referral.invite_section.deel-je-link'),
               icon: Icons.ios_share,
               onPressed: () => _share(buttonContext),
             ),
@@ -165,7 +163,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
                 ),
                 IconButton(
                   icon: const Icon(Icons.copy, size: 18),
-                  tooltip: 'Kopieer link',
+                  tooltip: tr('referral.invite_section.kopieer-link'),
                   color: AppTheme.teal,
                   onPressed: _copy,
                 ),
@@ -178,17 +176,17 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
               Text(
                 // No "al aan de slag" count any more: the inviter's week now
                 // lands at signup, so `active` no longer means activity.
-                '${overview.joined} ${overview.joined == 1 ? 'vriend' : 'vrienden'} via jouw link',
+                tr('referral.invite_section.via-jouw-link', {'joined': overview.joined, 'vrienden': overview.joined == 1 ? tr('referral.invite_section.vriend') : tr('referral.invite_section.vrienden')}),
                 style: AppTheme.caption,
               ),
             if (overview.youEarn && overview.proUntil != null)
-              Text('Je hebt Pro tot ${_day(overview.proUntil!)}.', style: AppTheme.caption),
+              Text(tr('referral.invite_section.je-hebt-pro-tot', {'proUntil': _day(overview.proUntil!)}), style: AppTheme.caption),
           ],
           if (overview.canClaim) ...[
             const SizedBox(height: 14),
             const RuleLine(),
             const SizedBox(height: 12),
-            Text('Heb je zelf een uitnodigingscode?', style: AppTheme.bodyStrong),
+            Text(tr('referral.invite_section.heb-je-zelf-een-uitnodigingscode'), style: AppTheme.bodyStrong),
             const SizedBox(height: 8),
             Row(
               children: [
@@ -198,8 +196,8 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
                     textCapitalization: TextCapitalization.characters,
                     autocorrect: false,
                     enableSuggestions: false,
-                    decoration: const InputDecoration(
-                      hintText: 'ABCD 2345',
+                    decoration: InputDecoration(
+                      hintText: tr('referral.invite_section.abcd-2345'),
                       isDense: true,
                     ),
                     onSubmitted: (_) => _claim(),
@@ -207,7 +205,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
                 ),
                 const SizedBox(width: 10),
                 SiteButton(
-                  label: 'Gebruiken',
+                  label: tr('referral.invite_section.gebruiken'),
                   height: 44,
                   expand: false,
                   loading: _claiming,
@@ -220,7 +218,7 @@ class _InviteCardState extends ConsumerState<_InviteCard> {
             const SizedBox(height: 8),
             Text(
               _outcome!.ok && _outcome!.proUntil != null
-                  ? 'Je week Pro is gestart, tot ${_day(_outcome!.proUntil!)}.'
+                  ? tr('referral.invite_section.je-week-pro-is-gestart-tot', {'proUntil': _day(_outcome!.proUntil!)})
                   : _outcome!.message,
               style: AppTheme.caption.copyWith(
                 color: _outcome!.ok ? AppTheme.teal : AppTheme.inkMuted,
@@ -241,7 +239,7 @@ class _HighlightWeek extends StatelessWidget {
   final String text;
   final TextStyle style;
 
-  static const _phrase = 'een week Pro';
+  static final _phrase = tr('referral.invite_section.een-week-pro');
 
   @override
   Widget build(BuildContext context) {

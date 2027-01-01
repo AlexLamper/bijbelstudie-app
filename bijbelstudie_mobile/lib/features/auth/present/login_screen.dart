@@ -21,6 +21,7 @@ import 'widgets/auth_ui.dart';
 import 'widgets/google_logo_icon.dart';
 import 'widgets/google_sign_in_button.dart';
 import 'widgets/user_data_info_link.dart';
+import '../../../i18n/i18n.dart';
 
 /// Where a signed-out reader starts: the logo, a living drawing and the ways
 /// in. Apple and Google create an account or log in; "Doorgaan met e-mail"
@@ -171,7 +172,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                             child: Column(
                               children: [
                                 Text(
-                                  'Begrijp wat je leest',
+                                  tr('auth.login_screen.begrijp-wat-je-leest'),
                                   textAlign: TextAlign.center,
                                   style: AppTheme.h1.copyWith(
                                     fontSize: 28,
@@ -183,7 +184,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                 ConstrainedBox(
                                   constraints: const BoxConstraints(maxWidth: 290),
                                   child: Text(
-                                    'Elke dag een korte les bij de Bijbel, stap voor stap.',
+                                    tr('auth.login_screen.elke-dag-een-korte-les-bij'),
                                     textAlign: TextAlign.center,
                                     style: AppTheme.body.copyWith(
                                       fontSize: 16,
@@ -201,7 +202,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                               children: [
                                 if (isAppleSignInAvailable) ...[
                                   AppleButton(
-                                    label: 'Doorgaan met Apple',
+                                    label: tr('auth.login_screen.doorgaan-met-apple'),
                                     onPressed: isLoading ? null : _loginWithApple,
                                   ),
                                   const SizedBox(height: 12),
@@ -216,7 +217,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                     )
                                   else
                                     AppButton(
-                                      label: 'Doorgaan met Google',
+                                      label: tr('auth.login_screen.doorgaan-met-google'),
                                       kind: AppButtonKind.secondary,
                                       size: AppButtonSize.large,
                                       leadingWidget: const GoogleLogoIcon(size: 19),
@@ -225,7 +226,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                   const SizedBox(height: 12),
                                 ],
                                 AppButton(
-                                  label: 'Doorgaan met e-mail',
+                                  label: tr('auth.login_screen.doorgaan-met-e-mail'),
                                   kind: AppButtonKind.secondary,
                                   size: AppButtonSize.large,
                                   leadingWidget: LucideIcon(
@@ -240,12 +241,12 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                   TextSpan(
                                     style: mutedStyle,
                                     children: [
-                                      const TextSpan(
-                                        text: 'Door verder te gaan ga je akkoord met de ',
+                                      TextSpan(
+                                        text: tr('auth.login_screen.door-verder-te-gaan-ga-je'),
                                       ),
-                                      link('voorwaarden', AppConfig.termsOfServiceUrl),
-                                      const TextSpan(text: ' en het '),
-                                      link('privacybeleid', AppConfig.privacyPolicyUrl),
+                                      link(tr('auth.login_screen.voorwaarden'), AppConfig.termsOfServiceUrl),
+                                      TextSpan(text: tr('auth.login_screen.en-het')),
+                                      link(tr('auth.login_screen.privacybeleid'), AppConfig.privacyPolicyUrl),
                                       const TextSpan(text: '.'),
                                     ],
                                   ),
@@ -262,9 +263,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                                         color: AppTheme.inkSoft,
                                       ),
                                       children: [
-                                        const TextSpan(text: 'Heb je al een account? '),
+                                        TextSpan(text: tr('auth.login_screen.heb-je-al-een-account')),
                                         TextSpan(
-                                          text: 'Log dan in',
+                                          text: tr('auth.login_screen.log-dan-in'),
                                           style: TextStyle(
                                             fontWeight: FontWeight.w700,
                                             color: AppTheme.tealStrong,
@@ -339,7 +340,7 @@ class _ExpiredNotice extends StatelessWidget {
           children: [
             Expanded(
               child: Text(
-                'Je sessie is verlopen. Log opnieuw in.',
+                tr('auth.login_screen.je-sessie-is-verlopen-log-opnieuw'),
                 style: AppTheme.meta.copyWith(
                   color: Colors.white,
                   fontWeight: FontWeight.w600,
@@ -347,7 +348,7 @@ class _ExpiredNotice extends StatelessWidget {
               ),
             ),
             IconButton(
-              tooltip: 'Melding sluiten',
+              tooltip: tr('auth.login_screen.melding-sluiten'),
               onPressed: onClose,
               icon: const LucideIcon(LucideIcons.x, size: 18, color: Colors.white),
             ),
@@ -403,15 +404,15 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
     AppTheme.dependOn(context);
     final isLoading = ref.watch(authControllerProvider).isLoading;
     return AuthPage(
-      title: 'Inloggen',
+      title: tr('auth.login_screen.inloggen'),
       sub: widget.sessionExpired
-          ? 'Je sessie is verlopen. Log opnieuw in.'
-          : 'Welkom terug. Ga verder waar je gebleven was.',
+          ? tr('auth.login_screen.je-sessie-is-verlopen-log-opnieuw')
+          : tr('auth.login_screen.welkom-terug-ga-verder-waar-je'),
       onBack: () => Navigator.of(context).maybePop(),
       footer: [
         AuthSwitch(
-          question: 'Nog geen account?',
-          action: 'Registreren',
+          question: tr('auth.login_screen.nog-geen-account'),
+          action: tr('auth.login_screen.registreren'),
           onTap: () => Navigator.of(context).pop(true),
         ),
         buildUserDataInfoLink(context),
@@ -420,15 +421,15 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
         const Center(child: LivingDrawing('house', size: 84)),
         const SizedBox(height: 8),
         AuthField(
-          label: 'E-mail',
-          hint: 'jij@voorbeeld.nl',
+          label: tr('auth.login_screen.e-mail'),
+          hint: tr('auth.login_screen.jij-voorbeeld-nl'),
           controller: _email,
           keyboardType: TextInputType.emailAddress,
           autofill: AutofillHints.email,
         ),
         const SizedBox(height: 14),
         AuthField(
-          label: 'Wachtwoord',
+          label: tr('auth.login_screen.wachtwoord'),
           hint: '••••••••',
           controller: _password,
           password: true,
@@ -446,7 +447,7 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
                     ForgotPasswordScreen(email: _email.text.trim()),
                   ),
             child: Text(
-              'Wachtwoord vergeten?',
+              tr('auth.login_screen.wachtwoord-vergeten'),
               style: AppTheme.meta.copyWith(
                 fontSize: 13.5,
                 fontWeight: FontWeight.w700,
@@ -461,7 +462,7 @@ class _EmailLoginScreenState extends ConsumerState<_EmailLoginScreen> {
         ],
         SizedBox(height: _error == null ? 4 : 14),
         AppButton(
-          label: 'Inloggen',
+          label: tr('auth.login_screen.inloggen'),
           size: AppButtonSize.large,
           loading: isLoading,
           onPressed: isLoading ? null : _login,

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/skeleton.dart';
 import '../data/context_repository.dart';
+import '../../../i18n/i18n.dart';
 
 /// A Wikimedia photograph, asked for at a given pixel width.
 ///
@@ -135,7 +136,7 @@ class _GeoImageLightboxState extends State<_GeoImageLightbox> {
                   child: IconButton(
                     icon: const Icon(Icons.close),
                     color: Colors.white,
-                    tooltip: 'Sluiten',
+                    tooltip: tr('study.geo_image_view.sluiten'),
                     onPressed: () => Navigator.of(context).pop(),
                   ),
                 ),

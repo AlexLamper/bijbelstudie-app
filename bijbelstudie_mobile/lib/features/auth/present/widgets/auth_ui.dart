@@ -5,6 +5,7 @@ import '../../../../core/ui/lucide_icon.dart';
 import '../../../../core/ui/press_down.dart';
 import '../../../../core/ui/pressable.dart';
 import '../../../onboarding/present/onboarding_ui.dart';
+import '../../../../i18n/i18n.dart';
 
 /// Opens a sign-in form as a page of its own.
 Future<T?> openAuthPage<T>(BuildContext context, Widget page) =>
@@ -42,7 +43,7 @@ class AuthPage extends StatelessWidget {
               child: Align(
                 alignment: Alignment.centerLeft,
                 child: IconButton(
-                  tooltip: 'Terug',
+                  tooltip: tr('auth.widgets.auth_ui.terug'),
                   padding: EdgeInsets.zero,
                   constraints: const BoxConstraints.tightFor(
                     width: 44,
@@ -227,8 +228,8 @@ class _AuthFieldState extends State<AuthField> {
                       height: 40,
                     ),
                     tooltip: _shown
-                        ? 'Wachtwoord verbergen'
-                        : 'Wachtwoord tonen',
+                        ? tr('auth.widgets.auth_ui.wachtwoord-verbergen')
+                        : tr('auth.widgets.auth_ui.wachtwoord-tonen'),
                     onPressed: () => setState(() => _shown = !_shown),
                     icon: LucideIcon(
                       _shown ? LucideIcons.eyeOff : LucideIcons.eye,

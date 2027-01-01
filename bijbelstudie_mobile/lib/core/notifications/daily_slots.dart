@@ -1,5 +1,6 @@
 import 'notification_schedule.dart';
 import 'notification_service.dart' show QuietHours, RenderedVariant;
+import '../../i18n/i18n.dart';
 
 /// The owner's rule: never more than this many notifications on one calendar
 /// day, whatever their type - the day's text, and at most one in the evening.
@@ -23,14 +24,14 @@ String shortenLine(String text, int max) {
 /// The day's text, plain: the same verse as on Start. Without a verse (never
 /// fetched, offline) it says that the text is there and leaves the words out.
 RenderedVariant dayTextLine(ScheduleVerse? verse) => verse == null
-    ? const RenderedVariant(
+    ? RenderedVariant(
         variantId: 'dt0',
-        title: 'Tekst van de dag',
-        body: 'De bijbeltekst van vandaag staat klaar.',
+        title: tr('core.notifications.daily_slots.tekst-van-de-dag'),
+        body: tr('core.notifications.daily_slots.de-bijbeltekst-van-vandaag-staat-klaar'),
       )
     : RenderedVariant(
         variantId: 'dt1',
-        title: 'Tekst van de dag',
+        title: tr('core.notifications.daily_slots.tekst-van-de-dag'),
         body:
             '${shortenLine(verse.text, kDayTextMax - verse.reference.length - 3)}'
             ' - ${verse.reference}',
@@ -68,9 +69,9 @@ class EveningFacts {
       return RenderedVariant(
         variantId: 'dg1',
         title:
-            'Nog $left ${left == 1 ? 'minuut' : 'minuten'} voor je dagdoel',
+            tr('core.notifications.daily_slots.nog-voor-je-dagdoel', {'left': left, 'minuten': left == 1 ? tr('core.notifications.daily_slots.minuut') : tr('core.notifications.daily_slots.minuten')}),
         body:
-            'Je las vandaag al ${secondsRead ~/ 60} van de $goalMinutes minuten.',
+            tr('core.notifications.daily_slots.je-las-vandaag-al-van-de', {'secondsRead': secondsRead ~/ 60, 'goalMinutes': goalMinutes}),
       );
     }
     if (studiedToday || daysSinceStudied != 1) return null;
@@ -85,8 +86,8 @@ class EveningFacts {
       ? null
       : RenderedVariant(
           variantId: 'rk1',
-          title: 'Je reeks van $streak dagen',
-          body: 'Lees vandaag een hoofdstuk of doe een les, dan loopt hij door.',
+          title: tr('core.notifications.daily_slots.je-reeks-van-dagen', {'streak': streak}),
+          body: tr('core.notifications.daily_slots.lees-vandaag-een-hoofdstuk-of-doe'),
         );
 }
 

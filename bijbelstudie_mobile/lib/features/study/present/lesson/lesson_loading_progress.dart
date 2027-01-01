@@ -4,17 +4,18 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../../../core/theme/app_theme.dart';
+import '../../../../i18n/i18n.dart';
 
 /// Captions shown while a lesson's quiz is being put together on the server.
-const List<String> kQuizLoadingMessages = [
-  'Je toetsvragen worden samengesteld...',
-  'We lezen het hoofdstuk nog eens door...',
-  'Vragen afstemmen op deze les...',
-  'Antwoordopties worden gemaakt...',
-  'De kern van de les op een rij...',
-  'Elke vraag wordt zorgvuldig nagekeken...',
-  'Nog even geduld...',
-  'Bijna klaar...',
+final List<String> kQuizLoadingMessages = [
+  tr('study.lesson.lesson_loading_progress.je-toetsvragen-worden-samengesteld'),
+  tr('study.lesson.lesson_loading_progress.we-lezen-het-hoofdstuk-nog-eens'),
+  tr('study.lesson.lesson_loading_progress.vragen-afstemmen-op-deze-les'),
+  tr('study.lesson.lesson_loading_progress.antwoordopties-worden-gemaakt'),
+  tr('study.lesson.lesson_loading_progress.de-kern-van-de-les-op'),
+  tr('study.lesson.lesson_loading_progress.elke-vraag-wordt-zorgvuldig-nagekeken'),
+  tr('study.lesson.lesson_loading_progress.nog-even-geduld'),
+  tr('study.lesson.lesson_loading_progress.bijna-klaar'),
 ];
 
 /// A calm stand-in for a spinner on loads of unknown length (AI generation).

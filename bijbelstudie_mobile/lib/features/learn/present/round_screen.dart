@@ -19,6 +19,7 @@ import '../../progress_tree/present/progress_tree_providers.dart';
 import 'answer_feedback.dart';
 import 'energy_screen.dart';
 import 'learn_ui.dart';
+import '../../../i18n/i18n.dart';
 
 class _Turn {
   const _Turn(this.exercise, {this.retry = false});
@@ -238,7 +239,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                 children: [
                   LearnIconButton(
                     icon: LucideIcons.x,
-                    label: 'Sluiten',
+                    label: tr('learn.round_screen.sluiten'),
                     onTap: _leave,
                   ),
                   const SizedBox(width: 4),
@@ -260,7 +261,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final share =
         (_position + (_feedback == null ? 0.4 : 1)) / _queue.length;
     return Semantics(
-      label: 'Voortgang van de ronde',
+      label: tr('learn.round_screen.voortgang-van-de-ronde'),
       value: '${(share * 100).round()}%',
       child: TweenAnimationBuilder<double>(
         tween: Tween(end: share),
@@ -303,7 +304,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         foot: [
           if (_error != null && !_embedded)
             LearnButton(
-              label: 'Terug naar mijn pad',
+              label: tr('learn.round_screen.terug-naar-mijn-pad'),
               trailing: Icons.arrow_forward_rounded,
               onPressed: _leave,
             ),
@@ -320,7 +321,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         foot: [
           if (_error != null)
             LearnButton(
-              label: _embedded ? 'Opnieuw proberen' : 'Terug naar mijn pad',
+              label: _embedded ? tr('learn.round_screen.opnieuw-proberen') : tr('learn.round_screen.terug-naar-mijn-pad'),
               leading: _embedded ? Icons.replay_rounded : null,
               trailing: _embedded ? null : Icons.arrow_forward_rounded,
               onPressed: _embedded ? _start : _leave,
@@ -338,13 +339,13 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       foot: [
         LearnButton(
           label: _busy
-              ? 'Vragen klaarzetten...'
-              : (test ? 'Begin +30 XP' : 'Start +10 XP'),
+              ? tr('learn.round_screen.vragen-klaarzetten')
+              : (test ? tr('learn.round_screen.begin-30-xp') : tr('learn.round_screen.start-10-xp')),
           leadingWidget: _busy ? null : const LearnPlay(),
           onPressed: _busy ? null : _start,
         ),
         LearnButton(
-          label: test ? 'Later' : 'Nu niet',
+          label: test ? tr('learn.round_screen.later') : tr('learn.round_screen.nu-niet'),
           kind: LearnBtnKind.text,
           size: AppButtonSize.medium,
           onPressed: _leave,
@@ -355,7 +356,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         Column(
           children: [
             Text(
-              test ? testTitle : (node?.title ?? 'Oefenen'),
+              test ? testTitle : (node?.title ?? tr('learn.round_screen.oefenen')),
               textAlign: TextAlign.center,
               style: AppTheme.h1,
             ),
@@ -364,8 +365,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
               constraints: const BoxConstraints(maxWidth: 310),
               child: _muted(
                 test
-                    ? 'Tien vragen over deel ${widget.reference}. Heb je er 8 goed, dan ga je door.'
-                    : 'Korte vragen over wat je net las. Zo blijft het hangen.',
+                    ? tr('learn.round_screen.tien-vragen-over-deel-heb-je', {'reference': widget.reference})
+                    : tr('learn.round_screen.korte-vragen-over-wat-je-net'),
               ),
             ),
           ],
@@ -373,7 +374,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         if (test)
           LearnCard(
             child: Text(
-              'Nog geen 8 goed? Dan oefen je die vragen en probeer je het opnieuw. Je verliest niets.',
+              tr('learn.round_screen.nog-geen-8-goed-dan-oefen'),
               style: AppTheme.body,
             ),
           ),
@@ -404,8 +405,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final firstLeft = _queue.skip(_position + 1).where((t) => !t.retry).length;
     final number = (total - firstLeft).clamp(1, total);
     final eyebrow = session.kind == 'review'
-        ? 'Herhalen - $number van $total'
-        : 'Vraag $number van $total${ex.type == 'tf' ? ' - juist of onjuist' : ''}';
+        ? tr('learn.round_screen.herhalen-van', {'number': number, 'total': total})
+        : tr('learn.round_screen.vraag-van', {'number': number, 'total': total, 'juistOf': ex.type == 'tf' ? tr('learn.round_screen.juist-of-onjuist') : ''});
     final feedback = _feedback;
 
     return Column(
@@ -426,7 +427,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                     ),
                     const SizedBox(width: 6),
                     LearnEyebrow(
-                      'Nog een keer',
+                      tr('learn.round_screen.nog-een-keer'),
                       color: AppTheme.vermilionStrong,
                     ),
                   ],
@@ -471,7 +472,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     if (ex.type == 'tf') return const SizedBox.shrink();
     if (ex.type == 'order') {
       return LearnButton(
-        label: 'Controleer',
+        label: tr('learn.round_screen.controleer'),
         onPressed: _busy
             ? null
             : () => _answer(_order.map((o) => o.id).toList()),
@@ -479,7 +480,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     }
     final choice = _choice;
     return LearnButton(
-      label: choice == null ? 'Kies een antwoord' : 'Controleer',
+      label: choice == null ? tr('learn.round_screen.kies-een-antwoord') : tr('learn.round_screen.controleer'),
       kind: choice == null ? LearnBtnKind.off : LearnBtnKind.primary,
       onPressed: choice == null || _busy ? null : () => _answer(choice),
     );
@@ -568,8 +569,8 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final note = ex.type != 'tf'
         ? null
         : wrong
-        ? 'Jouw antwoord'
-        : (right && !picked ? 'Goede antwoord' : null);
+        ? tr('learn.round_screen.jouw-antwoord')
+        : (right && !picked ? tr('learn.round_screen.goede-antwoord') : null);
     final letter = ex.type == 'tf'
         ? null
         : String.fromCharCode(65 + ex.options.indexOf(option));
@@ -636,7 +637,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           LearnCard(
             padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 12),
             child: Text(
-              'Antwoord: ${ex.statement}',
+              tr('learn.round_screen.antwoord', {'statement': ex.statement}),
               style: _choiceText.copyWith(height: 1.4),
             ),
           ),
@@ -739,7 +740,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           if (_feedback == null) ...[
             Transform.translate(
               offset: const Offset(0, -6),
-              child: Text('Sleep de regels op hun plek.', style: AppTheme.meta),
+              child: Text(tr('learn.round_screen.sleep-de-regels-op-hun-plek'), style: AppTheme.meta),
             ),
             const SizedBox(height: 4),
           ],
@@ -783,7 +784,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
                   ? AppTheme.positiveFill
                   : AppTheme.danger;
               final row = Semantics(
-                label: 'Plaats ${i + 1}: ${item.text}',
+                label: tr('learn.round_screen.plaats', {'i': i + 1, 'text': item.text}),
                 excludeSemantics: true,
                 child: Padding(
                   padding: const EdgeInsets.only(bottom: 10),
@@ -905,7 +906,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       link: feedback.correct || passage == null
           ? null
           : LearnButton(
-              label: 'Lees het vers',
+              label: tr('learn.round_screen.lees-het-vers'),
               kind: LearnBtnKind.secondary,
               size: AppButtonSize.small,
               expand: false,
@@ -932,9 +933,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           // A requeued one comes back in this round: nothing to announce.
           : _requeues(session) && !turn.retry
           ? null
-          : 'Deze vraag komt morgen terug.',
+          : tr('learn.round_screen.deze-vraag-komt-morgen-terug'),
       report: _report(session, turn, feedback),
-      buttonLabel: 'Doorgaan',
+      buttonLabel: tr('learn.round_screen.doorgaan'),
       onNext: _busy ? null : _next,
     );
   }
@@ -1016,7 +1017,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       return LearnCentered(
         foot: [
           LearnButton(
-            label: 'Nog een keer',
+            label: tr('learn.round_screen.nog-een-keer'),
             leading: Icons.replay_rounded,
             kind: LearnBtnKind.text,
             onPressed: _start,
@@ -1024,17 +1025,17 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         ],
         children: [
           medal(LucideIcons.check),
-          _title(wrong == 0 ? 'Alles goed!' : 'Quiz klaar'),
+          _title(wrong == 0 ? tr('learn.round_screen.alles-goed') : tr('learn.round_screen.quiz-klaar')),
           LearnTiles([
             LearnTile(
               value: '${result.score}/${result.total}',
-              label: 'goed',
+              label: tr('learn.round_screen.goed'),
               accent: true,
             ),
           ]),
           if (wrong > 0)
             note(
-              '${wrong == 1 ? '1 vraag komt morgen terug' : '$wrong vragen komen morgen terug'} in je herhaling.',
+              tr('learn.round_screen.in-je-herhaling', {'n1Vraag': wrong == 1 ? tr('learn.round_screen.1-vraag-komt-morgen-terug') : tr('learn.round_screen.vragen-komen-morgen-terug', {'wrong': wrong})}),
             ),
         ],
       );
@@ -1043,13 +1044,13 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       return LearnCentered(
         foot: [
           LearnButton(
-            label: 'Terug naar mijn pad',
+            label: tr('learn.round_screen.terug-naar-mijn-pad'),
             trailing: Icons.arrow_forward_rounded,
             onPressed: _leave,
           ),
           if (_moreDue > 0)
             LearnButton(
-              label: 'Nog een ronde',
+              label: tr('learn.round_screen.nog-een-ronde'),
               leading: Icons.replay_rounded,
               kind: LearnBtnKind.secondary,
               onPressed: _start,
@@ -1057,9 +1058,9 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
         ],
         children: [
           medal(LucideIcons.refreshCw),
-          _title('Herhaling klaar'),
+          _title(tr('learn.round_screen.herhaling-klaar')),
           _muted(
-            'Wat je goed had, zie je over 3 dagen nog een keer. Daarna na 7 en 21 dagen.',
+            tr('learn.round_screen.wat-je-goed-had-zie-je'),
           ),
         ],
       );
@@ -1068,29 +1069,29 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
       return LearnCentered(
         foot: [
           LearnButton(
-            label: 'Opnieuw proberen',
+            label: tr('learn.round_screen.opnieuw-proberen'),
             leading: Icons.replay_rounded,
             onPressed: _start,
           ),
           LearnButton(
-            label: 'Terug naar mijn pad',
+            label: tr('learn.round_screen.terug-naar-mijn-pad'),
             kind: LearnBtnKind.text,
             onPressed: _leave,
           ),
         ],
         children: [
           medal(LucideIcons.crown),
-          _title('Nog net niet'),
+          _title(tr('learn.round_screen.nog-net-niet')),
           LearnTiles([
             LearnTile(
               value: '${result.score}/${result.total}',
-              label: 'goed',
+              label: tr('learn.round_screen.goed'),
               accent: true,
             ),
-            LearnTile(value: '${result.passMark}', label: 'nodig'),
+            LearnTile(value: '${result.passMark}', label: tr('learn.round_screen.nodig')),
           ]),
           note(
-            'Je fouten komen terug in je herhaling. Probeer het gerust opnieuw, je verliest niets.',
+            tr('learn.round_screen.je-fouten-komen-terug-in-je'),
           ),
           if (_error != null) _errorLine,
         ],
@@ -1100,30 +1101,30 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     return LearnCentered(
       foot: [
         LearnButton(
-          label: 'Verder',
+          label: tr('learn.round_screen.verder'),
           trailing: Icons.arrow_forward_rounded,
           onPressed: _leave,
         ),
       ],
       children: [
         medal(test ? LucideIcons.crown : LucideIcons.brain),
-        _title(test ? 'Deel ${widget.reference} gehaald' : 'Goed geoefend'),
+        _title(test ? tr('learn.round_screen.deel-gehaald', {'reference': widget.reference}) : tr('learn.round_screen.goed-geoefend')),
         LearnTiles([
           if (test) ...[
             LearnTile(
               value: '${result.score}/${result.total}',
-              label: 'goed',
+              label: tr('learn.round_screen.goed'),
               accent: true,
             ),
-            LearnTile(value: '+${result.xp}', label: 'XP'),
+            LearnTile(value: '+${result.xp}', label: tr('learn.round_screen.xp')),
           ] else ...[
-            LearnTile(value: '+${result.xp}', label: 'XP'),
+            LearnTile(value: '+${result.xp}', label: tr('learn.round_screen.xp')),
             LearnTile(
               value: '${result.score}/${result.total}',
-              label: 'goed',
+              label: tr('learn.round_screen.goed'),
               accent: true,
             ),
-            LearnTile(value: '${result.xpTotal}', label: 'XP totaal'),
+            LearnTile(value: '${result.xpTotal}', label: tr('learn.round_screen.xp-totaal')),
           ],
         ]),
         if (test && result.openedTitle != null)
@@ -1131,7 +1132,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const LearnEyebrow('Nu open'),
+                LearnEyebrow(tr('learn.round_screen.nu-open')),
                 const SizedBox(height: 2),
                 Text(result.openedTitle!, style: AppTheme.h3),
                 Text(result.openedSubtitle ?? '', style: AppTheme.meta),
@@ -1140,7 +1141,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
           ),
         if (!test && wrong > 0)
           note(
-            '${wrong == 1 ? '1 vraag komt morgen terug' : '$wrong vragen komen morgen terug'} in je herhaling.',
+            tr('learn.round_screen.in-je-herhaling', {'n1Vraag': wrong == 1 ? tr('learn.round_screen.1-vraag-komt-morgen-terug') : tr('learn.round_screen.vragen-komen-morgen-terug', {'wrong': wrong})}),
           ),
       ],
     );

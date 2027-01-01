@@ -10,6 +10,7 @@ import '../../settings/data/reading_settings.dart';
 import '../data/dashboard_models.dart';
 import '../data/dashboard_repository.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// The whole Start tab hangs off this one request, so on a cold start the
 /// reader used to watch a skeleton for as long as the server took.
@@ -177,11 +178,11 @@ String greetingFor(String fullName, {String email = '', DateTime? now}) {
 
   String greet(String base) => firstName == null ? base : '$base, $firstName';
 
-  if (hour < 6) return greet('Goedenacht');
-  if (hour < 12) return greet('Goedemorgen');
-  if (hour < 18) return greet('Goedemiddag');
-  if (hour < 22) return greet('Goedenavond');
-  return greet('Goedenacht');
+  if (hour < 6) return greet(tr('dashboard.dashboard_providers.goedenacht'));
+  if (hour < 12) return greet(tr('dashboard.dashboard_providers.goedemorgen'));
+  if (hour < 18) return greet(tr('dashboard.dashboard_providers.goedemiddag'));
+  if (hour < 22) return greet(tr('dashboard.dashboard_providers.goedenavond'));
+  return greet(tr('dashboard.dashboard_providers.goedenacht'));
 }
 
 /// `new Date().toLocaleDateString("nl-NL", { weekday, day, month })` - the
@@ -201,8 +202,8 @@ String dutchRelativeDate(DateTime when, {DateTime? now}) {
       .difference(DateTime(when.year, when.month, when.day))
       .inDays;
 
-  if (days == 0) return 'vandaag';
-  if (days == 1) return 'gisteren';
+  if (days == 0) return tr('dashboard.dashboard_providers.vandaag');
+  if (days == 1) return tr('dashboard.dashboard_providers.gisteren');
   if (days < 7) return weekdayName(when.weekday);
   if (when.year != today.year) {
     return dayMonthYear(when);

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Nodig een vriend uit": the same two endpoints the website's profile card
 /// uses (`GET /api/v1/referral`, `POST /api/v1/referral/claim`), so web and
@@ -96,14 +97,14 @@ class ReferralRepository {
         ok: true,
         message: !granted && message is String && message.isNotEmpty
             ? message
-            : 'Je week Pro is gestart.',
+            : tr('referral.referral_repository.je-week-pro-is-gestart'),
         proUntil: DateTime.tryParse(data['proUntil'] as String? ?? '')?.toLocal(),
       );
     } on DioException catch (e) {
       final data = e.response?.data;
       final message = data is Map && data['message'] is String
           ? data['message'] as String
-          : 'Dat lukte niet. Probeer het later opnieuw.';
+          : tr('referral.referral_repository.dat-lukte-niet-probeer-het-later');
       return ClaimOutcome(ok: false, message: message);
     }
   }

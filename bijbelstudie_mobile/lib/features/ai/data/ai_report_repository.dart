@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/analytics/analytics.dart';
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 final aiReportRepositoryProvider = Provider((ref) {
   return AiReportRepository(ref.watch(apiClientProvider));
@@ -11,11 +12,11 @@ final aiReportRepositoryProvider = Provider((ref) {
 
 /// Why a reader flags an answer. Keys match `AI_REPORT_REASONS` in the
 /// website's `lib/aiReport.ts`; values are the chip labels.
-const aiReportReasons = <String, String>{
-  'onjuist': 'Onjuist',
-  'aanstootgevend': 'Aanstootgevend',
-  'schadelijk': 'Schadelijk',
-  'anders': 'Anders',
+final aiReportReasons = <String, String>{
+  'onjuist': tr('ai.ai_report_repository.onjuist'),
+  'aanstootgevend': tr('ai.ai_report_repository.aanstootgevend'),
+  'schadelijk': tr('ai.ai_report_repository.schadelijk'),
+  'anders': tr('ai.ai_report_repository.anders'),
 };
 
 /// One report on one AI-assistant answer.
@@ -95,18 +96,18 @@ class AiReportRepository {
   static AiReportFailed reportError(DioException e) {
     final response = e.response;
     if (response == null) {
-      return const AiReportFailed(
-        'Geen verbinding. Controleer je internet en probeer het opnieuw.',
+      return AiReportFailed(
+        tr('ai.ai_report_repository.geen-verbinding-controleer-je-internet-en'),
       );
     }
     switch (response.statusCode) {
       case 401:
-        return const AiReportFailed('Log opnieuw in om een melding te sturen.');
+        return AiReportFailed(tr('ai.ai_report_repository.log-opnieuw-in-om-een-melding'));
       case 429:
-        return const AiReportFailed(
-          'Je hebt vandaag al veel meldingen gestuurd. Probeer het morgen opnieuw.',
+        return AiReportFailed(
+          tr('ai.ai_report_repository.je-hebt-vandaag-al-veel-meldingen'),
         );
     }
-    return const AiReportFailed('Melden mislukt. Probeer het opnieuw.');
+    return AiReportFailed(tr('ai.ai_report_repository.melden-mislukt-probeer-het-opnieuw'));
   }
 }

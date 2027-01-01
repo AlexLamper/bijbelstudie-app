@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../../../i18n/i18n.dart';
 
 /// Reader typography and app theme, persisted on the device.
 ///
@@ -27,10 +28,10 @@ extension ReaderFontSizeX on ReaderFontSize {
   };
 
   String get label => switch (this) {
-    ReaderFontSize.small => 'Klein',
-    ReaderFontSize.base => 'Normaal',
-    ReaderFontSize.large => 'Groot',
-    ReaderFontSize.xlarge => 'Extra groot',
+    ReaderFontSize.small => tr('settings.reading_settings.klein'),
+    ReaderFontSize.base => tr('settings.reading_settings.normaal'),
+    ReaderFontSize.large => tr('settings.reading_settings.groot'),
+    ReaderFontSize.xlarge => tr('settings.reading_settings.extra-groot'),
   };
 
   double get points => switch (this) {
@@ -55,10 +56,10 @@ extension ReaderLineHeightX on ReaderLineHeight {
   };
 
   String get label => switch (this) {
-    ReaderLineHeight.snug => 'Compact',
-    ReaderLineHeight.normal => 'Normaal',
-    ReaderLineHeight.relaxed => 'Ruim',
-    ReaderLineHeight.loose => 'Zeer ruim',
+    ReaderLineHeight.snug => tr('settings.reading_settings.compact'),
+    ReaderLineHeight.normal => tr('settings.reading_settings.normaal'),
+    ReaderLineHeight.relaxed => tr('settings.reading_settings.ruim'),
+    ReaderLineHeight.loose => tr('settings.reading_settings.zeer-ruim'),
   };
 
   double get factor => switch (this) {
@@ -94,10 +95,10 @@ extension ReaderLetterSpacingX on ReaderLetterSpacing {
   };
 
   String get label => switch (this) {
-    ReaderLetterSpacing.tight => 'Krap',
-    ReaderLetterSpacing.normal => 'Normaal',
-    ReaderLetterSpacing.wide => 'Ruim',
-    ReaderLetterSpacing.wider => 'Zeer ruim',
+    ReaderLetterSpacing.tight => tr('settings.reading_settings.krap'),
+    ReaderLetterSpacing.normal => tr('settings.reading_settings.normaal'),
+    ReaderLetterSpacing.wide => tr('settings.reading_settings.ruim'),
+    ReaderLetterSpacing.wider => tr('settings.reading_settings.zeer-ruim'),
   };
 
   /// Logical pixels added between glyphs, passed straight to
@@ -124,9 +125,9 @@ extension ReaderFontFamilyX on ReaderFontFamily {
   };
 
   String get label => switch (this) {
-    ReaderFontFamily.sans => 'Schreefloos',
-    ReaderFontFamily.serif => 'Schreef',
-    ReaderFontFamily.mono => 'Monospace',
+    ReaderFontFamily.sans => tr('settings.reading_settings.schreefloos'),
+    ReaderFontFamily.serif => tr('settings.reading_settings.schreef'),
+    ReaderFontFamily.mono => tr('settings.reading_settings.monospace'),
   };
 
   /// The families the website loads for `font-sans` / `font-serif` /

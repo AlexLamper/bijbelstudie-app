@@ -6,6 +6,7 @@ import '../../../../core/ui/pressable.dart';
 import '../../../learn/present/learn_sheets.dart';
 import '../../../learn/present/streak_flame.dart';
 import '../dashboard_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The reading streak in Start's header: the flame and the number, an icon like
 /// the one beside it and the same as in the website's top bar. Opens "Je leesreeks", the sheet
@@ -26,8 +27,7 @@ class HomeStreakButton extends ConsumerWidget {
     return Semantics(
       button: true,
       label:
-          'Reeks van $streak ${streak == 1 ? 'dag' : 'dagen'}'
-          '${frozen ? ', bevroren met een vriesdag' : ''}',
+          tr('dashboard.widgets.home_streak_button.reeks-van', {'streak': streak, 'dagen': streak == 1 ? tr('dashboard.widgets.home_streak_button.dag') : tr('dashboard.widgets.home_streak_button.dagen'), 'bevrorenMet': frozen ? tr('dashboard.widgets.home_streak_button.bevroren-met-een-vriesdag') : ''}),
       onTap: open,
       excludeSemantics: true,
       child: Material(

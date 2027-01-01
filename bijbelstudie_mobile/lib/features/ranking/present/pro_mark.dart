@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../i18n/i18n.dart';
 
 /// The small "PRO" beside a name on the Ranglijst, raised to the top of the
 /// text. The reader's own row is tinted already, so there the plate is the
@@ -24,8 +25,8 @@ class ProMark extends StatelessWidget {
           child: Center(
             widthFactor: 1,
             child: Text(
-              'PRO',
-              semanticsLabel: 'heeft Pro',
+              tr('ranking.pro_mark.pro'),
+              semanticsLabel: tr('ranking.pro_mark.heeft-pro'),
               textScaler: TextScaler.noScaling,
               style: TextStyle(
                 fontFamily: AppTheme.sansFontName,

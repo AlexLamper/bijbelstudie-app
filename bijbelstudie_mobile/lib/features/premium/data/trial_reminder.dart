@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/notifications/notification_service.dart';
 import '../domain/trial_offer.dart';
+import '../../../i18n/i18n.dart';
 
 final trialReminderProvider = Provider<TrialReminder>((ref) {
   return TrialReminder(NotificationService.instance);
@@ -29,11 +30,10 @@ class TrialReminder {
   /// The words, with the days left counted from the reminder to the charge.
   static ({String title, String body}) copy(TrialOffer trial) {
     final left = trial.days - trial.reminderDay;
-    final when = left == 1 ? 'morgen' : 'over $left dagen';
+    final when = left == 1 ? tr('premium.trial_reminder.morgen') : tr('premium.trial_reminder.over-dagen', {'left': left});
     return (
-      title: 'Je proefperiode eindigt $when',
-      body: 'Daarna gaat je jaarabonnement in. Wil je niet verder, zeg dan vóór die tijd op - '
-          'dat kan met twee tikken.',
+      title: tr('premium.trial_reminder.je-proefperiode-eindigt', {'when': when}),
+      body: tr('premium.trial_reminder.daarna-gaat-je-jaarabonnement-in-wil'),
     );
   }
 

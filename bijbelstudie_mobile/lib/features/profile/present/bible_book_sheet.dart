@@ -12,6 +12,7 @@ import '../../learn/present/learn_ui.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import '../domain/bible_progress.dart';
 import '../domain/bookcase.dart';
+import '../../../i18n/i18n.dart';
 
 /// Opens the sheet for one book: every chapter, with what is read and studied,
 /// and two buttons for the chosen one. [leeslint] is the chapter the reading
@@ -88,9 +89,8 @@ class _BookSheetState extends ConsumerState<_BookSheet> {
                     ),
                     Text(
                       book.completed
-                          ? 'Helemaal gelezen'
-                          : '${book.readCount} van ${book.chapters} '
-                                '${book.chapters == 1 ? 'hoofdstuk' : 'hoofdstukken'} gelezen',
+                          ? tr('profile.bible_book_sheet.helemaal-gelezen')
+                          : tr('profile.bible_book_sheet.van-gelezen', {'readCount': book.readCount, 'chapters': book.chapters, 'hoofdstukken': book.chapters == 1 ? tr('profile.bible_book_sheet.hoofdstuk') : tr('profile.bible_book_sheet.hoofdstukken')}),
                       style: AppTheme.meta,
                     ),
                   ],
@@ -121,7 +121,7 @@ class _BookSheetState extends ConsumerState<_BookSheet> {
           ),
           const SizedBox(height: 8),
           LearnButton(
-            label: 'Lees ${chosen.reference}',
+            label: tr('profile.bible_book_sheet.lees', {'reference': chosen.reference}),
             leadingWidget: const LucideIcon(
               LucideIcons.bookOpen,
               size: 18,
@@ -135,7 +135,7 @@ class _BookSheetState extends ConsumerState<_BookSheet> {
           ),
           const SizedBox(height: 8),
           LearnButton(
-            label: 'Bestudeer ${chosen.reference}',
+            label: tr('profile.bible_book_sheet.bestudeer', {'reference': chosen.reference}),
             kind: LearnBtnKind.secondary,
             leadingWidget: LucideIcon(
               LucideIcons.graduationCap,

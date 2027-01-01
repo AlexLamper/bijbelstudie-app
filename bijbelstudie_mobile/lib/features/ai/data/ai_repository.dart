@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 final aiRepositoryProvider = Provider((ref) {
   return AiRepository(ref.watch(apiClientProvider));
@@ -85,7 +86,7 @@ class AiUnavailable implements Exception {
 class AiAuthRequired implements Exception {
   const AiAuthRequired([this._message]);
   final String? _message;
-  String get message => _message ?? 'Log opnieuw in om de AI-assistent te gebruiken.';
+  String get message => _message ?? tr('ai.ai_repository.log-opnieuw-in-om-de-ai');
 
   @override
   String toString() => message;
@@ -165,8 +166,8 @@ class AiRepository {
       // A 200 with nothing in it is still a failure, and showing an empty
       // bubble would claim the assistant answered when it did not.
       if (reply.trim().isEmpty) {
-        throw const AiUnavailable(
-          'De assistent gaf geen antwoord. Probeer het opnieuw.',
+        throw AiUnavailable(
+          tr('ai.ai_repository.de-assistent-gaf-geen-antwoord-probeer'),
         );
       }
       final model = data['model'];
@@ -194,8 +195,8 @@ class AiRepository {
           e.type == DioExceptionType.connectionTimeout;
       return AiUnavailable(
         timedOut
-            ? 'Het antwoord duurde te lang. Probeer het opnieuw.'
-            : 'De AI-assistent is even niet bereikbaar. Controleer je verbinding.',
+            ? tr('ai.ai_repository.het-antwoord-duurde-te-lang-probeer')
+            : tr('ai.ai_repository.de-ai-assistent-is-even-niet'),
       );
     }
 
@@ -214,22 +215,21 @@ class AiRepository {
       case 429:
         if (code == 'QUOTA_EXCEEDED') {
           return AiQuotaExceeded(
-            message ?? 'Je hebt je gratis vragen voor vandaag gebruikt.',
+            message ?? tr('ai.ai_repository.je-hebt-je-gratis-vragen-voor'),
           );
         }
         return AiUnavailable(
           message ??
-              'Het is momenteel erg druk. Probeer het over een minuutje opnieuw.',
+              tr('ai.ai_repository.het-is-momenteel-erg-druk-probeer'),
         );
       case 451:
         // The server's own 451 copy is half English and explains licensing,
         // which is not the reader's problem. Give them the action instead.
-        return const AiUnavailable(
-          'Deze vertaling kan niet met de AI-assistent worden gebruikt. '
-          'Kies een andere vertaling.',
+        return AiUnavailable(
+          tr('ai.ai_repository.deze-vertaling-kan-niet-met-de'),
         );
     }
 
-    return AiUnavailable(message ?? 'De AI-assistent is even niet bereikbaar.');
+    return AiUnavailable(message ?? tr('ai.ai_repository.de-ai-assistent-is-even-niet-2'));
   }
 }

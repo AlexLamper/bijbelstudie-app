@@ -7,6 +7,7 @@ import '../data/friend_models.dart';
 import 'friend_suggestions_section.dart' show FriendSuggestionRow;
 import 'friends_people_tab.dart' show PeopleListSkeleton, PersonResultRow;
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Mensen om toe te voegen", under the reader's own kring: whoever they may
 /// know first (contacts, friends of friends), topped up with other readers so
@@ -58,10 +59,10 @@ class PeopleToAddSection extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           FriendsHeading(
-            suggestions.isEmpty ? 'Andere lezers' : 'Mensen die je misschien kent',
+            suggestions.isEmpty ? tr('friends.people_to_add_section.andere-lezers') : tr('friends.people_to_add_section.mensen-die-je-misschien-kent'),
             trailing: InkWell(
               onTap: onDiscover,
-              child: Text('Meer', style: AppTheme.link),
+              child: Text(tr('friends.people_to_add_section.meer'), style: AppTheme.link),
             ),
           ),
           const SizedBox(height: 10),

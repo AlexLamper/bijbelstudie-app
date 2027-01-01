@@ -14,6 +14,7 @@ import '../domain/version_catalog.dart';
 import 'bible_providers.dart';
 import 'reader_chrome.dart';
 import 'source_picker_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// The first row of the header both halves of `/studie` share: where you are,
 /// and which half you are looking at.
@@ -63,7 +64,7 @@ class ReaderTitleBar extends ConsumerWidget {
     final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
 
     final control = AppSegmentedControl(
-      labels: const ['Bijbel', 'Studie'],
+      labels: [tr('bible.reader_header.bijbel'), tr('bible.reader_header.studie')],
       selectedIndex: materials ? 1 : 0,
       onChanged: (index) {
         final controller = ref.read(studyPaneProvider.notifier);
@@ -100,7 +101,7 @@ class ReaderTitleBar extends ConsumerWidget {
                   child: Semantics(
                     button: true,
                     header: true,
-                    label: '${location.book} ${location.chapter}. Boek en hoofdstuk kiezen',
+                    label: tr('bible.reader_header.boek-en-hoofdstuk-kiezen', {'book': location.book, 'chapter': location.chapter}),
                     excludeSemantics: true,
                     child: GestureDetector(
                       behavior: HitTestBehavior.opaque,

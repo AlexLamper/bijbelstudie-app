@@ -4,26 +4,27 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../domain/verse_numbering.dart';
+import '../../../i18n/i18n.dart';
 
 /// Where an insight comes from.
 enum InsightSource {
-  original('α', 'Grondtekst', '', null),
+  original('α', 'leerpad.insights.grondtekst', '', null),
   marginalNotes(
     'KT',
-    'Kanttekeningen',
-    'Uitleg bij de Statenvertaling, 1637',
+    'leerpad.insights.kanttekeningen',
+    'leerpad.insights.uitleg-bij-de-statenvertaling-1637',
     'kanttekeningen',
   ),
   henry(
     'MH',
-    'Matthew Henry',
-    'Engelse predikant, 1662-1714',
+    'leerpad.insights.matthew-henry',
+    'leerpad.insights.engelse-predikant-1662-1714',
     'matthew_henry_nl',
   ),
   calvin(
     'JC',
-    'Johannes Calvijn',
-    'Reformator in Genève, 1509-1564',
+    'leerpad.insights.johannes-calvijn',
+    'leerpad.insights.reformator-in-geneve-1509-1564',
     'calvijn_nl',
   );
 

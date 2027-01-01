@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../config/preview_config.dart';
 import 'social_notifications_store.dart';
 import 'social_repository.dart';
+import '../../i18n/i18n.dart';
 
 /// The MethodChannel `ios/Runner/AppDelegate.swift` opens. Changing the name
 /// means changing it in both places.
@@ -47,7 +48,7 @@ class ApnsTokenChannel {
         case 'onPushDelivered':
           if (arg is String && arg.isNotEmpty) onPushDelivered(arg);
         case 'onRegistrationError':
-          onError?.call(arg is String && arg.isNotEmpty ? arg : 'onbekend');
+          onError?.call(arg is String && arg.isNotEmpty ? arg : tr('core.notifications.social_push.onbekend'));
       }
       return null;
     });

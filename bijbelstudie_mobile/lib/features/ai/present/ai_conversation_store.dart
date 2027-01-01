@@ -6,6 +6,7 @@ import '../../premium/present/promo_moments.dart';
 
 import '../../../core/analytics/analytics.dart';
 import '../data/ai_repository.dart';
+import '../../../i18n/i18n.dart';
 
 /// What one AI answer is about, and therefore what a kept answer is filed under.
 ///
@@ -336,7 +337,7 @@ class AiConversationStore extends Notifier<AiAssistantState> {
         // 503. The quota call is the only place that is knowable up front.
         blocked: quota.configured
             ? null
-            : 'De AI-assistent is momenteel niet beschikbaar.',
+            : tr('ai.ai_conversation_store.de-ai-assistent-is-momenteel-niet'),
         blockedIsAuth: false,
       );
       // The last free question of the day was just used: the offer appears

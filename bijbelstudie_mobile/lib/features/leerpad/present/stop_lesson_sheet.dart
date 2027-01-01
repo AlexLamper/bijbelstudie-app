@@ -5,6 +5,7 @@ import '../../../core/ui/pressable.dart';
 import '../../learn/present/learn_ui.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import 'leerpad_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// Asks, from the bottom of the screen, whether the reader really wants to
 /// leave the lesson. True only for "Stoppen"; dismissing the sheet stays.
@@ -53,7 +54,7 @@ class StopLessonSheet extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             LearnButton(
-              label: 'Verder leren',
+              label: tr('leerpad.stop_lesson_sheet.verder-leren'),
               onPressed: () => Navigator.of(context).pop(false),
             ),
             const SizedBox(height: 4),
@@ -68,7 +69,7 @@ class StopLessonSheet extends StatelessWidget {
                 ),
                 textStyle: AppTheme.buttonLabel,
               ),
-              child: const Text('Stoppen'),
+              child: Text(tr('leerpad.stop_lesson_sheet.stoppen')),
             ),
           ],
         ),

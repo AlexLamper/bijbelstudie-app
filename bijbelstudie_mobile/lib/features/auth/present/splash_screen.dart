@@ -12,6 +12,7 @@ import '../../onboarding/data/onboarding_gate.dart';
 import '../../onboarding/data/onboarding_storage.dart';
 import '../data/auth_local_storage.dart';
 import '../present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 class SplashScreen extends ConsumerStatefulWidget {
   const SplashScreen({super.key});
@@ -256,9 +257,9 @@ class BijbelStudieWordmark extends StatelessWidget {
           color: ink,
         ),
         children: [
-          TextSpan(text: 'Bijbel'),
+          TextSpan(text: tr('auth.splash_screen.bijbel')),
           TextSpan(
-            text: 'Studie',
+            text: tr('auth.splash_screen.studie'),
             style: TextStyle(color: AppTheme.logoGreen),
           ),
         ],

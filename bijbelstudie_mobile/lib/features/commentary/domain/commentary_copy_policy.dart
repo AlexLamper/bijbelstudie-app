@@ -42,6 +42,8 @@
 /// the commentary route starts sending the field, the callers already pass it.
 library;
 
+import '../../../i18n/i18n.dart';
+
 /// Commentary ids whose text is public domain and may be copied freely.
 ///
 /// Mirror of the public-domain members of `MOBILE_ALLOWED_COMMENTARIES` in the
@@ -70,18 +72,18 @@ bool isCommentaryCopyRestricted(String? commentaryId, {bool? serverRestricted}) 
 /// Reader-facing names for the commentaries, for the places that have an
 /// id but no `BibleSource` to read the name off - the notice below, and a note
 /// in the Notities list long after the chapter it was written in was closed.
-const Map<String, String> commentaryDisplayNames = {
-  'kanttekeningen': 'Kanttekeningen',
-  'matthew_henry_nl': 'Matthew Henry',
-  'dachsel': 'Dachsel',
-  'calvijn_nl': 'Calvijn',
-  'kingcomments_nl': 'KingComments',
+final Map<String, String> commentaryDisplayNames = {
+  'kanttekeningen': tr('commentary.commentary_copy_policy.kanttekeningen'),
+  'matthew_henry_nl': tr('commentary.commentary_copy_policy.matthew-henry'),
+  'dachsel': tr('commentary.commentary_copy_policy.dachsel'),
+  'calvijn_nl': tr('commentary.commentary_copy_policy.calvijn'),
+  'kingcomments_nl': tr('commentary.commentary_copy_policy.kingcomments'),
 };
 
 /// The name to show for [commentaryId], falling back to the id itself so an
 /// unmapped source still reads as something rather than as nothing.
 String commentaryDisplayName(String? commentaryId) {
-  if (commentaryId == null || commentaryId.isEmpty) return 'Commentaar';
+  if (commentaryId == null || commentaryId.isEmpty) return tr('commentary.commentary_copy_policy.commentaar');
   return commentaryDisplayNames[commentaryId] ?? commentaryId;
 }
 
@@ -91,18 +93,16 @@ String commentaryDisplayName(String? commentaryId) {
 String commentaryCopyRestrictedNotice(String? commentaryId) {
   final name = commentaryDisplayNames[commentaryId];
   if (name == null) {
-    return 'De tekst van dit commentaar is auteursrechtelijk beschermd en kan '
-        'niet worden gekopieerd.';
+    return tr('commentary.commentary_copy_policy.de-tekst-van-dit-commentaar-is');
   }
-  return 'De tekst van $name is auteursrechtelijk beschermd en kan niet '
-      'worden gekopieerd.';
+  return tr('commentary.commentary_copy_policy.de-tekst-van-is-auteursrechtelijk-beschermd', {'name': name});
 }
 
 /// Said in the note editor, where the reader keeps a quotation of restricted
 /// text in their own note - which is fine - and might expect to get it back
 /// out again, which is not.
-const String commentaryNoteExcerptNotice =
-    'Dit stukje commentaar wordt alleen in je eigen aantekening bewaard.';
+final String commentaryNoteExcerptNotice =
+    tr('commentary.commentary_copy_policy.dit-stukje-commentaar-wordt-alleen-in');
 
 /// How much of a restricted commentary a note may quote back to its author.
 ///

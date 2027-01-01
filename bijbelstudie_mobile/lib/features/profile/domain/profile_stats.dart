@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../i18n/i18n.dart';
 
 /// The numbers the profile screen reports.
 ///
@@ -78,11 +79,11 @@ extension BadgeTrackX on BadgeTrack {
   /// The noun behind a count on this track, in the number of [n]: "1 dag",
   /// "4 dagen". Empty for a server award, which has no count.
   String unit(int n) => switch (this) {
-    BadgeTrack.streak => n == 1 ? 'dag' : 'dagen',
-    BadgeTrack.books => n == 1 ? 'boek' : 'boeken',
-    BadgeTrack.chapters => n == 1 ? 'hoofdstuk' : 'hoofdstukken',
-    BadgeTrack.notes => n == 1 ? 'notitie' : 'notities',
-    BadgeTrack.highlights => n == 1 ? 'vers' : 'verzen',
+    BadgeTrack.streak => n == 1 ? tr('profile.profile_stats.dag') : tr('profile.profile_stats.dagen'),
+    BadgeTrack.books => n == 1 ? tr('profile.profile_stats.boek') : tr('profile.profile_stats.boeken'),
+    BadgeTrack.chapters => n == 1 ? tr('profile.profile_stats.hoofdstuk') : tr('profile.profile_stats.hoofdstukken'),
+    BadgeTrack.notes => n == 1 ? tr('profile.profile_stats.notitie') : tr('profile.profile_stats.notities'),
+    BadgeTrack.highlights => n == 1 ? tr('profile.profile_stats.vers') : tr('profile.profile_stats.verzen'),
     BadgeTrack.awarded => '',
   };
 }
@@ -150,7 +151,7 @@ class BadgeProgress {
   String? get remainingLabel {
     if (unlocked || definition.track == BadgeTrack.awarded) return null;
     final left = (definition.target - value).clamp(0, definition.target);
-    return 'Nog $left ${definition.track.unit(left)}';
+    return tr('profile.profile_stats.nog', {'left': left, 'left2': definition.track.unit(left)});
   }
 }
 
@@ -165,11 +166,11 @@ abstract final class BadgeCatalog {
   /// Every id `lib/gamification.ts` awards, named and ordered as
   /// `lib/badgeCatalog.ts` on the website does. An id that is not in here falls
   /// through to [_awarded].
-  static const Map<String, BadgeDefinition> serverBadges = {
+  static final Map<String, BadgeDefinition> serverBadges = {
     'streak30': BadgeDefinition(
       id: 'streak30',
       label: '30-dagenreeks',
-      description: '30 dagen op rij',
+      description: tr('profile.profile_stats.30-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -179,7 +180,7 @@ abstract final class BadgeCatalog {
     'streak60': BadgeDefinition(
       id: 'streak60',
       label: '60-dagenreeks',
-      description: '60 dagen op rij',
+      description: tr('profile.profile_stats.60-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -189,7 +190,7 @@ abstract final class BadgeCatalog {
     'streak90': BadgeDefinition(
       id: 'streak90',
       label: '90-dagenreeks',
-      description: '90 dagen op rij',
+      description: tr('profile.profile_stats.90-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -199,7 +200,7 @@ abstract final class BadgeCatalog {
     'streak120': BadgeDefinition(
       id: 'streak120',
       label: '120-dagenreeks',
-      description: '120 dagen op rij',
+      description: tr('profile.profile_stats.120-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -208,8 +209,8 @@ abstract final class BadgeCatalog {
     ),
     'verified': BadgeDefinition(
       id: 'verified',
-      label: 'Geverifieerd',
-      description: 'Geverifieerd account',
+      label: tr('profile.profile_stats.geverifieerd'),
+      description: tr('profile.profile_stats.geverifieerd-account'),
       icon: Icons.verified_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -218,8 +219,8 @@ abstract final class BadgeCatalog {
     ),
     'contributor': BadgeDefinition(
       id: 'contributor',
-      label: 'Bijdrager',
-      description: 'Bijdrage aan een studie',
+      label: tr('profile.profile_stats.bijdrager'),
+      description: tr('profile.profile_stats.bijdrage-aan-een-studie'),
       icon: Icons.star_outline,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -228,8 +229,8 @@ abstract final class BadgeCatalog {
     ),
     'completed1': BadgeDefinition(
       id: 'completed1',
-      label: 'Studie af',
-      description: 'Een bijbelstudie voltooid',
+      label: tr('profile.profile_stats.studie-af'),
+      description: tr('profile.profile_stats.een-bijbelstudie-voltooid'),
       icon: Icons.workspace_premium_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -239,8 +240,8 @@ abstract final class BadgeCatalog {
     ),
     'completed5': BadgeDefinition(
       id: 'completed5',
-      label: 'Vijf studies af',
-      description: '5 studies voltooid',
+      label: tr('profile.profile_stats.vijf-studies-af'),
+      description: tr('profile.profile_stats.5-studies-voltooid'),
       icon: Icons.workspace_premium_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -249,8 +250,8 @@ abstract final class BadgeCatalog {
     ),
     'completed10': BadgeDefinition(
       id: 'completed10',
-      label: 'Tien studies af',
-      description: '10 studies voltooid',
+      label: tr('profile.profile_stats.tien-studies-af'),
+      description: tr('profile.profile_stats.10-studies-voltooid'),
       icon: Icons.workspace_premium_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -259,8 +260,8 @@ abstract final class BadgeCatalog {
     ),
     'bibleyear': BadgeDefinition(
       id: 'bibleyear',
-      label: 'Hele Bijbel gelezen',
-      description: 'Bijbel in een jaar voltooid',
+      label: tr('profile.profile_stats.hele-bijbel-gelezen'),
+      description: tr('profile.profile_stats.bijbel-in-een-jaar-voltooid'),
       icon: Icons.menu_book_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -269,8 +270,8 @@ abstract final class BadgeCatalog {
     ),
     'points100': BadgeDefinition(
       id: 'points100',
-      label: '100 XP',
-      description: '100 XP verdiend',
+      label: tr('profile.profile_stats.100-xp'),
+      description: tr('profile.profile_stats.100-xp-verdiend'),
       icon: Icons.bolt_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -279,8 +280,8 @@ abstract final class BadgeCatalog {
     ),
     'points500': BadgeDefinition(
       id: 'points500',
-      label: '500 XP',
-      description: '500 XP verdiend',
+      label: tr('profile.profile_stats.500-xp'),
+      description: tr('profile.profile_stats.500-xp-verdiend'),
       icon: Icons.bolt_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -289,8 +290,8 @@ abstract final class BadgeCatalog {
     ),
     'points1000': BadgeDefinition(
       id: 'points1000',
-      label: '1000 XP',
-      description: '1000 XP verdiend',
+      label: tr('profile.profile_stats.1000-xp'),
+      description: tr('profile.profile_stats.1000-xp-verdiend'),
       icon: Icons.bolt_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -299,8 +300,8 @@ abstract final class BadgeCatalog {
     ),
     'premium': BadgeDefinition(
       id: 'premium',
-      label: 'Pro-lid',
-      description: 'Pro-abonnement',
+      label: tr('profile.profile_stats.pro-lid'),
+      description: tr('profile.profile_stats.pro-abonnement'),
       icon: Icons.workspace_premium_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -309,8 +310,8 @@ abstract final class BadgeCatalog {
     ),
     'invite': BadgeDefinition(
       id: 'invite',
-      label: 'Uitnodiger',
-      description: 'Een vriend uitgenodigd',
+      label: tr('profile.profile_stats.uitnodiger'),
+      description: tr('profile.profile_stats.een-vriend-uitgenodigd'),
       icon: Icons.person_add_alt_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -319,8 +320,8 @@ abstract final class BadgeCatalog {
     ),
     'commenter': BadgeDefinition(
       id: 'commenter',
-      label: 'Deelnemer',
-      description: 'Een bericht geplaatst',
+      label: tr('profile.profile_stats.deelnemer'),
+      description: tr('profile.profile_stats.een-bericht-geplaatst'),
       icon: Icons.chat_bubble_outline,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -329,8 +330,8 @@ abstract final class BadgeCatalog {
     ),
     'profilepic': BadgeDefinition(
       id: 'profilepic',
-      label: 'Profielfoto',
-      description: 'Profielfoto ingesteld',
+      label: tr('profile.profile_stats.profielfoto'),
+      description: tr('profile.profile_stats.profielfoto-ingesteld'),
       icon: Icons.photo_camera_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.awarded,
@@ -339,8 +340,8 @@ abstract final class BadgeCatalog {
     ),
     'firstlesson': BadgeDefinition(
       id: 'firstlesson',
-      label: 'Eerste les',
-      description: 'Eerste les afgerond',
+      label: tr('profile.profile_stats.eerste-les'),
+      description: tr('profile.profile_stats.eerste-les-afgerond'),
       icon: Icons.school_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -350,8 +351,8 @@ abstract final class BadgeCatalog {
     ),
     'tester': BadgeDefinition(
       id: 'tester',
-      label: 'Bètatester',
-      description: 'Bètatester',
+      label: tr('profile.profile_stats.betatester'),
+      description: tr('profile.profile_stats.betatester'),
       icon: Icons.science_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.awarded,
@@ -360,8 +361,8 @@ abstract final class BadgeCatalog {
     ),
     'anniversary': BadgeDefinition(
       id: 'anniversary',
-      label: 'Eén jaar lid',
-      description: 'Eén jaar lid',
+      label: tr('profile.profile_stats.een-jaar-lid'),
+      description: tr('profile.profile_stats.een-jaar-lid'),
       icon: Icons.celebration_outlined,
       tone: BadgeTone.positive,
       track: BadgeTrack.awarded,
@@ -371,11 +372,11 @@ abstract final class BadgeCatalog {
   };
 
   /// Milestones measured against [ProfileStats], which only the app keeps.
-  static const List<BadgeDefinition> milestones = [
+  static final List<BadgeDefinition> milestones = [
     BadgeDefinition(
       id: 'streak3',
-      label: 'Op dreef',
-      description: '3 dagen op rij gelezen',
+      label: tr('profile.profile_stats.op-dreef'),
+      description: tr('profile.profile_stats.3-dagen-op-rij-gelezen'),
       icon: Icons.local_fire_department_outlined,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -384,8 +385,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'streak7',
-      label: 'Week vol',
-      description: '7 dagen op rij gelezen',
+      label: tr('profile.profile_stats.week-vol'),
+      description: tr('profile.profile_stats.7-dagen-op-rij-gelezen'),
       icon: Icons.local_fire_department,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -395,8 +396,8 @@ abstract final class BadgeCatalog {
     // The website's 30 days: [resolve] shows the one in [serverBadges].
     BadgeDefinition(
       id: 'streak30',
-      label: 'Maand vol',
-      description: '30 dagen op rij gelezen',
+      label: tr('profile.profile_stats.maand-vol'),
+      description: tr('profile.profile_stats.30-dagen-op-rij-gelezen'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
       track: BadgeTrack.streak,
@@ -405,8 +406,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'books5',
-      label: 'Ontdekker',
-      description: '5 bijbelboeken geopend',
+      label: tr('profile.profile_stats.ontdekker'),
+      description: tr('profile.profile_stats.5-bijbelboeken-geopend'),
       icon: Icons.explore_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.books,
@@ -415,8 +416,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'books20',
-      label: 'Doorlezer',
-      description: '20 bijbelboeken geopend',
+      label: tr('profile.profile_stats.doorlezer'),
+      description: tr('profile.profile_stats.20-bijbelboeken-geopend'),
       icon: Icons.auto_stories_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.books,
@@ -425,8 +426,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'books66',
-      label: 'Hele Bijbel',
-      description: 'Alle 66 boeken geopend',
+      label: tr('profile.profile_stats.hele-bijbel'),
+      description: tr('profile.profile_stats.alle-66-boeken-geopend'),
       icon: Icons.menu_book_outlined,
       tone: BadgeTone.teal,
       track: BadgeTrack.books,
@@ -435,8 +436,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'chapters50',
-      label: 'Vijftig',
-      description: '50 hoofdstukken gelezen',
+      label: tr('profile.profile_stats.vijftig'),
+      description: tr('profile.profile_stats.50-hoofdstukken-gelezen'),
       icon: Icons.layers_outlined,
       tone: BadgeTone.positive,
       track: BadgeTrack.chapters,
@@ -445,8 +446,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'notes10',
-      label: 'Aantekenaar',
-      description: '10 notities geschreven',
+      label: tr('profile.profile_stats.aantekenaar'),
+      description: tr('profile.profile_stats.10-notities-geschreven'),
       icon: Icons.edit_note_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.notes,
@@ -455,8 +456,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'notes50',
-      label: 'Schrijver',
-      description: '50 notities geschreven',
+      label: tr('profile.profile_stats.schrijver'),
+      description: tr('profile.profile_stats.50-notities-geschreven'),
       icon: Icons.history_edu_outlined,
       tone: BadgeTone.ai,
       track: BadgeTrack.notes,
@@ -465,8 +466,8 @@ abstract final class BadgeCatalog {
     ),
     BadgeDefinition(
       id: 'highlights25',
-      label: 'Markeerder',
-      description: '25 verzen gemarkeerd',
+      label: tr('profile.profile_stats.markeerder'),
+      description: tr('profile.profile_stats.25-verzen-gemarkeerd'),
       icon: Icons.brush_outlined,
       tone: BadgeTone.positive,
       track: BadgeTrack.highlights,
@@ -479,8 +480,8 @@ abstract final class BadgeCatalog {
   /// award still shows up instead of silently disappearing.
   static BadgeDefinition _awarded(String id) => BadgeDefinition(
     id: id,
-    label: 'Beloning',
-    description: 'Toegekend door BijbelStudie',
+    label: tr('profile.profile_stats.beloning'),
+    description: tr('profile.profile_stats.toegekend-door-bijbelstudie'),
     icon: Icons.military_tech_outlined,
     tone: BadgeTone.ai,
     track: BadgeTrack.awarded,

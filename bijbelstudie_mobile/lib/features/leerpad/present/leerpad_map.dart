@@ -11,6 +11,7 @@ import '../../learn/present/learn_ui.dart';
 import '../data/leerpad_data.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 const _sea = Color(0xFFBFDCE3);
 const _land = Color(0xFFF1ECDD);
@@ -23,9 +24,9 @@ class LeerpadLand extends ConsumerWidget {
   /// Places with a label of their own: a region name next to one is left out.
   final List<BiblePlace> avoid;
 
-  static const _names = <(String, double, double)>[
-    ('Middellandse Zee', 32.55, 34.35),
-    ('Dode Zee', 31.45, 35.49),
+  static final _names = <(String, double, double)>[
+    (tr('leerpad.leerpad_map.middellandse-zee'), 32.55, 34.35),
+    (tr('leerpad.leerpad_map.dode-zee'), 31.45, 35.49),
     ('GALILEA', 32.92, 35.32),
     ('SAMARIA', 32.2, 35.2),
     ('JUDEA', 31.55, 34.98),
@@ -116,13 +117,13 @@ class MapCredit extends StatelessWidget {
   const MapCredit({super.key});
 
   @override
-  Widget build(BuildContext context) => const Align(
+  Widget build(BuildContext context) => Align(
     alignment: Alignment.bottomRight,
     child: Padding(
-      padding: EdgeInsets.fromLTRB(0, 0, 10, 5),
+      padding: const EdgeInsets.fromLTRB(0, 0, 10, 5),
       child: Text(
-        'OpenBible.info (CC BY) · Natural Earth',
-        style: TextStyle(
+        tr('leerpad.leerpad_map.openbible-info-cc-by-natural-earth'),
+        style: const TextStyle(
           fontFamily: AppTheme.sansFontName,
           fontSize: 9,
           color: Color(0xFF4B5563),
@@ -326,7 +327,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
       children: [
         LesEyebrow(
           _tasks.length > 1
-              ? 'Plaats ${_task + 1} van ${_tasks.length}'
+              ? tr('leerpad.leerpad_map.plaats-van', {'task': _task + 1, 'tasks': _tasks.length})
               : step.stage,
         ),
         const SizedBox(height: 4),
@@ -400,7 +401,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
           Padding(
             padding: const EdgeInsets.only(top: 12),
             child: LearnButton(
-              label: 'Volgende plaats',
+              label: tr('leerpad.leerpad_map.volgende-plaats'),
               kind: LearnBtnKind.secondary,
               onPressed: _nextTask,
             ),
@@ -413,7 +414,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
     final tapped = _tapped;
     if (tapped == null) {
       return Text(
-        'Tik op een plaats op de kaart.',
+        tr('leerpad.leerpad_map.tik-op-een-plaats-op-de'),
         key: const ValueKey('hint'),
         style: LesText.meta,
       );
@@ -422,7 +423,7 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
         ? task!.exp
         : task == null
         ? widget.step.notes[tapped] ?? tapped
-        : 'Dit is $tapped. Probeer nog eens een andere plaats.';
+        : tr('leerpad.leerpad_map.dit-is-probeer-nog-eens-een', {'tapped': tapped});
     return Semantics(
       key: ValueKey('$tapped-$_solved'),
       liveRegion: true,

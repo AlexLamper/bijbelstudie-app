@@ -5,6 +5,7 @@ import '../../auth/present/auth_controller.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../data/ranking_repository.dart';
 import '../domain/ranking.dart';
+import '../../../i18n/i18n.dart';
 
 final rankingProvider =
     FutureProvider.autoDispose.family<Ranking?, RankingPeriod>((ref, period) {
@@ -59,7 +60,7 @@ Future<void> chooseRanking(
       await ref.read(rankingChoiceProvider.notifier).choose(participate);
   if (!saved) {
     messenger?.showSnackBar(
-      const SnackBar(content: Text('Opslaan mislukt. Probeer het opnieuw.')),
+      SnackBar(content: Text(tr('ranking.ranking_providers.opslaan-mislukt-probeer-het-opnieuw'))),
     );
   }
 }

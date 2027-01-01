@@ -17,6 +17,7 @@ import '../domain/profile_stats.dart';
 import 'badges_screen.dart';
 import 'reward_art.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// Debug/preview only: `--dart-define=PREVIEW=true --dart-define=PREVIEW_REWARD=true`
 /// plays the celebration once when the tab bar first appears.
@@ -84,7 +85,7 @@ RewardCelebrationData rewardDataForMilestone(
     final n = int.tryParse(id.substring(7));
     if (n != null) {
       return RewardCelebrationData(
-        headline: '$n ${n == 1 ? 'dag' : 'dagen'} op rij',
+        headline: tr('profile.reward_celebration.op-rij', {'n': n, 'dagen': n == 1 ? tr('profile.reward_celebration.dag') : tr('profile.reward_celebration.dagen')}),
         body: fallbackBody,
         medalNumber: n,
         tone: BadgeTone.flame,
@@ -145,8 +146,8 @@ Future<void> showRewardCelebrationPreview(BuildContext context) {
   return showRewardCelebration(
     context,
     RewardCelebrationData(
-      headline: '7 dagen op rij',
-      body: 'Elke dag van deze week heb je gelezen.',
+      headline: tr('profile.reward_celebration.7-dagen-op-rij'),
+      body: tr('profile.reward_celebration.elke-dag-van-deze-week-heb'),
       medalNumber: 7,
       tone: BadgeTone.flame,
       days: [
@@ -352,8 +353,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
     final what = data.body.replaceFirst(RegExp(r'\.$'), '');
     final box = button.findRenderObject();
     await Share.share(
-      'Ik heb de beloning "${data.headline}" behaald in BijbelStudie: '
-      '${what[0].toLowerCase()}${what.substring(1)}. https://www.bijbelstudie.io',
+      tr('profile.reward_celebration.ik-heb-de-beloning-behaald-in', {'headline': data.headline, 'what': what[0].toLowerCase(), 'substring': what.substring(1)}),
       sharePositionOrigin: box is RenderBox
           ? box.localToGlobal(Offset.zero) & box.size
           : null,
@@ -454,7 +454,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
 
   Widget _medal(RewardCelebrationData data, double scale) => Semantics(
     button: true,
-    label: 'Medaille ${data.headline}, tik om hem te draaien',
+    label: tr('profile.reward_celebration.medaille-tik-om-hem-te-draaien', {'headline': data.headline}),
     child: GestureDetector(
       behavior: HitTestBehavior.opaque,
       onTap: _spin,
@@ -481,7 +481,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
             _intro,
             delay: 1450,
             child: Text(
-              data.title ?? 'Gefeliciteerd!',
+              data.title ?? tr('profile.reward_celebration.gefeliciteerd'),
               textAlign: TextAlign.center,
               style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
             ),
@@ -526,7 +526,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
               width: 136,
               child: Builder(
                 builder: (button) => AppButton(
-                  label: 'Delen',
+                  label: tr('profile.reward_celebration.delen'),
                   kind: AppButtonKind.secondary,
                   size: AppButtonSize.large,
                   leadingWidget: LucideIcon(
@@ -542,7 +542,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
             Expanded(
               child: AppButton(
                 key: const ValueKey('rewardCelebrationButton'),
-                label: 'Verder',
+                label: tr('profile.reward_celebration.verder'),
                 size: AppButtonSize.large,
                 onPressed: _dismiss,
               ),
@@ -551,7 +551,7 @@ class _RewardCelebrationState extends ConsumerState<RewardCelebration>
         ),
         const SizedBox(height: 8),
         AppButton(
-          label: 'Bekijk al je beloningen',
+          label: tr('profile.reward_celebration.bekijk-al-je-beloningen'),
           kind: AppButtonKind.text,
           onPressed: () => _dismiss(toBadges: true),
         ),

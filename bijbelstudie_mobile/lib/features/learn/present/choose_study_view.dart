@@ -18,11 +18,12 @@ import 'chapter_sheet.dart';
 import 'learn_ui.dart';
 import 'path_art/path_art_view.dart';
 import 'study_banner_surface.dart';
+import '../../../i18n/i18n.dart';
 
-String _lessons(int n) => n == 1 ? '1 les' : '$n lessen';
+String _lessons(int n) => n == 1 ? tr('learn.choose_study_view.1-les') : tr('learn.choose_study_view.lessen', {'n': n});
 String _chapters(_Book b) {
   final n = BibleBooks.chaptersIn(BibleBooks.all[b.position]);
-  return '$n ${n == 1 ? 'hoofdstuk' : 'hoofdstukken'}';
+  return '$n ${n == 1 ? tr('learn.choose_study_view.hoofdstuk') : tr('learn.choose_study_view.hoofdstukken')}';
 }
 
 /// A bible book as a study, with how far the reader is in it.
@@ -45,8 +46,8 @@ class _Book {
   bool get busy => done > 0 && !complete;
   double get share => study.lessonCount == 0 ? 0 : done / study.lessonCount;
   String get lessons => _lessons(study.lessonCount);
-  String get ready => '$done van ${study.lessonCount} klaar';
-  String get line => complete ? '$lessons klaar' : (busy ? ready : lessons);
+  String get ready => tr('learn.choose_study_view.van-klaar', {'done': done, 'lessonCount': study.lessonCount});
+  String get line => complete ? tr('learn.choose_study_view.klaar', {'lessons': lessons}) : (busy ? ready : lessons);
 
   /// As a book to follow, lesson by lesson.
   BookTileData asStudy({required bool now}) => BookTileData(
@@ -57,7 +58,7 @@ class _Book {
     complete: complete,
     spoken:
         '$title, ${done > 0 ? ready : lessons}'
-        '${now ? ', dit boek volg je nu' : ''}',
+        '${now ? tr('learn.choose_study_view.dit-boek-volg-je-nu') : ''}',
   );
 
   /// As a book to pick one chapter from.
@@ -239,7 +240,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
     return Column(
       children: [
         PageHeader(
-          title: widget.onBack == null ? 'Studie' : 'Wat wil je studeren?',
+          title: widget.onBack == null ? tr('learn.choose_study_view.studie') : tr('learn.choose_study_view.wat-wil-je-studeren'),
           onBack: widget.onBack,
           surface: true,
           hairline: true,
@@ -254,7 +255,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                 sliver: SliverList.list(
                   children: [
                     if (widget.onBack == null) ...[
-                      Text('Wat wil je studeren?', style: AppTheme.h1),
+                      Text(tr('learn.choose_study_view.wat-wil-je-studeren'), style: AppTheme.h1),
                       const SizedBox(height: 12),
                     ],
                     _KindSwitch(
@@ -291,7 +292,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                   padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
                   sliver: SliverList.list(
                     children: [
-                      Text('Goed om mee te beginnen', style: AppTheme.h2),
+                      Text(tr('learn.choose_study_view.goed-om-mee-te-beginnen'), style: AppTheme.h2),
                       const SizedBox(height: 10),
                       BookPairs(
                         gap: 10,
@@ -314,13 +315,13 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                         ? Column(
                             children: [
                               Text(
-                                'De bijbelboeken laden niet. Controleer je verbinding.',
+                                tr('learn.choose_study_view.de-bijbelboeken-laden-niet-controleer-je'),
                                 textAlign: TextAlign.center,
                                 style: AppTheme.body,
                               ),
                               const SizedBox(height: 12),
                               LearnButton(
-                                label: 'Opnieuw proberen',
+                                label: tr('learn.choose_study_view.opnieuw-proberen'),
                                 kind: LearnBtnKind.secondary,
                                 size: AppButtonSize.small,
                                 expand: false,
@@ -341,13 +342,13 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                         const ArtPicture('lamp', size: 112),
                         const SizedBox(height: 12),
                         Text(
-                          'Niets gevonden. Probeer de naam van een bijbelboek.',
+                          tr('learn.choose_study_view.niets-gevonden-probeer-de-naam-van'),
                           textAlign: TextAlign.center,
                           style: AppTheme.body,
                         ),
                         const SizedBox(height: 12),
                         LearnButton(
-                          label: 'Laat alle bijbelboeken zien',
+                          label: tr('learn.choose_study_view.laat-alle-bijbelboeken-zien'),
                           kind: LearnBtnKind.secondary,
                           size: AppButtonSize.small,
                           expand: false,
@@ -358,9 +359,9 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
                   ),
                 )
               else
-                for (final (name, old) in const [
-                  ('Oude Testament', true),
-                  ('Nieuwe Testament', false),
+                for (final (name, old) in [
+                  (tr('learn.choose_study_view.oude-testament'), true),
+                  (tr('learn.choose_study_view.nieuwe-testament'), false),
                 ])
                   if (hits.any((b) => b.old == old))
                     _testamentSliver(
@@ -383,7 +384,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
       children: [
         BookSearchField(
           controller: _search,
-          hint: _single ? 'Bijvoorbeeld Openbaring 7' : 'Zoek een bijbelboek',
+          hint: _single ? tr('learn.choose_study_view.bijvoorbeeld-openbaring-7') : tr('learn.choose_study_view.zoek-een-bijbelboek'),
           onChanged: () => setState(() {}),
           onSubmit: () {
             final chapter = chaptersFor(_search.text).firstOrNull;
@@ -396,7 +397,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
         ),
         const SizedBox(height: 6),
         BookSegments(
-          labels: const ['Alle', 'Oude Testament', 'Nieuwe Testament'],
+          labels: [tr('learn.choose_study_view.alle'), tr('learn.choose_study_view.oude-testament'), tr('learn.choose_study_view.nieuwe-testament')],
           selected: _testament,
           onChanged: (i) => setState(() => _testament = i),
         ),
@@ -454,13 +455,13 @@ class _KindSwitch extends StatelessWidget {
     return BookPairs(
       gap: 10,
       children: [
-        for (final (value, icon, title, text) in const [
-          (false, LucideIcons.library, 'Heel boek', 'Les voor les, op je pad'),
+        for (final (value, icon, title, text) in [
+          (false, LucideIcons.library, tr('learn.choose_study_view.heel-boek'), tr('learn.choose_study_view.les-voor-les-op-je-pad')),
           (
             true,
             LucideIcons.fileText,
-            'Eén hoofdstuk',
-            'Los, je pad blijft staan',
+            tr('learn.choose_study_view.een-hoofdstuk'),
+            tr('learn.choose_study_view.los-je-pad-blijft-staan'),
           ),
         ])
           _anchored(
@@ -550,7 +551,7 @@ class _Following extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       button: true,
-      label: '${book.title} volg je nu, ${book.ready}. Terug naar je pad',
+      label: tr('learn.choose_study_view.volg-je-nu-terug-naar-je', {'book': book.title, 'ready': book.ready}),
       excludeSemantics: true,
       child: StudyBannerSurface(
         image: book.study.image,
@@ -570,7 +571,7 @@ class _Following extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'DIT BOEK VOLG JE NU',
+                            tr('learn.choose_study_view.dit-boek-volg-je-nu-2'),
                             style: AppTheme.eyebrow.copyWith(
                               height: 1.4,
                               color: Colors.white,
@@ -690,14 +691,14 @@ class _BookSheetState extends State<_BookSheet> {
         Center(child: ArtPicture(book.art, size: 124)),
         const SizedBox(height: 8),
         LearnEyebrow(
-          '${book.old ? 'Oude' : 'Nieuwe'} Testament - ${book.group}',
+          tr('learn.choose_study_view.testament', {'nieuwe': book.old ? tr('learn.choose_study_view.oude') : tr('learn.choose_study_view.nieuwe'), 'group': book.group}),
           center: true,
         ),
         const SizedBox(height: 2),
         Text(book.title, textAlign: TextAlign.center, style: AppTheme.h1),
         const SizedBox(height: 2),
         Text(
-          '${book.lessons} · ±${study.avgMinutes} min per les',
+          tr('learn.choose_study_view.min-per-les', {'lessons': book.lessons, 'avgMinutes': study.avgMinutes}),
           textAlign: TextAlign.center,
           style: AppTheme.meta,
         ),
@@ -726,10 +727,10 @@ class _BookSheetState extends State<_BookSheet> {
         if (study.firstLessons.isNotEmpty) ...[
           Text(
             count > 3
-                ? 'De eerste lessen'
+                ? tr('learn.choose_study_view.de-eerste-lessen')
                 : count == 1
-                ? 'De les'
-                : 'De lessen',
+                ? tr('learn.choose_study_view.de-les')
+                : tr('learn.choose_study_view.de-lessen'),
             style: AppTheme.h3,
           ),
           const SizedBox(height: 2),
@@ -776,7 +777,7 @@ class _BookSheetState extends State<_BookSheet> {
           Semantics(
             liveRegion: true,
             child: Text(
-              'Kiezen is niet gelukt. Probeer het opnieuw.',
+              tr('learn.choose_study_view.kiezen-is-niet-gelukt-probeer-het'),
               textAlign: TextAlign.center,
               style: AppTheme.meta.copyWith(color: AppTheme.danger),
             ),
@@ -784,7 +785,7 @@ class _BookSheetState extends State<_BookSheet> {
         ],
         const SizedBox(height: 14),
         LearnButton(
-          label: '${book.busy ? 'Verder' : 'Begin'} met ${book.title}',
+          label: tr('learn.choose_study_view.met', {'begin': book.busy ? tr('learn.choose_study_view.verder') : tr('learn.choose_study_view.begin'), 'book': book.title}),
           trailing: Icons.arrow_forward_rounded,
           onPressed: _busy ? null : _begin,
         ),
@@ -792,7 +793,7 @@ class _BookSheetState extends State<_BookSheet> {
         TourAnchor(
           id: TourAnchorIds.learnBookChapters,
           child: LearnButton(
-            label: 'Kies een hoofdstuk',
+            label: tr('learn.choose_study_view.kies-een-hoofdstuk'),
             kind: LearnBtnKind.text,
             size: AppButtonSize.medium,
             onPressed: () {
@@ -806,9 +807,8 @@ class _BookSheetState extends State<_BookSheet> {
         const SizedBox(height: 2),
         Text(
           now
-              ? 'Dit boek volg je nu.'
-              : '${widget.following == null ? '' : 'Je volgt nu ${widget.following!.shortName}. '}'
-                    'Wisselen kan altijd. Je voortgang blijft bewaard.',
+              ? tr('learn.choose_study_view.dit-boek-volg-je-nu-3')
+              : tr('learn.choose_study_view.wisselen-kan-altijd-je-voortgang-blijft', {'following': widget.following == null ? '' : tr('learn.choose_study_view.je-volgt-nu', {'shortName': widget.following!.shortName})}),
           textAlign: TextAlign.center,
           style: AppTheme.small,
         ),

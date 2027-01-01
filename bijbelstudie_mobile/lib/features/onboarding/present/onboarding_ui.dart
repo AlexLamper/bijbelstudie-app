@@ -6,6 +6,7 @@ import '../../../core/ui/pressable.dart';
 import '../../learn/present/path_art/art_layout.dart';
 import '../../learn/present/path_art/path_art.dart';
 import '../../learn/present/path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
 /// Building blocks for the onboarding (intro, login, the questions, the trial
 /// screen), matching the approved Claude Design canvas of Dec 2026.
@@ -85,7 +86,7 @@ class OnboardingProgress extends StatelessWidget {
     AppTheme.dependOn(context);
     final still = MediaQuery.disableAnimationsOf(context);
     return Semantics(
-      label: 'Voortgang',
+      label: tr('onboarding.onboarding_ui.voortgang'),
       value: '${(value * 100).round()}%',
       child: ClipRRect(
         borderRadius: BorderRadius.circular(999),

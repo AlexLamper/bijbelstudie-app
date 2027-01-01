@@ -4,13 +4,15 @@
 /// plain values it hands around.
 library;
 
+import '../../../i18n/i18n.dart';
+
 /// The three playlists. A track plays on into the next one of its own kind.
 enum MusicCategory {
-  piano('Piano', '<path d="M3 5h18v14H3z"/><path d="M8 5v8"/><path d="M12 5v14"/>'
+  piano('music.music_models.piano', '<path d="M3 5h18v14H3z"/><path d="M8 5v8"/><path d="M12 5v14"/>'
       '<path d="M16 5v8"/>'),
-  lofi('Lofi', '<path d="M3 14v-2a9 9 0 0 1 18 0v2"/>'
+  lofi('music.music_models.lofi', '<path d="M3 14v-2a9 9 0 0 1 18 0v2"/>'
       '<path d="M3 14h3v6H4a1 1 0 0 1-1-1z"/><path d="M21 14h-3v6h2a1 1 0 0 0 1-1z"/>'),
-  organ('Orgel', '<path d="M5 20v-8"/><path d="M9 20V8"/><path d="M12 20V4"/>'
+  organ('music.music_models.orgel', '<path d="M5 20v-8"/><path d="M9 20V8"/><path d="M12 20V4"/>'
       '<path d="M15 20V8"/><path d="M19 20v-8"/><path d="M3 20h18"/>');
 
   const MusicCategory(this.labelKey, this.iconPaths);

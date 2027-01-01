@@ -5,21 +5,22 @@ import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import 'path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
 /// The tiles, headings, search field and switch that every list of the
 /// sixty-six books shares: "Wat wil je studeren?" on Studie and "Je Bijbel".
 
 /// The books by kind, with the place of the first and the last of them in
 /// [BibleBooks.all].
-const bookGroups = <(String, int, int)>[
-  ('De Wet', 0, 4),
-  ('Geschiedenis', 5, 16),
-  ('Poëzie en wijsheid', 17, 21),
-  ('Grote profeten', 22, 26),
-  ('Kleine profeten', 27, 38),
-  ('Evangeliën en Handelingen', 39, 43),
-  ('Brieven van Paulus', 44, 56),
-  ('Andere brieven en Openbaring', 57, 65),
+final bookGroups = <(String, int, int)>[
+  (tr('learn.book_tiles.de-wet'), 0, 4),
+  (tr('learn.book_tiles.geschiedenis'), 5, 16),
+  (tr('learn.book_tiles.poezie-en-wijsheid'), 17, 21),
+  (tr('learn.book_tiles.grote-profeten'), 22, 26),
+  (tr('learn.book_tiles.kleine-profeten'), 27, 38),
+  (tr('learn.book_tiles.evangelien-en-handelingen'), 39, 43),
+  (tr('learn.book_tiles.brieven-van-paulus'), 44, 56),
+  (tr('learn.book_tiles.andere-brieven-en-openbaring'), 57, 65),
 ];
 
 /// The drawing that stands for each book, in the order of [BibleBooks.all].
@@ -237,7 +238,7 @@ class TestamentHeading extends StatelessWidget {
       crossAxisAlignment: WrapCrossAlignment.end,
       children: [
         Semantics(header: true, child: Text(name, style: AppTheme.h2)),
-        Text(count == 1 ? '1 boek' : '$count boeken', style: AppTheme.meta),
+        Text(count == 1 ? tr('learn.book_tiles.1-boek') : tr('learn.book_tiles.boeken', {'count': count}), style: AppTheme.meta),
       ],
     );
   }
@@ -301,7 +302,7 @@ class BookSearchField extends StatelessWidget {
         isDense: true,
         filled: true,
         fillColor: AppTheme.surface,
-        hintText: hint ?? 'Zoek een bijbelboek',
+        hintText: hint ?? tr('learn.book_tiles.zoek-een-bijbelboek'),
         hintStyle: AppTheme.body.copyWith(
           fontSize: 15,
           color: AppTheme.inkFaint,
@@ -327,7 +328,7 @@ class BookSearchField extends StatelessWidget {
         suffixIcon: controller.text.isEmpty
             ? null
             : IconButton(
-                tooltip: 'Zoekveld leegmaken',
+                tooltip: tr('learn.book_tiles.zoekveld-leegmaken'),
                 visualDensity: VisualDensity.compact,
                 onPressed: () {
                   controller.clear();

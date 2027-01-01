@@ -2,13 +2,14 @@ import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// What there is to try, kept to four lines. Each one is Pro in the app.
-const _kTry = [
-  'Alle vijf de commentaren bij elk hoofdstuk',
-  'De grondtekst in het Hebreeuws en Grieks',
-  'Tot 200 vragen per dag aan de AI-assistent',
-  'Rustige muziek terwijl je leest',
+final _kTry = [
+  tr('premium.trial_announcement_sheet.alle-vijf-de-commentaren-bij-elk'),
+  tr('premium.trial_announcement_sheet.de-grondtekst-in-het-hebreeuws-en'),
+  tr('premium.trial_announcement_sheet.tot-200-vragen-per-dag-aan'),
+  tr('premium.trial_announcement_sheet.rustige-muziek-terwijl-je-leest'),
 ];
 
 /// "Je hebt 3 dagen Pro gekregen": once, when an account from before the
@@ -37,7 +38,7 @@ class TrialAnnouncementSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final today = daysUsed <= 1 ? 'Vandaag is de eerste.' : 'Vandaag is dag ${daysUsed.clamp(1, daysTotal)}.';
+    final today = daysUsed <= 1 ? tr('premium.trial_announcement_sheet.vandaag-is-de-eerste') : tr('premium.trial_announcement_sheet.vandaag-is-dag', {'daysTotal': daysUsed.clamp(1, daysTotal)});
     return SafeArea(
       top: false,
       child: Padding(
@@ -54,19 +55,18 @@ class TrialAnnouncementSheet extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 18),
-            SiteBadge.teal('BijbelStudie Pro', icon: Icons.workspace_premium_outlined),
+            SiteBadge.teal(tr('premium.trial_announcement_sheet.bijbelstudie-pro'), icon: Icons.workspace_premium_outlined),
             const SizedBox(height: 12),
             Semantics(
               header: true,
               child: Text(
-                'Je hebt $daysTotal dagen Pro gekregen',
+                tr('premium.trial_announcement_sheet.je-hebt-dagen-pro-gekregen', {'daysTotal': daysTotal}),
                 style: AppTheme.displaySmall.copyWith(fontSize: 24, height: 1.2, letterSpacing: -0.4),
               ),
             ),
             const SizedBox(height: 8),
             Text(
-              'Op de eerste $daysTotal dagen waarop je BijbelStudie opent, kun je alles van Pro gebruiken. '
-              '$today Probeer bijvoorbeeld:',
+              tr('premium.trial_announcement_sheet.op-de-eerste-dagen-waarop-je', {'daysTotal': daysTotal, 'today': today}),
               style: AppTheme.bodyMuted.copyWith(color: AppTheme.inkSoft),
             ),
             const SizedBox(height: 14),
@@ -86,12 +86,11 @@ class TrialAnnouncementSheet extends StatelessWidget {
             ],
             const SizedBox(height: 6),
             Text(
-              'Daarna ga je vanzelf verder met de gratis versie. Van wat je het meest gebruikte, '
-              'houd je dan een klein dagelijks deel.',
+              tr('premium.trial_announcement_sheet.daarna-ga-je-vanzelf-verder-met'),
               style: AppTheme.caption.copyWith(fontSize: 12.5, color: AppTheme.inkSoft),
             ),
             const SizedBox(height: 18),
-            SiteButton(label: 'Aan de slag', onPressed: () => Navigator.of(context).pop()),
+            SiteButton(label: tr('premium.trial_announcement_sheet.aan-de-slag'), onPressed: () => Navigator.of(context).pop()),
           ],
         ),
       ),

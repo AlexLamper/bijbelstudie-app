@@ -11,6 +11,7 @@ import '../../study/present/study_pane_controller.dart';
 import '../data/dashboard_models.dart';
 import '../data/resume_link.dart';
 import '../data/resume_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// Opens a resume item's [href] in the app: a lesson or study route is pushed,
 /// a chapter is opened in the reader the way every other "lees hoofdstuk"
@@ -66,7 +67,7 @@ DashboardResume buildLocalResume({
             label: cursorStep.label,
           );
 
-    final lessonPart = total > 0 ? 'Les $day van $total' : 'Les $day';
+    final lessonPart = total > 0 ? tr('dashboard.resume_providers.les-van', {'day': day, 'total': total}) : tr('dashboard.resume_providers.les', {'day': day});
     final titlePart = lesson?.title.trim() ?? '';
 
     return DashboardResume(
@@ -83,7 +84,7 @@ DashboardResume buildLocalResume({
         // The website's wording (`lib/dashboardResume.ts`).
         // A lesson always opens at its first step in the app, so the label
         // must not promise a later one.
-        cta: step == null ? 'Verder met de les' : 'Begin les $day',
+        cta: step == null ? tr('dashboard.resume_providers.verder-met-de-les') : tr('dashboard.resume_providers.begin-les', {'day': day}),
         href: lessonLocation(study.id, day, cursorStep),
       ),
     );
@@ -107,24 +108,24 @@ DashboardResume buildLocalResume({
       primary: ResumeItem(
         kind: ResumeKind.chapter,
         title: '$book ${lastRead.chapter}',
-        subtitle: total == null ? null : '${read.clamp(0, total)} van $total hoofdstukken',
+        subtitle: total == null ? null : tr('dashboard.resume_providers.van-hoofdstukken', {'total': read.clamp(0, total), 'total2': total}),
         progress: total == null ? null : ResumeProgress(done: read.clamp(0, total), total: total),
-        cta: 'Verder lezen',
+        cta: tr('dashboard.resume_providers.verder-lezen'),
         href: href,
       ),
     );
   }
 
-  return const DashboardResume(primary: startResumeItem);
+  return DashboardResume(primary: startResumeItem);
 }
 
 /// The start prompt, word for word the website's (`START_ITEM` in
 /// `lib/dashboardResume.ts`). The card adds "Of begin met lezen" under it.
-const ResumeItem startResumeItem = ResumeItem(
+final ResumeItem startResumeItem = ResumeItem(
   kind: ResumeKind.start,
-  title: 'Kies een studie of begin met lezen',
-  subtitle: 'Je laatste les of hoofdstuk verschijnt hier',
-  cta: 'Kies een studie',
+  title: tr('dashboard.resume_providers.kies-een-studie-of-begin-met'),
+  subtitle: tr('dashboard.resume_providers.je-laatste-les-of-hoofdstuk-verschijnt'),
+  cta: tr('dashboard.resume_providers.kies-een-studie'),
   href: '/studies',
 );
 

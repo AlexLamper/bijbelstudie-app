@@ -10,6 +10,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../data/reverse_trial_repository.dart';
 import '../domain/personal_plan.dart';
 import 'pro_access_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Je Pro-dagen zitten erop": shown once, on the first open after a new
 /// account's reverse trial ended (`/pro-recap`, pushed by `ProPromoTrigger`).
@@ -81,13 +82,13 @@ class _TrialRecapScreenState extends ConsumerState<TrialRecapScreen> {
     final streak = _streak ?? 0;
 
     final stats = [
-      (Icons.menu_book_outlined, trial.usage.chapters, trial.usage.chapters == 1 ? 'hoofdstuk gelezen' : 'hoofdstukken gelezen'),
+      (Icons.menu_book_outlined, trial.usage.chapters, trial.usage.chapters == 1 ? tr('premium.trial_recap_screen.hoofdstuk-gelezen') : tr('premium.trial_recap_screen.hoofdstukken-gelezen')),
       // Lessons take the notes tile when they were the reader's thing.
       feature == ProFeature.studies
-          ? (Icons.school_outlined, trial.usage.lessons, trial.usage.lessons == 1 ? 'les gedaan' : 'lessen gedaan')
-          : (Icons.edit_note_outlined, trial.usage.notes, trial.usage.notes == 1 ? 'notitie' : 'notities'),
-      (Icons.auto_awesome_outlined, trial.usage.ai, trial.usage.ai == 1 ? 'AI-vraag' : 'AI-vragen'),
-      (Icons.local_fire_department_outlined, streak, streak == 1 ? 'dag op rij' : 'dagen op rij'),
+          ? (Icons.school_outlined, trial.usage.lessons, trial.usage.lessons == 1 ? tr('premium.trial_recap_screen.les-gedaan') : tr('premium.trial_recap_screen.lessen-gedaan'))
+          : (Icons.edit_note_outlined, trial.usage.notes, trial.usage.notes == 1 ? tr('premium.trial_recap_screen.notitie') : tr('premium.trial_recap_screen.notities')),
+      (Icons.auto_awesome_outlined, trial.usage.ai, trial.usage.ai == 1 ? tr('premium.trial_recap_screen.ai-vraag') : tr('premium.trial_recap_screen.ai-vragen')),
+      (Icons.local_fire_department_outlined, streak, streak == 1 ? tr('premium.trial_recap_screen.dag-op-rij') : tr('premium.trial_recap_screen.dagen-op-rij')),
     ];
 
     return Scaffold(
@@ -113,18 +114,18 @@ class _TrialRecapScreenState extends ConsumerState<TrialRecapScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          SiteBadge.teal('BijbelStudie Pro', icon: Icons.workspace_premium_outlined),
+                          SiteBadge.teal(tr('premium.trial_recap_screen.bijbelstudie-pro'), icon: Icons.workspace_premium_outlined),
                           const SizedBox(height: 14),
                           Semantics(
                             header: true,
                             child: Text(
-                              'Je Pro-dagen zitten erop',
+                              tr('premium.trial_recap_screen.je-pro-dagen-zitten-erop'),
                               style: AppTheme.displaySmall.copyWith(fontSize: 28, height: 1.15, letterSpacing: -0.4),
                             ),
                           ),
                           const SizedBox(height: 8),
                           Text(
-                            'Dit deed je in ${trial.daysUsed == 1 ? 'je ene dag' : 'je ${trial.daysUsed} dagen'} met Pro:',
+                            tr('premium.trial_recap_screen.dit-deed-je-in-met-pro', {'jeEne': trial.daysUsed == 1 ? tr('premium.trial_recap_screen.je-ene-dag') : tr('premium.trial_recap_screen.je-dagen', {'daysUsed': trial.daysUsed})}),
                             style: AppTheme.bodyMuted.copyWith(color: AppTheme.inkSoft),
                           ),
                           const SizedBox(height: 18),
@@ -141,7 +142,7 @@ class _TrialRecapScreenState extends ConsumerState<TrialRecapScreen> {
                           ),
                           const SizedBox(height: 24),
                           Text(
-                            'WAT ER NU VERANDERT',
+                            tr('premium.trial_recap_screen.wat-er-nu-verandert'),
                             style: AppTheme.caption.copyWith(
                               fontSize: 11.5,
                               fontWeight: FontWeight.w700,
@@ -156,7 +157,7 @@ class _TrialRecapScreenState extends ConsumerState<TrialRecapScreen> {
                                 style: AppTheme.bodyMuted.copyWith(color: AppTheme.ink, height: 1.45),
                                 children: [
                                   if (headline != null) TextSpan(text: '$headline. '),
-                                  TextSpan(text: 'Omdat je ${feature.name} het meest gebruikte, houd je daarvan gratis '),
+                                  TextSpan(text: tr('premium.trial_recap_screen.omdat-je-het-meest-gebruikte-houd', {'name': feature.name})),
                                   TextSpan(
                                     text: PersonalPlanCopy.limitLine(feature),
                                     style: AppTheme.bodyStrong.copyWith(height: 1.45),
@@ -166,10 +167,10 @@ class _TrialRecapScreenState extends ConsumerState<TrialRecapScreen> {
                               ),
                             )
                           else
-                            Text('Je gaat verder met de gratis versie.', style: AppTheme.bodyMuted.copyWith(color: AppTheme.ink, height: 1.45)),
+                            Text(tr('premium.trial_recap_screen.je-gaat-verder-met-de-gratis'), style: AppTheme.bodyMuted.copyWith(color: AppTheme.ink, height: 1.45)),
                           const SizedBox(height: 8),
                           Text(
-                            'Gratis blijft: ${PersonalPlanCopy.list(PersonalPlanCopy.freeIncludes(feature, limits))}.',
+                            tr('premium.trial_recap_screen.gratis-blijft', {'limits': PersonalPlanCopy.list(PersonalPlanCopy.freeIncludes(feature, limits))}),
                             style: AppTheme.caption.copyWith(fontSize: 13, height: 1.45, color: AppTheme.inkSoft),
                           ),
                         ],
@@ -184,12 +185,12 @@ class _TrialRecapScreenState extends ConsumerState<TrialRecapScreen> {
                   constraints: const BoxConstraints(maxWidth: 440),
                   child: Column(
                     children: [
-                      SiteButton(label: 'Houd Pro', onPressed: () => _upgrade(feature)),
+                      SiteButton(label: tr('premium.trial_recap_screen.houd-pro'), onPressed: () => _upgrade(feature)),
                       const SizedBox(height: 6),
                       TextButton(
                         onPressed: () => _continueFree(feature),
                         child: Text(
-                          'Gratis verder',
+                          tr('premium.trial_recap_screen.gratis-verder'),
                           style: AppTheme.buttonLabel.copyWith(color: AppTheme.inkSoft),
                         ),
                       ),

@@ -5,6 +5,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_widgets.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// The setup wizard's daily-goal step (`setup_flow_screen.dart`): 5, 10, 15
 /// or 20 minutes a day. Self-contained so the wizard only lists it.
@@ -19,11 +20,11 @@ class DailyGoalSetupStep extends ConsumerWidget {
 
   final EdgeInsets padding;
 
-  static const _hints = {
-    5: 'Rustig beginnen. Eén hoofdstuk of de tekst van de dag.',
-    10: 'Een hoofdstuk en even nadenken. Voor de meeste mensen goed te doen.',
-    15: 'Een hele les uit een studie.',
-    20: 'Diep erin, elke dag.',
+  static final _hints = {
+    5: tr('daily_goal.daily_goal_setup_step.rustig-beginnen-een-hoofdstuk-of-de'),
+    10: tr('daily_goal.daily_goal_setup_step.een-hoofdstuk-en-even-nadenken-voor'),
+    15: tr('daily_goal.daily_goal_setup_step.een-hele-les-uit-een-studie'),
+    20: tr('daily_goal.daily_goal_setup_step.diep-erin-elke-dag'),
   };
 
   @override
@@ -36,13 +37,12 @@ class DailyGoalSetupStep extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Eyebrow('Dagdoel'),
+          Eyebrow(tr('daily_goal.daily_goal_setup_step.dagdoel')),
           const SizedBox(height: 4),
-          Text('Hoeveel tijd wil je per dag lezen?', style: AppTheme.h1),
+          Text(tr('daily_goal.daily_goal_setup_step.hoeveel-tijd-wil-je-per-dag'), style: AppTheme.h1),
           const SizedBox(height: 8),
           Text(
-            'Een klein doel dat je echt haalt, werkt beter dan een groot doel. '
-            'Haal je het, dan krijg je 10 XP extra. Je kunt dit altijd aanpassen.',
+            tr('daily_goal.daily_goal_setup_step.een-klein-doel-dat-je-echt'),
             style: AppTheme.body,
           ),
           const SizedBox(height: 20),
@@ -53,7 +53,7 @@ class DailyGoalSetupStep extends ConsumerWidget {
                 ? Duration.zero
                 : const Duration(milliseconds: 200),
             child: Text(
-              hint ?? 'Minuten per dag',
+              hint ?? tr('daily_goal.daily_goal_setup_step.minuten-per-dag'),
               key: ValueKey(hint),
               style: AppTheme.meta,
             ),

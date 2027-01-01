@@ -11,6 +11,7 @@ import '../../friends/present/friends_error_card.dart';
 import '../../friends/present/friends_providers.dart';
 import '../../friends/present/friends_screen.dart';
 import 'widgets/missing_friends_card.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Bij je vrienden" on the Start tab, under the tekst van de dag: the two
 /// newest posts in the reader's vriendenkring, drawn by the very
@@ -45,13 +46,13 @@ class FriendsSection extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(2, 0, 2, 10),
           child: Row(
             children: [
-              Expanded(child: Text('Bij je vrienden', style: AppTheme.h2)),
+              Expanded(child: Text(tr('dashboard.friends_section.bij-je-vrienden'), style: AppTheme.h2)),
               GestureDetector(
                 behavior: HitTestBehavior.opaque,
                 onTap: () => context.push('/vriendenkring'),
                 child: Padding(
                   padding: const EdgeInsets.symmetric(vertical: 6),
-                  child: Text('Alles bekijken', style: AppTheme.link),
+                  child: Text(tr('dashboard.friends_section.alles-bekijken'), style: AppTheme.link),
                 ),
               ),
             ],

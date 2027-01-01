@@ -11,6 +11,7 @@ import 'leerpad_map.dart';
 import 'leerpad_questions.dart';
 import 'leerpad_reader_panel.dart';
 import 'leerpad_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// The chapter as a walk. The map on top travels along; below it the scene
 /// unfolds one beat per tap, with now and then a question back at the reader.
@@ -156,12 +157,12 @@ class _JourneyViewState extends State<JourneyView> {
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
           child: LearnButton(
             label: _waiting
-                ? 'Kies eerst een antwoord'
+                ? tr('leerpad.leerpad_journey.kies-eerst-een-antwoord')
                 : !sceneDone
-                ? 'Verder'
+                ? tr('leerpad.leerpad_journey.verder')
                 : last
-                ? 'Verhaal uit'
-                : 'Naar: ${_scenes[_scene + 1].title}',
+                ? tr('leerpad.leerpad_journey.verhaal-uit')
+                : tr('leerpad.leerpad_journey.naar', {'title': _scenes[_scene + 1].title}),
             kind: _waiting ? LearnBtnKind.off : LearnBtnKind.primary,
             trailing: _waiting ? null : Icons.arrow_forward_rounded,
             onPressed: _waiting ? null : _advance,
@@ -275,7 +276,7 @@ class _Trail extends StatelessWidget {
     AppTheme.dependOn(context);
     final still = MediaQuery.disableAnimationsOf(context);
     return Semantics(
-      label: 'Deel ${current + 1} van ${scenes.length}',
+      label: tr('leerpad.leerpad_journey.deel-van', {'current': current + 1, 'scenes': scenes.length}),
       excludeSemantics: true,
       child: Container(
         height: 48,
@@ -377,7 +378,7 @@ class _Ask extends StatelessWidget {
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    right ? 'Goed!' : 'Net niet',
+                    right ? tr('leerpad.leerpad_journey.goed') : tr('leerpad.leerpad_journey.net-niet'),
                     style: LesText.strong.copyWith(
                       fontSize: 16,
                       color: right ? AppTheme.positiveInk : AppTheme.danger,

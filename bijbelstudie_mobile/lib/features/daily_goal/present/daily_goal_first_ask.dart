@@ -9,6 +9,7 @@ import 'daily_goal_providers.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/primary_button.dart';
 import 'daily_goal_setup_step.dart';
+import '../../../i18n/i18n.dart';
 
 /// Asks the daily goal once, on Start, instead of in the onboarding (Alex,
 /// Dec 2026: "eerder daarna pas, wanneer je de app opent").
@@ -54,7 +55,7 @@ class _DailyGoalFirstAskState extends ConsumerState<DailyGoalFirstAsk> {
           backgroundColor: AppTheme.surface,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
           child: Semantics(
-            label: 'Dagdoel',
+            label: tr('daily_goal.daily_goal_first_ask.dagdoel'),
             explicitChildNodes: true,
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 420),
@@ -69,7 +70,7 @@ class _DailyGoalFirstAskState extends ConsumerState<DailyGoalFirstAsk> {
                       padding: EdgeInsets.only(bottom: 20),
                     ),
                     PrimaryButton(
-                      text: 'Klaar',
+                      text: tr('daily_goal.daily_goal_first_ask.klaar'),
                       onPressed: () => Navigator.of(context).pop(),
                     ),
                   ],

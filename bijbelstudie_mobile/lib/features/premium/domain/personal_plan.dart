@@ -10,16 +10,18 @@
 /// the same sentences the website uses, so the two clients never disagree.
 library;
 
+import '../../../i18n/i18n.dart';
+
 /// The five features the trial weighs. `id` is the server's string.
 enum ProFeature {
   /// The guided lessons. Free and unlimited for everyone but the reader whose
   /// personal limit they are: one NEW lesson a day, a begun one always
   /// finished.
-  studies('studies', 'de lessen'),
-  ai('ai', 'AI-vragen'),
-  notes('notes', 'notities'),
+  studies('studies', 'premium.personal_plan.de-lessen'),
+  ai('ai', 'premium.personal_plan.ai-vragen'),
+  notes('notes', 'premium.personal_plan.notities'),
   study('study', 'studiemateriaal'),
-  audio('audio', 'muziek en voorlezen');
+  audio('audio', 'premium.personal_plan.muziek-en-voorlezen');
 
   const ProFeature(this.id, this.nameKey);
 
@@ -227,87 +229,86 @@ class PersonalPlanCopy {
 
   static String _plural(int n, String one, String many) => '$n ${n == 1 ? one : many}';
 
-  static String _inDays(int days) => days > 0 ? ' in ${_plural(days, 'dag', 'dagen')}' : '';
+  static String _inDays(int days) => days > 0 ? tr('premium.personal_plan.in', {'dagen': _plural(days, tr('premium.personal_plan.dag'), tr('premium.personal_plan.dagen'))}) : '';
 
   /// "Je stelde 9 vragen aan de AI in 3 dagen". Null when there is nothing to say.
   static String? headline(ProFeature feature, TrialUsage usage, int days) {
     switch (feature) {
       case ProFeature.ai:
-        return usage.ai > 0 ? 'Je stelde ${_plural(usage.ai, 'vraag', 'vragen')} aan de AI${_inDays(days)}' : null;
+        return usage.ai > 0 ? tr('premium.personal_plan.je-stelde-aan-de-ai', {'vragen': _plural(usage.ai, tr('premium.personal_plan.vraag'), tr('premium.personal_plan.vragen')), 'days': _inDays(days)}) : null;
       case ProFeature.notes:
-        if (usage.notes > 0) return 'Je schreef ${_plural(usage.notes, 'notitie', 'notities')}${_inDays(days)}';
+        if (usage.notes > 0) return tr('premium.personal_plan.je-schreef', {'notities': _plural(usage.notes, tr('premium.personal_plan.notitie'), tr('premium.personal_plan.notities')), 'days': _inDays(days)});
         return usage.highlights > 0
-            ? 'Je markeerde ${_plural(usage.highlights, 'vers', 'verzen')}${_inDays(days)}'
+            ? tr('premium.personal_plan.je-markeerde', {'verzen': _plural(usage.highlights, tr('premium.personal_plan.vers'), tr('premium.personal_plan.verzen')), 'days': _inDays(days)})
             : null;
       case ProFeature.study:
         return usage.study > 0
-            ? 'Je opende ${usage.study} keer commentaar, grondtekst of kruisverwijzingen${_inDays(days)}'
+            ? tr('premium.personal_plan.je-opende-keer-commentaar-grondtekst-of', {'study': usage.study, 'days': _inDays(days)})
             : null;
       case ProFeature.audio:
-        return usage.audio > 0 ? 'Je luisterde ${usage.audio} keer naar muziek of voorlezen${_inDays(days)}' : null;
+        return usage.audio > 0 ? tr('premium.personal_plan.je-luisterde-keer-naar-muziek-of', {'audio': usage.audio, 'days': _inDays(days)}) : null;
       case ProFeature.studies:
-        if (usage.lessons > 0) return 'Je deed ${_plural(usage.lessons, 'les', 'lessen')}${_inDays(days)}';
+        if (usage.lessons > 0) return tr('premium.personal_plan.je-deed', {'lessen': _plural(usage.lessons, tr('premium.personal_plan.les'), tr('premium.personal_plan.lessen')), 'days': _inDays(days)});
         return usage.lessonSteps > 0
-            ? 'Je zette ${_plural(usage.lessonSteps, 'stap', 'stappen')} in je lessen${_inDays(days)}'
+            ? tr('premium.personal_plan.je-zette-in-je-lessen', {'stappen': _plural(usage.lessonSteps, tr('premium.personal_plan.stap'), tr('premium.personal_plan.stappen')), 'days': _inDays(days)})
             : null;
     }
   }
 
   /// What a free account keeps of [feature] when it is the personal limit.
   static String limitLine(ProFeature feature) => switch (feature) {
-    ProFeature.ai => '${_plural(tinyAiDaily, 'vraag', 'vragen')} per dag aan de AI-assistent',
-    ProFeature.notes => 'geen nieuwe notities; je bestaande notities blijf je lezen en bewerken',
+    ProFeature.ai => tr('premium.personal_plan.per-dag-aan-de-ai-assistent', {'vragen': _plural(tinyAiDaily, tr('premium.personal_plan.vraag'), tr('premium.personal_plan.vragen'))}),
+    ProFeature.notes => tr('premium.personal_plan.geen-nieuwe-notities-je-bestaande-notities'),
     ProFeature.study =>
-      'elke dag ${_plural(tinyStudyChapters, 'hoofdstuk', 'hoofdstukken')} met al het commentaar en de grondtekst, '
-          'en ${_plural(tinyCrossRefs, 'kruisverwijzing', 'kruisverwijzingen')} per vers',
-    ProFeature.audio => '$tinyAudioDaily muzieknummer of voorgelezen hoofdstuk per dag',
+      tr('premium.personal_plan.elke-dag-met-al-het-commentaar', {'hoofdstukken': _plural(tinyStudyChapters, tr('premium.personal_plan.hoofdstuk'), tr('premium.personal_plan.hoofdstukken')), 'kruisverwijzingen': _plural(tinyCrossRefs, 'kruisverwijzing', 'kruisverwijzingen')}),
+    ProFeature.audio => tr('premium.personal_plan.muzieknummer-of-voorgelezen-hoofdstuk-per-dag', {'tinyAudioDaily': tinyAudioDaily}),
     ProFeature.studies =>
-      '$dailyEnergy energie per dag voor oefenen en nieuwe lessen; een les waar je al aan begonnen bent, maak je altijd af',
+      tr('premium.personal_plan.energie-per-dag-voor-oefenen-en', {'dailyEnergy': dailyEnergy}),
   };
 
   /// The refusal at the personal limit.
   static String reason(ProFeature feature) => switch (feature) {
-    ProFeature.ai => 'Je gratis AI-vraag voor vandaag is gesteld. Morgen kun je er weer $tinyAiDaily stellen.',
+    ProFeature.ai => tr('premium.personal_plan.je-gratis-ai-vraag-voor-vandaag', {'tinyAiDaily': tinyAiDaily}),
     ProFeature.notes =>
-      'Nieuwe notities schrijven hoort bij Pro. Je bestaande notities blijf je lezen en bewerken, en markeren blijft gratis.',
+      tr('premium.personal_plan.nieuwe-notities-schrijven-hoort-bij-pro'),
     ProFeature.study =>
-      'Je gratis hoofdstuk met al het studiemateriaal is voor vandaag gebruikt. Morgen opent er weer $tinyStudyChapters.',
+      tr('premium.personal_plan.je-gratis-hoofdstuk-met-al-het', {'tinyStudyChapters': tinyStudyChapters}),
     ProFeature.audio =>
-      'Je gratis muzieknummer of voorgelezen hoofdstuk is voor vandaag gebruikt. Morgen kun je er weer $tinyAudioDaily kiezen.',
+      tr('premium.personal_plan.je-gratis-muzieknummer-of-voorgelezen-hoofdstuk', {'tinyAudioDaily': tinyAudioDaily}),
     ProFeature.studies =>
-      'Je energie voor vandaag is op. Morgen is die weer vol; een les waar je al in zit, maak je gewoon af.',
+      tr('premium.personal_plan.je-energie-voor-vandaag-is-op'),
   };
 
   /// What Pro gives back, said under the refusal on the paywall.
   static String proLine(ProFeature feature) => switch (feature) {
-    ProFeature.ai => 'Met Pro stel je er 200 per dag.',
-    ProFeature.notes => 'Met Pro schrijf je weer onbeperkt notities.',
-    ProFeature.study => 'Met Pro open je alle commentaren en de grondtekst bij elk hoofdstuk.',
-    ProFeature.audio => 'Met Pro speelt alle muziek door en lees je ook offline.',
-    ProFeature.studies => 'Met Pro heb je onbeperkte energie.',
+    ProFeature.ai => tr('premium.personal_plan.met-pro-stel-je-er-200'),
+    ProFeature.notes => tr('premium.personal_plan.met-pro-schrijf-je-weer-onbeperkt'),
+    ProFeature.study => tr('premium.personal_plan.met-pro-open-je-alle-commentaren'),
+    ProFeature.audio => tr('premium.personal_plan.met-pro-speelt-alle-muziek-door'),
+    ProFeature.studies => tr('premium.personal_plan.met-pro-heb-je-onbeperkte-energie'),
   };
 
   /// What stays free for an account with [limited] as its personal limit.
   static List<String> freeIncludes(ProFeature? limited, AccountLimits free) {
     return [
-      'de Bijbel lezen in alle vertalingen',
+      tr('premium.personal_plan.de-bijbel-lezen-in-alle-vertalingen'),
       if (limited == ProFeature.studies)
-        '$dailyEnergy energie per dag voor de begeleide studies'
+        tr('premium.personal_plan.energie-per-dag-voor-de-begeleide', {'dailyEnergy': dailyEnergy})
       else
-        'alle begeleide studies',
-      'het KingComments-commentaar',
-      if (limited != ProFeature.ai) '${free.aiDaily} AI-vragen per dag',
+        tr('premium.personal_plan.alle-begeleide-studies'),
+      tr('premium.personal_plan.het-kingcomments-commentaar'),
+      if (limited != ProFeature.ai) tr('premium.personal_plan.ai-vragen-per-dag', {'aiDaily': free.aiDaily}),
       if (limited != ProFeature.notes)
-        '${free.notes ?? AccountLimits.free.notes} notities (markeren onbeperkt)'
+        tr('premium.personal_plan.notities-markeren-onbeperkt', {'notes': free.notes ?? AccountLimits.free.notes})
       else
-        'onbeperkt markeren',
-      if (limited != ProFeature.study) '${free.crossRefs ?? AccountLimits.free.crossRefs} kruisverwijzingen per vers',
+        tr('premium.personal_plan.onbeperkt-markeren'),
+      if (limited != ProFeature.study) tr('premium.personal_plan.kruisverwijzingen-per-vers', {'crossRefs': free.crossRefs ?? AccountLimits.free.crossRefs}),
     ];
   }
 
   /// "a, b en c".
   static String list(List<String> items) {
     if (items.length <= 1) return items.join();
-    return '${items.sublist(0, items.length - 1).join(', ')} en ${items.last}';
+    return tr('premium.personal_plan.en', {'items': items.sublist(0, items.length - 1).join(', '), 'items2': items.last});
   }
 }

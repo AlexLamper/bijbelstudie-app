@@ -12,6 +12,7 @@ import '../../learn/present/learn_ui.dart';
 import '../domain/leerpad_models.dart';
 import '../../../core/ui/haptics.dart';
 import 'leerpad_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// The graded steps of a lesson: choose, put in order, connect. Each view owns
 /// its picks and reports once, on "Controleer"; after that the runner passes `locked: true`.
@@ -76,7 +77,7 @@ class _CheckButton extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(top: 10),
       child: LearnButton(
-        label: 'Controleer',
+        label: tr('leerpad.leerpad_questions.controleer'),
         kind: onPressed == null ? LearnBtnKind.off : LearnBtnKind.primary,
         onPressed: onPressed,
       ),
@@ -388,7 +389,7 @@ class _OrderViewState extends State<OrderView> {
             title: widget.step.q,
             hint: widget.locked
                 ? null
-                : 'Tik aan wat eerst komt, dan wat volgt.',
+                : tr('leerpad.leerpad_questions.tik-aan-wat-eerst-komt-dan'),
           ),
         LayoutBuilder(
           builder: (context, box) {
@@ -436,7 +437,7 @@ class _OrderViewState extends State<OrderView> {
     return Semantics(
       button: true,
       selected: placed,
-      label: placed ? 'Plaats ${slot + 1}' : null,
+      label: placed ? tr('leerpad.leerpad_questions.plaats', {'slot': slot + 1}) : null,
       child: _TapCard(
         border: checked
             ? (right ? AppTheme.positiveFill : AppTheme.danger)
@@ -675,10 +676,10 @@ class _MatchViewState extends State<MatchView> with TickerProviderStateMixin {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         _Question(
-          title: 'Wat hoort bij elkaar?',
+          title: tr('leerpad.leerpad_questions.wat-hoort-bij-elkaar'),
           hint: widget.locked
               ? null
-              : 'Tik links en dan rechts op wat erbij hoort.',
+              : tr('leerpad.leerpad_questions.tik-links-en-dan-rechts-op'),
         ),
         Stack(
           key: _board,

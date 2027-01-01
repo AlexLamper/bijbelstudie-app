@@ -11,6 +11,7 @@
 library;
 
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// What one post in the feed is about.
 enum FriendPostKind {
@@ -249,12 +250,12 @@ class FriendSummary {
   String? get mutualLabel {
     final count = mutualCount;
     if (count == null || count <= 0) return null;
-    return count == 1 ? '1 gezamenlijke vriend' : '$count gezamenlijke vrienden';
+    return count == 1 ? tr('friends.friend_models.1-gezamenlijke-vriend') : tr('friends.friend_models.gezamenlijke-vrienden', {'count': count});
   }
 
   /// Why a suggestion is there: the friends in common when there are any,
   /// else "In je contacten" for a contact match, else nothing.
-  String? get suggestionLabel => mutualLabel ?? (inContacts ? 'In je contacten' : null);
+  String? get suggestionLabel => mutualLabel ?? (inContacts ? tr('friends.friend_models.in-je-contacten') : null);
 
   /// This person, marked as found in the reader's contacts.
   FriendSummary asContactMatch() => FriendSummary(
@@ -706,12 +707,12 @@ String friendReportReasonWire(FriendReportReason reason) => switch (reason) {
 
 /// The Dutch line for a reason, for the melden-sheet.
 String friendReportReasonLabel(FriendReportReason reason) => switch (reason) {
-  FriendReportReason.spam => 'Spam of reclame',
-  FriendReportReason.inappropriate => 'Ongepast of aanstootgevend',
-  FriendReportReason.hate => 'Haat of discriminatie',
-  FriendReportReason.harassment => 'Pesten of bedreiging',
-  FriendReportReason.misinformation => 'Onjuiste informatie',
-  FriendReportReason.other => 'Iets anders',
+  FriendReportReason.spam => tr('friends.friend_models.spam-of-reclame'),
+  FriendReportReason.inappropriate => tr('friends.friend_models.ongepast-of-aanstootgevend'),
+  FriendReportReason.hate => tr('friends.friend_models.haat-of-discriminatie'),
+  FriendReportReason.harassment => tr('friends.friend_models.pesten-of-bedreiging'),
+  FriendReportReason.misinformation => tr('friends.friend_models.onjuiste-informatie'),
+  FriendReportReason.other => tr('friends.friend_models.iets-anders'),
 };
 
 /// The reasons to offer, in the order a sheet should list them: the common
@@ -988,15 +989,15 @@ class OwnContactIdentifiers {
 String friendPostWhen(DateTime when, {DateTime? now}) {
   final today = now ?? DateTime.now();
   final minutes = today.difference(when).inMinutes;
-  if (minutes < 1) return 'nu';
-  if (minutes < 60) return '$minutes min';
+  if (minutes < 1) return tr('friends.friend_models.nu');
+  if (minutes < 60) return tr('friends.friend_models.min', {'minutes': minutes});
   final hours = minutes ~/ 60;
   if (hours < 24) return '$hours u';
   final days = DateTime(today.year, today.month, today.day)
       .difference(DateTime(when.year, when.month, when.day))
       .inDays;
-  if (days <= 1) return 'gisteren';
-  if (days < 7) return '$days dagen';
+  if (days <= 1) return tr('friends.friend_models.gisteren');
+  if (days < 7) return tr('friends.friend_models.dagen', {'days': days});
   return dayMonth(when);
 }
 
@@ -1051,7 +1052,7 @@ class PersonResult {
   /// or null for 0 - a row of nothing-in-common deserves no line.
   String? get mutualLabel {
     if (mutualCount <= 0) return null;
-    return mutualCount == 1 ? '1 gezamenlijke vriend' : '$mutualCount gezamenlijke vrienden';
+    return mutualCount == 1 ? tr('friends.friend_models.1-gezamenlijke-vriend') : tr('friends.friend_models.gezamenlijke-vrienden-2', {'mutualCount': mutualCount});
   }
 
   PersonResult copyWith({PersonRelation? relation}) => PersonResult(

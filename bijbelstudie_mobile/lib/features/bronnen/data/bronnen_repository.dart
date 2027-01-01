@@ -3,6 +3,7 @@ import 'package:dio/dio.dart';
 import '../../../core/api/api_client.dart';
 import '../domain/bronnen_models.dart';
 import 'bronnen_store.dart';
+import '../../../i18n/i18n.dart';
 
 /// Reads `/api/v1/bronnen` and `/api/v1/bronnen/<slug>`, with an offline copy.
 ///
@@ -25,14 +26,14 @@ class BronnenRepository {
     try {
       final response = await _apiClient.dio.get('/bronnen');
       final data = response.data;
-      if (data is! Map) throw const FormatException('Onverwacht antwoord');
+      if (data is! Map) throw FormatException(tr('bronnen.bronnen_repository.onverwacht-antwoord'));
       final body = data.cast<String, dynamic>();
       await _store.write(indexKey, body);
       return BronnenIndex.fromJson(body);
     } catch (error) {
       final cached = await _store.read(indexKey);
       if (cached != null) return BronnenIndex.fromJson(cached);
-      throw Exception(_message(error, 'Bronnen konden niet worden geladen.'));
+      throw Exception(_message(error, tr('bronnen.bronnen_repository.bronnen-konden-niet-worden-geladen')));
     }
   }
 
@@ -48,16 +49,16 @@ class BronnenRepository {
     try {
       final response = await _apiClient.dio.get('/bronnen/${Uri.encodeComponent(slug)}');
       final data = response.data;
-      if (data is! Map) throw const FormatException('Onverwacht antwoord');
+      if (data is! Map) throw FormatException(tr('bronnen.bronnen_repository.onverwacht-antwoord'));
       final body = data.cast<String, dynamic>();
       final work = BronWork.fromJson(body);
-      if (work.sections.isEmpty) throw const FormatException('Lege tekst');
+      if (work.sections.isEmpty) throw FormatException(tr('bronnen.bronnen_repository.lege-tekst'));
       await _store.write(workKey(slug), body);
       return work;
     } catch (error) {
       // An outdated copy beats no text at all.
       if (cached != null) return cached;
-      throw Exception(_message(error, 'Deze tekst kon niet worden geladen.'));
+      throw Exception(_message(error, tr('bronnen.bronnen_repository.deze-tekst-kon-niet-worden-geladen')));
     }
   }
 
@@ -77,8 +78,8 @@ class BronnenRepository {
 
   String _message(Object error, String fallback) {
     if (error is DioException) {
-      if (error.response?.statusCode == 404) return 'Deze tekst bestaat niet (meer).';
-      return 'Geen verbinding. $fallback';
+      if (error.response?.statusCode == 404) return tr('bronnen.bronnen_repository.deze-tekst-bestaat-niet-meer');
+      return tr('bronnen.bronnen_repository.geen-verbinding', {'fallback': fallback});
     }
     return fallback;
   }

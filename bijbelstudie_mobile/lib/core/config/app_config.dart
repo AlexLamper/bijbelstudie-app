@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import '../../i18n/i18n.dart';
 
 /// Environment-based configuration for API endpoints
 /// Automatically switches between development and production based on build mode
@@ -167,6 +168,6 @@ class AppConfig {
     if (isLiveApi) return null;
     if (effectiveApiBaseUrl == _stagingBaseUrl) return 'STAGING';
     final host = Uri.tryParse(effectiveApiBaseUrl)?.host;
-    return host == null || host.isEmpty ? 'DEV' : 'DEV · $host';
+    return host == null || host.isEmpty ? 'DEV' : tr('core.config.app_config.dev', {'host': host});
   }
 }

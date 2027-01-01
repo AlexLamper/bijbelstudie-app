@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
 import 'learn_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the onboarding stored about the reader's bible knowledge
 /// (`setup_flow_screen.dart`); it picks the three suggested studies.
@@ -51,12 +52,12 @@ class LearnRepository {
       final data = e.response?.data;
       if (data is Map && data['error'] is String) {
         throw LearnException(
-          data['message'] as String? ?? 'Er ging iets mis.',
+          data['message'] as String? ?? tr('learn.learn_repository.er-ging-iets-mis'),
           code: data['error'] as String,
         );
       }
-      throw const LearnException(
-        'Controleer je verbinding en probeer het opnieuw.',
+      throw LearnException(
+        tr('learn.learn_repository.controleer-je-verbinding-en-probeer-het'),
       );
     }
   }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
+import '../../i18n/i18n.dart';
 
 /// The one header every main screen (Start, Studies, Notities, Profiel) shares,
 /// so the title size, the 20 inset, the subtitle and the hairline cannot drift
@@ -127,7 +128,7 @@ class PageHeader extends StatelessWidget {
         Transform.translate(
           offset: const Offset(-10, 0),
           child: IconButton(
-            tooltip: 'Terug',
+            tooltip: tr('core.ui.page_header.terug'),
             onPressed: onBack,
             constraints: const BoxConstraints.tightFor(width: 40, height: 40),
             padding: EdgeInsets.zero,

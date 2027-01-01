@@ -12,6 +12,7 @@ import 'learn_ui.dart';
 import 'path_art/art_for.dart';
 import 'path_art/path_art_view.dart';
 import 'path_view.dart' show nodeButtonLabel;
+import '../../../i18n/i18n.dart';
 
 /// Opens the guide of the lesson the path stands at: where in the book it is,
 /// what to know beforehand and what it goes through.
@@ -84,11 +85,11 @@ class LessonGuideScreen extends ConsumerWidget {
             ),
           ),
           if (outline != null) ...[
-            const _Heading('Waar je bent in het boek'),
+            _Heading(tr('learn.lesson_guide.waar-je-bent-in-het-boek')),
             _Outline(parts: outline.$1, current: outline.$2),
           ],
           if (journey != null) ...[
-            const _Heading('Dit ga je leren'),
+            _Heading(tr('learn.lesson_guide.dit-ga-je-leren')),
             LearnRows([
               for (final (i, scene) in journey.scenes.indexed)
                 LearnRow(
@@ -110,7 +111,7 @@ class LessonGuideScreen extends ConsumerWidget {
             ]),
           ],
           if (facts != null && facts.facts.isNotEmpty) ...[
-            const _Heading('Goed om te weten'),
+            _Heading(tr('learn.lesson_guide.goed-om-te-weten')),
             LearnRows([
               for (final fact in facts.facts)
                 LearnRow(
@@ -126,7 +127,7 @@ class LessonGuideScreen extends ConsumerWidget {
             ]),
           ],
           if (lesson == null) ...[
-            const _Heading('Waar je bent'),
+            _Heading(tr('learn.lesson_guide.waar-je-bent')),
             LearnRows([
               LearnRow(
                 padding: 10,
@@ -137,7 +138,7 @@ class LessonGuideScreen extends ConsumerWidget {
                 ),
                 title: study.title,
                 text:
-                    '${state.lessonsDone} van ${study.lessonCount} lessen klaar',
+                    tr('learn.lesson_guide.van-lessen-klaar', {'lessonsDone': state.lessonsDone, 'lessonCount': study.lessonCount}),
               ),
             ]),
           ],
@@ -265,8 +266,8 @@ class _Outline extends StatelessWidget {
                           ),
                           Text(
                             part.range.contains('-')
-                                ? 'Hoofdstuk ${part.range.replaceFirst('-', ' tot en met ')}'
-                                : 'Hoofdstuk ${part.range}',
+                                ? tr('learn.lesson_guide.hoofdstuk', {'totEn': part.range.replaceFirst('-', ' tot en met ')})
+                                : tr('learn.lesson_guide.hoofdstuk-2', {'range': part.range}),
                             style: AppTheme.meta,
                           ),
                           if (i == current && part.desc.isNotEmpty) ...[

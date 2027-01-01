@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/data/provider_cache.dart';
 import '../data/progress_tree_repository.dart';
 import '../domain/tree_state.dart';
+import '../../../i18n/i18n.dart';
 
 /// Level, XP, streak and badges, and the bus every XP-earning screen pushes
 /// into.
@@ -36,10 +37,10 @@ class SaveOutcome {
   /// everything else: a 500 or a refused token is nothing they can act on.
   String get message {
     if (routeMissing) {
-      return 'De server kent deze functie nog niet. Werk de website bij en probeer het opnieuw.';
+      return tr('progress_tree.progress_tree_providers.de-server-kent-deze-functie-nog');
     }
-    if (offline) return 'Geen verbinding. Probeer het later opnieuw.';
-    return 'Opslaan is niet gelukt. Probeer het nog eens.';
+    if (offline) return tr('progress_tree.progress_tree_providers.geen-verbinding-probeer-het-later-opnieuw');
+    return tr('progress_tree.progress_tree_providers.opslaan-is-niet-gelukt-probeer-het');
   }
 }
 

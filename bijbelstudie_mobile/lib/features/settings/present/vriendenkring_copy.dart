@@ -17,57 +17,42 @@
 /// in either position.
 library;
 
-const vriendenkringSectionTitle = 'Vriendenkring';
-const vriendenkringSectionSubtitle =
-    'Wie je kan vinden, en wat er in je kring terechtkomt';
+import '../../../i18n/i18n.dart';
 
-const discoverableLabel = 'Vindbaar voor je contacten';
-const discoverableHint =
-    'Hiermee kan iemand die je telefoonnummer of e-mailadres al heeft je in BijbelStudie '
-    'vinden en je een vriendschapsverzoek sturen. Staat dit uit, dan vindt niemand je zo; '
-    'via een uitnodigingslink of een code kun je altijd vrienden worden.';
+final vriendenkringSectionTitle = tr('settings.vriendenkring_copy.vriendenkring');
+final vriendenkringSectionSubtitle =
+    tr('settings.vriendenkring_copy.wie-je-kan-vinden-en-wat');
+
+final discoverableLabel = tr('settings.vriendenkring_copy.vindbaar-voor-je-contacten');
+final discoverableHint =
+    tr('settings.vriendenkring_copy.hiermee-kan-iemand-die-je-telefoonnummer');
 
 /// "Melding als een contact lid wordt" - `CONTACT_ALERTS_COPY` on the website.
-const contactAlertsLabel = 'Melding als een contact lid wordt';
-const contactAlertsHint =
-    'De app bewaart dan versleutelde codes van de nummers en e-mailadressen in je contacten, '
-    'nooit de namen of nummers zelf. Wordt iemand uit je contacten lid en is diegene vindbaar, '
-    'dan krijg je een melding, hooguit één per dag. Zet je dit uit, dan gooien we die codes '
-    'meteen weg.';
+final contactAlertsLabel = tr('settings.vriendenkring_copy.melding-als-een-contact-lid-wordt');
+final contactAlertsHint =
+    tr('settings.vriendenkring_copy.de-app-bewaart-dan-versleutelde-codes');
 
-const autoShareMilestonesLabel = 'Mijlpalen';
-const autoShareMilestonesHint =
-    'Maak je een studie af, haal je een badge of lees je 7, 30 of 100 dagen op rij? Dan '
-    'komt dat als bericht in je kring. Dit is het enige wat vanzelf geplaatst wordt.';
+final autoShareMilestonesLabel = tr('settings.vriendenkring_copy.mijlpalen');
+final autoShareMilestonesHint =
+    tr('settings.vriendenkring_copy.maak-je-een-studie-af-haal');
 
-const autoShareVersesLabel = 'Tekst van de dag';
-const autoShareVersesHint =
-    'Je toestemming om de tekst van de dag namens jou in je kring te plaatsen: de '
-    'verwijzing en de tekst zelf, nooit wat je erbij bewaart of onderstreept.';
+final autoShareVersesLabel = tr('settings.vriendenkring_copy.tekst-van-de-dag');
+final autoShareVersesHint =
+    tr('settings.vriendenkring_copy.je-toestemming-om-de-tekst-van');
 
-const autoShareNotesLabel = 'Notities';
-const autoShareNotesHint =
-    'Je toestemming om een notitie namens jou in je kring te plaatsen. Je notitieboek '
-    'blijft privé: alleen een notitie die je zelf deelt komt ooit in je kring, en wat je '
-    'kring dan ziet is een kopie - pas je de notitie later aan, dan verandert dat bericht '
-    'niet mee.';
+final autoShareNotesLabel = tr('settings.vriendenkring_copy.notities');
+final autoShareNotesHint =
+    tr('settings.vriendenkring_copy.je-toestemming-om-een-notitie-namens');
 
-const autoShareFootnote =
-    'Vandaag plaatst alleen Mijlpalen vanzelf iets in je kring. Een tekst van de dag of '
-    'een notitie komt er alleen in als je er zelf "Deel met je vrienden" bij kiest, ook '
-    'met deze schakelaars aan.';
+final autoShareFootnote =
+    tr('settings.vriendenkring_copy.vandaag-plaatst-alleen-mijlpalen-vanzelf-iets');
 
-const forgetContactsLabel = 'Vergeet mijn contactgegevens';
-const forgetContactsHint =
-    'De app bewaart een versleutelde afdruk van je telefoonnummer en e-mailadres, zodat '
-    'mensen die je al kennen je kunnen vinden, en versleutelde codes uit je contacten voor '
-    'meldingen als iemand lid wordt. Hiermee gooi je alles weg. Je vriendschappen blijven; '
-    'vinden via contacten werkt daarna niet meer tot je het in de app opnieuw aanzet.';
-const forgetContactsAction = 'Vergeten';
-const forgetContactsConfirmTitle = 'Je contactgegevens vergeten?';
-const forgetContactsConfirmBody =
-    'We verwijderen de versleutelde afdruk van je telefoonnummer en e-mailadres en de codes '
-    'uit je contacten. Je vrienden en je berichten blijven staan. Mensen die je nummer hebben, '
-    'vinden je hierna niet meer in BijbelStudie.';
-const forgetContactsConfirmAction = 'Ja, vergeet ze';
-const forgetContactsDone = 'Je contactgegevens zijn verwijderd.';
+final forgetContactsLabel = tr('settings.vriendenkring_copy.vergeet-mijn-contactgegevens');
+final forgetContactsHint =
+    tr('settings.vriendenkring_copy.de-app-bewaart-een-versleutelde-afdruk');
+final forgetContactsAction = tr('settings.vriendenkring_copy.vergeten');
+final forgetContactsConfirmTitle = tr('settings.vriendenkring_copy.je-contactgegevens-vergeten');
+final forgetContactsConfirmBody =
+    tr('settings.vriendenkring_copy.we-verwijderen-de-versleutelde-afdruk-van');
+final forgetContactsConfirmAction = tr('settings.vriendenkring_copy.ja-vergeet-ze');
+final forgetContactsDone = tr('settings.vriendenkring_copy.je-contactgegevens-zijn-verwijderd');

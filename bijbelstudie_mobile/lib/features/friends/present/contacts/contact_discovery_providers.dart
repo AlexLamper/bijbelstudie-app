@@ -10,6 +10,7 @@ import 'contact_discovery_store.dart';
 import 'contact_hashing.dart';
 import 'contact_invites.dart' show contactInvitesProvider;
 import 'contacts_source.dart';
+import '../../../../i18n/i18n.dart';
 
 /// State and providers for contact matching (`VRIENDENKRING_PLAN.md` §6).
 ///
@@ -187,9 +188,9 @@ class ContactDiscoveryController extends Notifier<ContactDiscoveryState> {
     try {
       pepper = await repo.getContactPepper();
     } catch (_) {
-      state = const ContactDiscoveryState(
+      state = ContactDiscoveryState(
         stage: ContactDiscoveryStage.failed,
-        message: 'We konden je contacten nu niet controleren. Probeer het zo nog eens.',
+        message: tr('friends.contacts.contact_discovery_providers.we-konden-je-contacten-nu-niet'),
       );
       return;
     }
@@ -217,11 +218,10 @@ class ContactDiscoveryController extends Notifier<ContactDiscoveryState> {
       // The platform could not answer. Not a refusal, so it must not read as
       // one - and never as "niemand gevonden" either.
       case ContactsAccess.unavailable:
-        state = const ContactDiscoveryState(
+        state = ContactDiscoveryState(
           stage: ContactDiscoveryStage.failed,
           message:
-              'We konden je contacten niet openen. Kijk in de instellingen van je '
-              'telefoon of BijbelStudie toegang heeft tot je contacten.',
+              tr('friends.contacts.contact_discovery_providers.we-konden-je-contacten-niet-openen'),
           offerSettings: true,
         );
         return;
@@ -236,18 +236,17 @@ class ContactDiscoveryController extends Notifier<ContactDiscoveryState> {
       // Granted and still unreadable: iOS does that, and an empty book here
       // would tell the reader their address book is empty, which is the one
       // thing it is not.
-      state = const ContactDiscoveryState(
+      state = ContactDiscoveryState(
         stage: ContactDiscoveryStage.failed,
         message:
-            'We konden je contacten niet lezen. Controleer de toegang tot contacten '
-            'in de instellingen van je telefoon en probeer het nog eens.',
+            tr('friends.contacts.contact_discovery_providers.we-konden-je-contacten-niet-lezen'),
         offerSettings: true,
       );
       return;
     } catch (_) {
-      state = const ContactDiscoveryState(
+      state = ContactDiscoveryState(
         stage: ContactDiscoveryStage.failed,
-        message: 'We konden je contacten nu niet controleren. Probeer het zo nog eens.',
+        message: tr('friends.contacts.contact_discovery_providers.we-konden-je-contacten-nu-niet'),
       );
       return;
     }

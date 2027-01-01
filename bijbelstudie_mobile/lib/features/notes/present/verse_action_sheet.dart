@@ -23,6 +23,7 @@ import '../domain/note_models.dart';
 import 'notes_providers.dart';
 import 'sync_rejection_notice.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the sheet was dismissed with. Only the note needs one: everything else
 /// the sheet offers is done before it closes.
@@ -237,9 +238,9 @@ Future<void> showAddNoteDialog({
     // disappear into an unhandled async error, which is exactly how this bug
     // stayed invisible.
     messenger?.showSnackBar(
-      const SnackBar(
+      SnackBar(
         content: Text(
-          'Notitie kon niet worden opgeslagen. Probeer het opnieuw.',
+          tr('notes.verse_action_sheet.notitie-kon-niet-worden-opgeslagen-probeer'),
         ),
       ),
     );
@@ -297,8 +298,8 @@ Future<void> showEditNoteDialog({
     showSyncRejection(messenger, router, e);
   } catch (_) {
     messenger?.showSnackBar(
-      const SnackBar(
-        content: Text('Notitie kon niet worden opgeslagen. Probeer het opnieuw.'),
+      SnackBar(
+        content: Text(tr('notes.verse_action_sheet.notitie-kon-niet-worden-opgeslagen-probeer')),
       ),
     );
   }
@@ -430,7 +431,7 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                       textCapitalization: TextCapitalization.sentences,
                       style: AppTheme.body.copyWith(color: AppTheme.ink),
                       decoration: InputDecoration(
-                        hintText: 'Schrijf hier je notitie…',
+                        hintText: tr('notes.verse_action_sheet.schrijf-hier-je-notitie'),
                         hintStyle: AppTheme.body.copyWith(color: AppTheme.inkFaint),
                         filled: true,
                         fillColor: AppTheme.sunken,
@@ -456,7 +457,7 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                         foregroundColor: AppTheme.tealStrong,
                       ),
                       child: Text(
-                        'Annuleren',
+                        tr('notes.verse_action_sheet.annuleren'),
                         maxLines: 1,
                         style: AppTheme.buttonLabel.copyWith(color: AppTheme.tealStrong),
                       ),
@@ -470,7 +471,7 @@ class _NoteEditorSheetState extends State<_NoteEditorSheet> {
                       builder: (context, value, _) {
                         final empty = value.text.trim().isEmpty;
                         return AppButton(
-                          label: 'Opslaan',
+                          label: tr('notes.verse_action_sheet.opslaan'),
                           kind: empty ? AppButtonKind.off : AppButtonKind.primary,
                           onPressed: empty ? null : _save,
                         );
@@ -549,7 +550,7 @@ class _VerseActionSheet extends ConsumerWidget {
                     onTap: () => _openCommentary(context, ref),
                     child: _ActionRow(
                       icon: Icons.menu_book_outlined,
-                      label: 'Commentaar bij vers ${verse.number}',
+                      label: tr('notes.verse_action_sheet.commentaar-bij-vers', {'number': verse.number}),
                     ),
                   ),
                 ),
@@ -557,31 +558,31 @@ class _VerseActionSheet extends ConsumerWidget {
                   onTap: () => _openOriginal(context, ref),
                   child: _ActionRow(
                     icon: Icons.translate,
-                    label: 'Grondtekst bij vers ${verse.number}',
+                    label: tr('notes.verse_action_sheet.grondtekst-bij-vers', {'number': verse.number}),
                   ),
                 ),
                 TourAnchor(
                   id: TourAnchorIds.sheetNote,
                   child: RuleListTile(
                     onTap: () => _addNote(context),
-                    child: const _ActionRow(
+                    child: _ActionRow(
                       icon: Icons.edit_note,
-                      label: 'Notitie toevoegen',
+                      label: tr('notes.verse_action_sheet.notitie-toevoegen'),
                     ),
                   ),
                 ),
                 RuleListTile(
                   onTap: () => _addBookmark(context, ref),
-                  child: const _ActionRow(
+                  child: _ActionRow(
                     icon: Icons.bookmark_add_outlined,
-                    label: 'Bladwijzer plaatsen',
+                    label: tr('notes.verse_action_sheet.bladwijzer-plaatsen'),
                   ),
                 ),
                 RuleListTile(
                   onTap: () => _openCrossRefs(context, ref),
                   child: _ActionRow(
                     icon: Icons.link,
-                    label: 'Kruisverwijzingen',
+                    label: tr('notes.verse_action_sheet.kruisverwijzingen'),
                     trailing: crossRefCount == null || crossRefCount == 0
                         ? null
                         : '$crossRefCount',
@@ -590,9 +591,9 @@ class _VerseActionSheet extends ConsumerWidget {
                 RuleListTile(
                   showRule: false,
                   onTap: () => _copy(context, reference),
-                  child: const _ActionRow(
+                  child: _ActionRow(
                     icon: Icons.copy_all_outlined,
-                    label: 'Kopiëren',
+                    label: tr('notes.verse_action_sheet.kopieren'),
                   ),
                 ),
               ],
@@ -737,7 +738,7 @@ class _VerseActionSheet extends ConsumerWidget {
     Navigator.of(context).pop();
     ScaffoldMessenger.of(
       context,
-    ).showSnackBar(const SnackBar(content: Text('Gekopieerd')));
+    ).showSnackBar(SnackBar(content: Text(tr('notes.verse_action_sheet.gekopieerd'))));
   }
 }
 
@@ -755,7 +756,7 @@ class _ColorRow extends StatelessWidget {
       children: [
         for (final color in HighlightColor.values)
           Semantics(
-            label: 'Markeer ${color.label}',
+            label: tr('notes.verse_action_sheet.markeer', {'label': color.label}),
             selected: selected == color,
             button: true,
             child: InkWell(

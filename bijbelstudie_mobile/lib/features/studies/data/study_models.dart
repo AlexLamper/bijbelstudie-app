@@ -1,6 +1,8 @@
 // Shapes returned by `GET /api/v1/studies`, sourced from
 // `lib/data/curated-studies.ts` on the website.
 
+import '../../../i18n/i18n.dart';
+
 class StudyLesson {
   const StudyLesson({
     required this.day,
@@ -149,10 +151,10 @@ class CuratedStudy {
   /// Plain-language gloss of [type]. The badge alone says `Gedeelte`, which
   /// tells a first-time reader nothing about what the study is.
   String get typeSummary => switch (type) {
-    'Persoon' => 'Volg het leven van een persoon uit de Bijbel',
-    'Gedeelte' => 'Lees een bijbelgedeelte van dichtbij',
-    'Boek' => 'Werk een bijbelboek van begin tot eind door',
-    _ => 'Volg een thema door de hele Bijbel',
+    'Persoon' => tr('studies.study_models.volg-het-leven-van-een-persoon'),
+    'Gedeelte' => tr('studies.study_models.lees-een-bijbelgedeelte-van-dichtbij'),
+    'Boek' => tr('studies.study_models.werk-een-bijbelboek-van-begin-tot'),
+    _ => tr('studies.study_models.volg-een-thema-door-de-hele'),
   };
 
   StudyLesson? get firstLesson => lessons.isEmpty ? null : lessons.first;

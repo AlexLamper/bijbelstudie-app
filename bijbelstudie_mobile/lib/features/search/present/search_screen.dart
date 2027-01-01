@@ -15,6 +15,7 @@ import '../../bible/data/bible_repository.dart';
 import '../../bible/domain/bible_models.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../bible/present/read_screen.dart' show pendingVerseAnchorProvider;
+import '../../../i18n/i18n.dart';
 
 /// Server-side search with a local history.
 ///
@@ -104,10 +105,10 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
       }
     } on ContentNotLicensedException {
       if (mounted) {
-        setState(() => _error = 'Deze vertaling is niet beschikbaar in de app.');
+        setState(() => _error = tr('search.search_screen.deze-vertaling-is-niet-beschikbaar-in'));
       }
     } catch (_) {
-      if (mounted) setState(() => _error = 'Zoeken mislukt. Controleer je verbinding.');
+      if (mounted) setState(() => _error = tr('search.search_screen.zoeken-mislukt-controleer-je-verbinding'));
     } finally {
       if (mounted) setState(() => _loading = false);
     }
@@ -124,7 +125,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
         child: Column(
           children: [
             PageHeader(
-              title: 'Zoeken',
+              title: tr('search.search_screen.zoeken'),
               onBack: context.canPop() ? () => context.pop() : null,
               topPadding: 10,
               bottomPadding: 6,
@@ -143,7 +144,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                     onSubmitted: _run,
                     style: AppTheme.body.copyWith(color: AppTheme.ink),
                     decoration: InputDecoration(
-                      hintText: 'Zoek in de Bijbel',
+                      hintText: tr('search.search_screen.zoek-in-de-bijbel'),
                       isDense: true,
                       prefixIcon: Center(
                         widthFactor: 1,
@@ -151,7 +152,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                       ),
                       prefixIconConstraints: const BoxConstraints.tightFor(width: 44, height: 44),
                       suffixIcon: IconButton(
-                        tooltip: 'Zoeken',
+                        tooltip: tr('search.search_screen.zoeken'),
                         padding: EdgeInsets.zero,
                         icon: LucideIcon(
                           LucideIcons.arrowRight,
@@ -169,12 +170,12 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                     runSpacing: 8,
                     children: [
                       AppFilterPill(
-                        label: 'Hele Bijbel',
+                        label: tr('search.search_screen.hele-bijbel'),
                         selected: _wholeBible,
                         onTap: () => setState(() => _wholeBible = true),
                       ),
                       AppFilterPill(
-                        label: 'Alleen ${_scopeBook(location)}',
+                        label: tr('search.search_screen.alleen', {'location': _scopeBook(location)}),
                         selected: !_wholeBible,
                         onTap: () => setState(() => _wholeBible = false),
                       ),
@@ -193,7 +194,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
   Widget _body(ReaderLocation location) {
     if (_loading) return const SkeletonList(rows: 6);
     if (_error != null) {
-      return _centered(ArtState(art: 'lamp', asleep: true, size: 116, title: 'Zoeken mislukt', description: _error));
+      return _centered(ArtState(art: 'lamp', asleep: true, size: 116, title: tr('search.search_screen.zoeken-mislukt'), description: _error));
     }
 
     final results = _results;
@@ -201,12 +202,12 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
 
     if (results.hits.isEmpty) {
       return _centered(
-        const ArtState(
+        ArtState(
           art: 'lamp',
           asleep: true,
           size: 116,
-          title: 'Niets gevonden',
-          description: 'Probeer een ander woord of zoek in een andere vertaling.',
+          title: tr('search.search_screen.niets-gevonden'),
+          description: tr('search.search_screen.probeer-een-ander-woord-of-zoek'),
         ),
       );
     }
@@ -219,7 +220,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
           return Padding(
             padding: const EdgeInsets.symmetric(vertical: 14),
             child: Text(
-              'Meer resultaten beschikbaar - verfijn je zoekopdracht of zoek in één boek.',
+              tr('search.search_screen.meer-resultaten-beschikbaar-verfijn-je-zoekopdra'),
               style: AppTheme.small,
             ),
           );
@@ -300,11 +301,11 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
   Widget _historyList() {
     if (_history.isEmpty) {
       return _centered(
-        const ArtState(
+        ArtState(
           art: 'lamp',
           size: 116,
-          title: 'Doorzoek de Bijbel',
-          description: 'Typ een woord of een zinsdeel. Je zoekgeschiedenis blijft op dit toestel.',
+          title: tr('search.search_screen.doorzoek-de-bijbel'),
+          description: tr('search.search_screen.typ-een-woord-of-een-zinsdeel'),
         ),
       );
     }
@@ -314,7 +315,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
       children: [
         Row(
           children: [
-            Expanded(child: Text('Recent gezocht', style: AppTheme.h3)),
+            Expanded(child: Text(tr('search.search_screen.recent-gezocht'), style: AppTheme.h3)),
             GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: () async {
@@ -325,7 +326,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
               },
               child: Padding(
                 padding: const EdgeInsets.symmetric(vertical: 8),
-                child: Text('Wissen', style: AppTheme.link),
+                child: Text(tr('search.search_screen.wissen'), style: AppTheme.link),
               ),
             ),
           ],

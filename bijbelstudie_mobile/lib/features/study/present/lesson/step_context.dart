@@ -8,6 +8,7 @@ import '../../data/context_repository.dart';
 import '../../domain/lesson_models.dart';
 import '../../domain/summary_format.dart';
 import '../geo_image_view.dart';
+import '../../../../i18n/i18n.dart';
 
 /// Bijbelse context: who wrote this book, where this chapter sits in it, the
 /// words worth knowing, and the places it names.
@@ -55,7 +56,7 @@ class LessonContextStep extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
       children: [
-        const Eyebrow('Bijbelse context'),
+        Eyebrow(tr('study.lesson.step_context.bijbelse-context')),
         const SizedBox(height: 6),
         Text(bookName, style: AppTheme.displaySmall),
         const SizedBox(height: 16),
@@ -81,9 +82,8 @@ class LessonContextStep extends ConsumerWidget {
                   SizedBox(height: hasText ? 8 : 14),
                   Text(
                     list.any((image) => image.fromBook)
-                        ? 'Deze plaatsen horen bij ${passage.book}, niet per se bij '
-                              'dit hoofdstuk. Tik op een foto voor een grote weergave.'
-                        : 'Tik op een foto voor een grote weergave.',
+                        ? tr('study.lesson.step_context.deze-plaatsen-horen-bij-niet-per', {'book': passage.book})
+                        : tr('study.lesson.step_context.tik-op-een-foto-voor-een'),
                     style: AppTheme.caption,
                   ),
                   SizedBox(height: hasText ? 20 : 4),
@@ -106,8 +106,8 @@ class LessonContextStep extends ConsumerWidget {
         if (placement != null || outline.isNotEmpty) ...[
           const SizedBox(height: 22),
           SectionHeader(
-            eyebrow: 'Waar je bent',
-            title: 'Dit gedeelte in $bookName',
+            eyebrow: tr('study.lesson.step_context.waar-je-bent'),
+            title: tr('study.lesson.step_context.dit-gedeelte-in', {'bookName': bookName}),
           ),
           const SizedBox(height: 10),
           if (outline.isEmpty)
@@ -128,7 +128,7 @@ class LessonContextStep extends ConsumerWidget {
 
         if (terms.isNotEmpty) ...[
           const SizedBox(height: 22),
-          const SectionHeader(eyebrow: 'Woorden', title: 'Goed om te weten'),
+          SectionHeader(eyebrow: tr('study.lesson.step_context.woorden'), title: tr('study.lesson.step_context.goed-om-te-weten')),
           const SizedBox(height: 10),
           for (final term in terms)
             Padding(
@@ -274,7 +274,7 @@ class _PlaceStrip extends StatelessWidget {
               children: [
                 Semantics(
                   button: true,
-                  label: 'Foto van ${image.placeName}, vergroten',
+                  label: tr('study.lesson.step_context.foto-van-vergroten', {'placeName': image.placeName}),
                   child: InkWell(
                     borderRadius: BorderRadius.circular(AppTheme.radiusMd),
                     onTap: () => openGeoImageLightbox(context, images, index),
@@ -406,7 +406,7 @@ class _GalleryTile extends StatelessWidget {
       children: [
         Semantics(
           button: true,
-          label: 'Foto van ${image.placeName}, vergroten',
+          label: tr('study.lesson.step_context.foto-van-vergroten', {'placeName': image.placeName}),
           child: InkWell(
             borderRadius: BorderRadius.circular(AppTheme.radiusLg),
             onTap: () => openGeoImageLightbox(context, images, index),

@@ -1,4 +1,5 @@
 import 'package:purchases_flutter/purchases_flutter.dart';
+import '../../../i18n/i18n.dart';
 
 /// A free trial the store is about to give on a product, read from the
 /// product itself rather than assumed.
@@ -15,7 +16,7 @@ class TrialOffer {
   final int days;
 
   /// "7 dagen", "1 week" reads oddly next to a date, so always days.
-  String get label => days == 1 ? '1 dag' : '$days dagen';
+  String get label => days == 1 ? tr('premium.trial_offer.1-dag') : tr('premium.trial_offer.dagen', {'days': days});
 
   /// The day the reminder lands: two days before the first charge, but never
   /// before day 1. Shown in the timeline and used for the local notification.

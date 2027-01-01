@@ -15,6 +15,7 @@ import 'music_menu_sheet.dart';
 import 'music_player_controller.dart';
 import 'music_stopped_toast.dart';
 import 'music_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// The playing pill, the bubble it shrinks into, the first-time swipe hint and
 /// "Muziek gestopt", floating over every tab.
@@ -215,9 +216,9 @@ class _MusicOverlayState extends ConsumerState<MusicOverlay>
                   color: AppTheme.tealFill,
                   borderRadius: BorderRadius.circular(AppTheme.radiusPill),
                 ),
-                child: const Text(
-                  'Veeg omlaag om te verkleinen',
-                  style: TextStyle(
+                child: Text(
+                  tr('music.music_overlay.veeg-omlaag-om-te-verkleinen'),
+                  style: const TextStyle(
                     fontFamily: AppTheme.sansFontName,
                     fontSize: 12,
                     fontWeight: FontWeight.w600,
@@ -241,8 +242,8 @@ class _MusicOverlayState extends ConsumerState<MusicOverlay>
           child: Semantics(
             button: true,
             label: mini
-                ? 'Achtergrondmuziek: ${track.title}. Vergroten'
-                : 'Achtergrondmuziek: ${track.title}. Muziekmenu openen',
+                ? tr('music.music_overlay.achtergrondmuziek-vergroten', {'title': track.title})
+                : tr('music.music_overlay.achtergrondmuziek-muziekmenu-openen', {'title': track.title}),
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: () {
@@ -362,7 +363,7 @@ class _PillControls extends StatelessWidget {
         Container(width: 1, height: 20, color: AppTheme.rule),
         const SizedBox(width: 6),
         _PillButton(
-          semantics: paused ? 'Afspelen' : 'Pauzeren',
+          semantics: paused ? tr('music.music_overlay.afspelen') : tr('music.music_overlay.pauzeren'),
           onTap: onTogglePause,
           child: LucideIcon(
             paused ? MusicIcons.play : MusicIcons.pause,
@@ -371,12 +372,12 @@ class _PillControls extends StatelessWidget {
           ),
         ),
         _PillButton(
-          semantics: 'Volgende',
+          semantics: tr('music.music_overlay.volgende'),
           onTap: onNext,
           child: LucideIcon(MusicIcons.skipForward, size: 15, color: AppTheme.ink, strokeWidth: 2.2),
         ),
         _PillButton(
-          semantics: 'Muziek stoppen',
+          semantics: tr('music.music_overlay.muziek-stoppen'),
           onTap: onStop,
           child: LucideIcon(MusicIcons.close, size: 15, color: AppTheme.inkMuted, strokeWidth: 2.2),
         ),

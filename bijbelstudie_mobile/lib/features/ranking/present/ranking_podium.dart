@@ -6,6 +6,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/user_avatar.dart';
 import '../domain/ranking.dart';
 import 'pro_mark.dart';
+import '../../../i18n/i18n.dart';
 
 /// A plain circle: the photo, or the initials on the colour of the name.
 class RankingAvatar extends StatelessWidget {
@@ -127,7 +128,7 @@ class _RankingPodiumState extends State<RankingPodium>
     final side = BorderSide(color: AppTheme.rule);
     return Semantics(
       container: true,
-      label: 'Plaats ${i + 1}: ${entry.name}, ${rankingPoints(entry.xp)} XP${entry.pro ? ', heeft Pro' : ''}',
+      label: tr('ranking.ranking_podium.plaats-xp', {'i': i + 1, 'name': entry.name, 'xp': rankingPoints(entry.xp), 'heeftPro': entry.pro ? tr('ranking.ranking_podium.heeft-pro') : ''}),
       child: ExcludeSemantics(
         child: Column(
           mainAxisSize: MainAxisSize.min,
@@ -162,7 +163,7 @@ class _RankingPodiumState extends State<RankingPodium>
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   Text(
-                    '${rankingPoints(entry.xp)} XP',
+                    tr('ranking.ranking_podium.xp', {'xp': rankingPoints(entry.xp)}),
                     maxLines: 1,
                     style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
                   ),

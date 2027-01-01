@@ -32,6 +32,7 @@ import '../../premium/present/paywall_route.dart';
 import '../../referral/data/referral_repository.dart';
 import '../../referral/present/invite_section.dart';
 import 'profile_stats_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// Profiel: who you are, what you have read, and what you have done with it.
 ///
@@ -57,17 +58,17 @@ class ProfileScreen extends ConsumerWidget {
               ? Center(
                   child: ProfileMessage(
                     art: 'house',
-                    title: 'Je bent uitgelogd',
-                    body: 'Log opnieuw in om je profiel en voortgang te zien.',
+                    title: tr('profile.profile_screen.je-bent-uitgelogd'),
+                    body: tr('profile.profile_screen.log-opnieuw-in-om-je-profiel'),
                     action: AppButton(
-                      label: 'Inloggen',
+                      label: tr('profile.profile_screen.inloggen'),
                       expand: false,
                       onPressed: () => context.go('/login'),
                     ),
                   ),
                 )
               : ProfileLoadError(
-                  title: 'Profiel niet geladen',
+                  title: tr('profile.profile_screen.profiel-niet-geladen'),
                   onRetry: () => ref.invalidate(profileProvider),
                 ),
           data: (profile) => RefreshIndicator(
@@ -148,7 +149,7 @@ class _ProfileBody extends ConsumerWidget {
         const InviteSection(),
 
         const SizedBox(height: 22),
-        const ProfileSectionHeading('Activiteit'),
+        ProfileSectionHeading(tr('profile.profile_screen.activiteit')),
         const SizedBox(height: 10),
         ProfileActivityFeed(profile: profile),
 
@@ -159,17 +160,13 @@ class _ProfileBody extends ConsumerWidget {
         // are licensed rather than public domain - the NBG-vertaling 1951 and
         // KingComments - and both are named here for that reason.
         Text(
-          'De meeste vertalingen en commentaren in deze app zijn publiek '
-          'domein. De NBG-vertaling 1951 en KingComments (Ger de Koning) '
-          'worden met toestemming van de rechthebbenden aangeboden. De '
-          'grondtekst komt van STEPBible (TAHOT/TAGNT) en is beschikbaar '
-          'onder CC BY 4.0.',
+          tr('profile.profile_screen.de-meeste-vertalingen-en-commentaren-in'),
           style: AppTheme.small,
         ),
 
         const SizedBox(height: 20),
         AppButton(
-          label: 'Uitloggen',
+          label: tr('profile.profile_screen.uitloggen'),
           kind: AppButtonKind.secondary,
           leadingWidget: LucideIcon(
             LucideIcons.logOut,
@@ -185,7 +182,7 @@ class _ProfileBody extends ConsumerWidget {
         // Guideline 5.1.1(v): deletion must be reachable without leaving the
         // app, so it stays on the screen itself rather than in the menu sheet.
         _DangerTextButton(
-          label: 'Account verwijderen',
+          label: tr('profile.profile_screen.account-verwijderen'),
           onPressed: () => _confirmDelete(context, ref),
         ),
       ],
@@ -202,30 +199,24 @@ class _ProfileBody extends ConsumerWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text('Account verwijderen', style: AppTheme.h2),
+              Text(tr('profile.profile_screen.account-verwijderen'), style: AppTheme.h2),
               for (final line in [
-                'Je account, voortgang, notities, markeringen, bladwijzers en '
-                    'leesgeschiedenis worden definitief verwijderd. Dit kan niet '
-                    'ongedaan worden gemaakt.',
-                'Log je daarna opnieuw in met '
-                    '${StoreCopy.isPlay ? 'Google' : 'Google of Apple'}, dan krijg '
-                    'je een nieuw, leeg account. Je oude voortgang komt niet terug.',
-                'Heb je een abonnement via ${StoreCopy.storeInSentence}? Zeg dat '
-                    'apart op in je ${StoreCopy.manageLocation} - '
-                    '${StoreCopy.isPlay ? 'het stopt niet vanzelf als je je account verwijdert.' : 'Apple staat niet toe dat een app dat voor je doet.'}',
+                tr('profile.profile_screen.je-account-voortgang-notities-markeringen-bladwi'),
+                tr('profile.profile_screen.log-je-daarna-opnieuw-in-met', {'googleOf': StoreCopy.isPlay ? tr('profile.profile_screen.google') : tr('profile.profile_screen.google-of-apple')}),
+                tr('profile.profile_screen.heb-je-een-abonnement-via-zeg', {'storeInSentence': StoreCopy.storeInSentence, 'manageLocation': StoreCopy.manageLocation, 'appleStaat': StoreCopy.isPlay ? tr('profile.profile_screen.het-stopt-niet-vanzelf-als-je') : tr('profile.profile_screen.apple-staat-niet-toe-dat-een')}),
               ]) ...[
                 const SizedBox(height: 10),
                 Text(line, style: AppTheme.body),
               ],
               const SizedBox(height: 18),
               AppButton(
-                label: 'Definitief verwijderen',
+                label: tr('profile.profile_screen.definitief-verwijderen'),
                 kind: AppButtonKind.danger,
                 onPressed: () => Navigator.of(dialogContext).pop(true),
               ),
               const SizedBox(height: 4),
               AppButton(
-                label: 'Annuleren',
+                label: tr('profile.profile_screen.annuleren'),
                 kind: AppButtonKind.text,
                 onPressed: () => Navigator.of(dialogContext).pop(false),
               ),
@@ -245,8 +236,8 @@ class _ProfileBody extends ConsumerWidget {
       // rate limit); a bare "mislukt" hid that and read as a broken button.
       final body = e is DioException ? e.response?.data : null;
       final message = body is Map
-          ? AuthRepository.authErrorMessage(body, 'Verwijderen mislukt')
-          : 'Verwijderen mislukt. Probeer het opnieuw.';
+          ? AuthRepository.authErrorMessage(body, tr('profile.profile_screen.verwijderen-mislukt'))
+          : tr('profile.profile_screen.verwijderen-mislukt-probeer-het-opnieuw');
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text(message)),
       );
@@ -294,7 +285,7 @@ class _LibraryTile extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Bibliotheek',
+                  tr('profile.profile_screen.bibliotheek'),
                   style: AppTheme.body.copyWith(
                     fontSize: 14,
                     fontWeight: FontWeight.w600,
@@ -304,7 +295,7 @@ class _LibraryTile extends StatelessWidget {
                 ),
                 const SizedBox(height: 2),
                 Text(
-                  'Belijdenis, catechismus, formulieren en de kerkorde.',
+                  tr('profile.profile_screen.belijdenis-catechismus-formulieren-en-de-kerkord'),
                   style: AppTheme.small,
                 ),
               ],
@@ -384,15 +375,13 @@ class _HeaderBar extends ConsumerWidget {
     final origin = box != null ? box.localToGlobal(Offset.zero) & box.size : null;
     try {
       await Share.share(
-        'Met BijbelStudie lees je de Bijbel met uitleg erbij, maak je '
-        'aantekeningen en volg je begeleide studies. Kijk zelf even: '
-        '${AppConfig.appLinkUrl}',
+        tr('profile.profile_screen.met-bijbelstudie-lees-je-de-bijbel', {'appLinkUrl': AppConfig.appLinkUrl}),
         sharePositionOrigin: origin,
       );
     } on Exception {
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Delen is niet gelukt.')),
+          SnackBar(content: Text(tr('profile.profile_screen.delen-is-niet-gelukt'))),
         );
       }
     }
@@ -409,8 +398,8 @@ class _HeaderBar extends ConsumerWidget {
             child: Semantics(
               header: true,
               child: Text(
-                'PROFIEL',
-                semanticsLabel: 'Profiel',
+                tr('profile.profile_screen.profiel'),
+                semanticsLabel: tr('profile.profile_screen.profiel-2'),
                 style: AppTheme.small.copyWith(
                   fontWeight: FontWeight.w600,
                   letterSpacing: 1.2,
@@ -421,14 +410,14 @@ class _HeaderBar extends ConsumerWidget {
           ),
           Builder(
             builder: (shareContext) => ProfileIconButton(
-              label: 'Deel de app',
+              label: tr('profile.profile_screen.deel-de-app'),
               icon: LucideIcons.share,
               onTap: () => _shareApp(shareContext),
             ),
           ),
           const SizedBox(width: 4),
           ProfileIconButton(
-            label: 'Instellingen',
+            label: tr('profile.profile_screen.instellingen'),
             icon: LucideIcons.settings,
             onTap: () => context.push('/settings'),
           ),
@@ -437,7 +426,7 @@ class _HeaderBar extends ConsumerWidget {
           Transform.translate(
             offset: const Offset(8, 0),
             child: ProfileIconButton(
-              label: 'Menu',
+              label: tr('profile.profile_screen.menu'),
               icon: LucideIcons.menu,
               iconSize: 23,
               onTap: () => showProfileMenuSheet(context, ref, profile),
@@ -462,7 +451,7 @@ class _ProfileHeader extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final name = displayFirstName(profile.name, profile.email) == null
-        ? 'Gebruiker'
+        ? tr('profile.profile_screen.gebruiker')
         : profile.name.trim();
     final stats = ref.watch(profileStatsProvider).value;
     final isPro = profile.isPro || ref.watch(hasProProvider);
@@ -506,19 +495,19 @@ class _ProfileHeader extends ConsumerWidget {
                         onTap: () => context.push('/premium'),
                         padding: const EdgeInsets.symmetric(horizontal: 7),
                         children: [
-                          const _ChipWord(
-                            'PRO',
+                          _ChipWord(
+                            tr('profile.profile_screen.pro'),
                             bold: true,
                             color: _ChipColor.pro,
                           ),
                           _ChipWord(
                             profile.isProFromWeb
-                                ? 'via web'
+                                ? tr('profile.profile_screen.via-web')
                                 // The reverse trial: Pro for the first three
                                 // active days, nothing bought.
                                 : profile.isProFromTrial
-                                    ? 'proefdagen'
-                                    : 'actief',
+                                    ? tr('profile.profile_screen.proefdagen')
+                                    : tr('profile.profile_screen.actief'),
                           ),
                         ],
                       )
@@ -533,9 +522,9 @@ class _ProfileHeader extends ConsumerWidget {
                           onTap: () =>
                               openPaywall(context, source: 'app_profile'),
                           padding: const EdgeInsets.symmetric(horizontal: 7),
-                          children: const [
-                            _ChipWord('PRO', bold: true, color: _ChipColor.pro),
-                            _ChipWord('bekijk'),
+                          children: [
+                            _ChipWord(tr('profile.profile_screen.pro'), bold: true, color: _ChipColor.pro),
+                            _ChipWord(tr('profile.profile_screen.bekijk')),
                           ],
                         ),
                       ),
@@ -547,11 +536,11 @@ class _ProfileHeader extends ConsumerWidget {
                           const RewardFlame(size: 11, plain: true),
                           _ChipWord(
                             '${stats.streak} '
-                            '${stats.streak == 1 ? 'dag' : 'dagen'}',
+                            '${stats.streak == 1 ? tr('profile.profile_screen.dag') : tr('profile.profile_screen.dagen')}',
                             bold: true,
                             color: _ChipColor.ink,
                           ),
-                          const _ChipWord('reeks'),
+                          _ChipWord(tr('profile.profile_screen.reeks')),
                         ],
                       ),
                     // The vriesdagen, beside the reeks they protect. Without a
@@ -574,7 +563,7 @@ class _ProfileHeader extends ConsumerWidget {
                             color: _ChipColor.ink,
                           ),
                           _ChipWord(
-                            stats.freezes == 1 ? 'vriesdag' : 'vriesdagen',
+                            stats.freezes == 1 ? tr('profile.profile_screen.vriesdag') : tr('profile.profile_screen.vriesdagen'),
                           ),
                         ],
                       ),
@@ -682,7 +671,7 @@ class _RenameButton extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     AppTheme.dependOn(context);
     return ProfileIconButton(
-      label: 'Naam wijzigen',
+      label: tr('profile.profile_screen.naam-wijzigen'),
       icon: LucideIcons.pencil,
       iconSize: 16,
       size: 36,
@@ -715,7 +704,7 @@ class _StatTiles extends ConsumerWidget {
         children: [
           Expanded(
             child: _StatTile(
-              label: 'Bijbelboeken',
+              label: tr('profile.profile_screen.bijbelboeken'),
               value: stats?.booksRead.toString(),
               unit: '/${ProfileStats.canonBooks}',
               unitGap: 1,
@@ -725,7 +714,7 @@ class _StatTiles extends ConsumerWidget {
           const SizedBox(width: 10),
           Expanded(
             child: _StatTile(
-              label: 'Dagen in de app dit jaar',
+              label: tr('profile.profile_screen.dagen-in-de-app-dit-jaar'),
               // Null on a server that predates the field: the device only sees
               // the last 7 days, so there is nothing honest to fall back on.
               value: stats?.activeDaysThisYear?.toString(),
@@ -734,10 +723,10 @@ class _StatTiles extends ConsumerWidget {
           const SizedBox(width: 10),
           Expanded(
             child: _StatTile(
-              label: 'Leesreeks',
+              label: tr('profile.profile_screen.leesreeks'),
               flame: true,
               value: streak?.toString(),
-              unit: streak == 1 ? 'dag' : 'dagen',
+              unit: streak == 1 ? tr('profile.profile_screen.dag') : tr('profile.profile_screen.dagen'),
               unitGap: 4,
               onTap: () => context.go('/dashboard'),
             ),
@@ -876,9 +865,9 @@ class _BadgesCard extends ConsumerWidget {
             crossAxisAlignment: CrossAxisAlignment.baseline,
             textBaseline: TextBaseline.alphabetic,
             children: [
-              Expanded(child: Text('Beloningen', style: AppTheme.h3)),
+              Expanded(child: Text(tr('profile.profile_screen.beloningen'), style: AppTheme.h3)),
               const SizedBox(width: 8),
-              Text('${earned.length} van ${badges.length}', style: AppTheme.meta),
+              Text(tr('profile.profile_screen.van', {'earned': earned.length, 'badges': badges.length}), style: AppTheme.meta),
             ],
           ),
           if (earned.isEmpty)
@@ -890,7 +879,7 @@ class _BadgesCard extends ConsumerWidget {
                   const SizedBox(width: 12),
                   Expanded(
                     child: Text(
-                      'Je eerste beloning komt zodra je een les of studie afrondt.',
+                      tr('profile.profile_screen.je-eerste-beloning-komt-zodra-je'),
                       style: AppTheme.body,
                     ),
                   ),
@@ -930,14 +919,14 @@ class _BadgesCard extends ConsumerWidget {
               Expanded(
                 child: Text(
                   earned.isEmpty
-                      ? 'Nog geen beloning verdiend'
+                      ? tr('profile.profile_screen.nog-geen-beloning-verdiend')
                       : left == 0
-                      ? 'Je hebt ze allemaal'
-                      : '$left nog te verdienen',
+                      ? tr('profile.profile_screen.je-hebt-ze-allemaal')
+                      : tr('profile.profile_screen.nog-te-verdienen', {'left': left}),
                   style: AppTheme.meta,
                 ),
               ),
-              Text('Alle beloningen', style: AppTheme.link),
+              Text(tr('profile.profile_screen.alle-beloningen'), style: AppTheme.link),
             ],
           ),
         ],

@@ -13,6 +13,7 @@ import 'friend_report_sheet.dart';
 import 'friend_tap_target.dart';
 import 'friends_error_card.dart';
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// The reactions under one post: the post, then the thread, then the composer.
 ///
@@ -61,7 +62,7 @@ class _FriendCommentsSheetState extends ConsumerState<FriendCommentsSheet> {
     setState(() => _sending = false);
     if (!ok) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Reactie kon niet worden geplaatst')),
+        SnackBar(content: Text(tr('friends.friend_comments_sheet.reactie-kon-niet-worden-geplaatst'))),
       );
       return;
     }
@@ -88,7 +89,7 @@ class _FriendCommentsSheetState extends ConsumerState<FriendCommentsSheet> {
           children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-              child: Text('Reacties', style: AppTheme.h2),
+              child: Text(tr('friends.friend_comments_sheet.reacties'), style: AppTheme.h2),
             ),
             Flexible(
               child: ListView(
@@ -114,7 +115,7 @@ class _FriendCommentsSheetState extends ConsumerState<FriendCommentsSheet> {
                     ],
                     AsyncValue(:final value?) when value.isEmpty => [
                       Text(
-                        'Nog geen reacties. Je mag de eerste zijn.',
+                        tr('friends.friend_comments_sheet.nog-geen-reacties-je-mag-de'),
                         style: AppTheme.caption.copyWith(fontSize: 13.5),
                       ),
                     ],
@@ -156,13 +157,13 @@ class _FriendCommentsSheetState extends ConsumerState<FriendCommentsSheet> {
                       maxLines: 3,
                       minLines: 1,
                       textCapitalization: TextCapitalization.sentences,
-                      decoration: const InputDecoration(hintText: 'Schrijf een reactie'),
+                      decoration: InputDecoration(hintText: tr('friends.friend_comments_sheet.schrijf-een-reactie')),
                       onSubmitted: (_) => _send(),
                     ),
                   ),
                   const SizedBox(width: 8),
                   AppButton(
-                    label: 'Plaatsen',
+                    label: tr('friends.friend_comments_sheet.plaatsen'),
                     expand: false,
                     loading: _sending,
                     onPressed: _send,
@@ -207,7 +208,7 @@ class _PostSummary extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    post.authorName.isEmpty ? 'Een vriend' : post.authorName,
+                    post.authorName.isEmpty ? tr('friends.friend_comments_sheet.een-vriend') : post.authorName,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: AppTheme.bodyStrong.copyWith(fontSize: 14, color: scheme.onSurface),
@@ -273,7 +274,7 @@ class _CommentRow extends StatelessWidget {
                 children: [
                   Flexible(
                     child: Text(
-                      comment.authorName.isEmpty ? 'Een vriend' : comment.authorName,
+                      comment.authorName.isEmpty ? tr('friends.friend_comments_sheet.een-vriend') : comment.authorName,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: AppTheme.bodyStrong.copyWith(
@@ -308,7 +309,7 @@ class _CommentRow extends StatelessWidget {
             visualDensity: VisualDensity.compact,
             constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
             padding: EdgeInsets.zero,
-            tooltip: 'Reactie melden',
+            tooltip: tr('friends.friend_comments_sheet.reactie-melden'),
           ),
       ],
     );

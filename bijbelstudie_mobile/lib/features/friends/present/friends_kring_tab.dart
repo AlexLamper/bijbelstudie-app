@@ -15,6 +15,7 @@ import 'people_to_add_section.dart';
 import 'friends_people_tab.dart' show FriendsNobody;
 import 'friends_providers.dart';
 import 'friends_screen.dart' show InviteFriendsCard;
+import '../../../i18n/i18n.dart';
 
 /// Lowercases and strips the Dutch/Western diacritics so "Joel" finds "Joël".
 String foldForSearch(String input) {
@@ -113,9 +114,9 @@ class _FriendsKringTabState extends ConsumerState<FriendsKringTab> {
           ),
           const SizedBox(height: 20),
           FriendsHeading(
-            'Je kring',
+            tr('friends.friends_kring_tab.je-kring'),
             trailing: Text(
-              shown.length == 1 ? '1 vriend' : '${shown.length} vrienden',
+              shown.length == 1 ? tr('friends.friends_kring_tab.1-vriend') : tr('friends.friends_kring_tab.vrienden', {'shown': shown.length}),
               style: AppTheme.meta.copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
             ),
           ),
@@ -135,7 +136,7 @@ class _FriendsKringTabState extends ConsumerState<FriendsKringTab> {
           PeopleToAddSection(gapAbove: friends.isNotEmpty, onDiscover: widget.onDiscover),
         if (outgoing.isNotEmpty) ...[
           const SizedBox(height: 22),
-          const FriendsHeading('Verstuurd'),
+          FriendsHeading(tr('friends.friends_kring_tab.verstuurd')),
           const SizedBox(height: 10),
           widget.outgoing(outgoing),
         ],
@@ -165,7 +166,7 @@ class _SearchField extends StatelessWidget {
       onChanged: onChanged,
       textInputAction: TextInputAction.search,
       decoration: InputDecoration(
-        hintText: 'Zoek in je vrienden',
+        hintText: tr('friends.friends_kring_tab.zoek-in-je-vrienden'),
         isDense: true,
         prefixIcon: Padding(
           padding: const EdgeInsets.only(left: 14, right: 10),
@@ -177,7 +178,7 @@ class _SearchField extends StatelessWidget {
           builder: (context, value, _) => value.text.isEmpty
               ? const SizedBox.shrink()
               : IconButton(
-                  tooltip: 'Zoekopdracht wissen',
+                  tooltip: tr('friends.friends_kring_tab.zoekopdracht-wissen'),
                   icon: LucideIcon(LucideIcons.x, size: 18, color: AppTheme.inkMuted),
                   onPressed: onClear,
                 ),
@@ -196,10 +197,10 @@ class _NoMatch extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return FriendsNobody(
-      title: 'Geen vrienden gevonden voor "$query"',
-      description: 'Controleer de spelling of zoek op een andere naam.',
+      title: tr('friends.friends_kring_tab.geen-vrienden-gevonden-voor', {'query': query}),
+      description: tr('friends.friends_kring_tab.controleer-de-spelling-of-zoek-op'),
       action: AppButton(
-        label: 'Wis zoekopdracht',
+        label: tr('friends.friends_kring_tab.wis-zoekopdracht'),
         kind: AppButtonKind.secondary,
         expand: false,
         onPressed: onClear,
@@ -218,15 +219,14 @@ class _RequestBanner extends StatelessWidget {
   String get _line {
     String first(FriendRequestView r) {
       final n = r.user.name.trim();
-      return n.isEmpty ? 'Iemand' : n.split(' ').first;
+      return n.isEmpty ? tr('friends.friends_kring_tab.iemand') : n.split(' ').first;
     }
 
-    if (incoming.length == 1) return '${first(incoming[0])} wacht op je';
+    if (incoming.length == 1) return tr('friends.friends_kring_tab.wacht-op-je', {'incoming': first(incoming[0])});
     if (incoming.length == 2) {
-      return '${first(incoming[0])} en ${first(incoming[1])} wachten op je';
+      return tr('friends.friends_kring_tab.en-wachten-op-je', {'incoming': first(incoming[0]), 'incoming2': first(incoming[1])});
     }
-    return '${first(incoming[0])}, ${first(incoming[1])} en ${incoming.length - 2} '
-        'anderen wachten op je';
+    return tr('friends.friends_kring_tab.en-anderen-wachten-op-je', {'incoming': first(incoming[0]), 'incoming2': first(incoming[1]), 'incoming3': incoming.length - 2});
   }
 
   @override
@@ -274,7 +274,7 @@ class _RequestBanner extends StatelessWidget {
                       children: [
                         Flexible(
                           child: Text(
-                            'Vriendschapsverzoeken',
+                            tr('friends.friends_kring_tab.vriendschapsverzoeken'),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: friendNameStyle,
@@ -352,7 +352,7 @@ class _RequestsSheet extends ConsumerWidget {
           children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(18, 0, 18, 6),
-              child: Text('Vriendschapsverzoeken (${incoming.length})', style: AppTheme.h2),
+              child: Text(tr('friends.friends_kring_tab.vriendschapsverzoeken-2', {'incoming': incoming.length}), style: AppTheme.h2),
             ),
             for (var i = 0; i < incoming.length; i++) ...[
               if (i > 0)

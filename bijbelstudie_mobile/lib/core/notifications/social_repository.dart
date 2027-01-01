@@ -7,6 +7,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../features/auth/present/auth_controller.dart' show apiClientProvider;
 import '../config/preview_config.dart';
 import 'notification_service.dart' show NotifType, isAllowedNotificationRoute;
+import '../../i18n/i18n.dart';
 
 /// What a vriendenkring notification is about.
 ///
@@ -57,32 +58,32 @@ NotifType notifTypeForSocial(SocialEventKind kind) => switch (kind) {
   String? actorName,
 }) {
   final who = (actorName == null || actorName.trim().isEmpty)
-      ? 'Iemand'
+      ? tr('core.notifications.social_repository.iemand')
       : actorName.trim();
   return switch (kind) {
     SocialEventKind.friendRequest => (
-      title: 'Nieuw verzoek',
-      body: '$who wil je toevoegen aan je vriendenkring.',
+      title: tr('core.notifications.social_repository.nieuw-verzoek'),
+      body: tr('core.notifications.social_repository.wil-je-toevoegen-aan-je-vriendenkring', {'who': who}),
     ),
     SocialEventKind.friendAccepted => (
-      title: 'Je verzoek is geaccepteerd',
-      body: '$who zit nu in je vriendenkring.',
+      title: tr('core.notifications.social_repository.je-verzoek-is-geaccepteerd'),
+      body: tr('core.notifications.social_repository.zit-nu-in-je-vriendenkring', {'who': who}),
     ),
     SocialEventKind.postLike => (
-      title: 'Een hartje',
-      body: '$who vond je bericht mooi.',
+      title: tr('core.notifications.social_repository.een-hartje'),
+      body: tr('core.notifications.social_repository.vond-je-bericht-mooi', {'who': who}),
     ),
     SocialEventKind.postComment => (
-      title: 'Een reactie',
-      body: '$who reageerde op je bericht.',
+      title: tr('core.notifications.social_repository.een-reactie'),
+      body: tr('core.notifications.social_repository.reageerde-op-je-bericht', {'who': who}),
     ),
     SocialEventKind.contactJoined => (
-      title: 'Nieuw uit je contacten',
-      body: '$who uit je contacten zit nu op BijbelStudie.',
+      title: tr('core.notifications.social_repository.nieuw-uit-je-contacten'),
+      body: tr('core.notifications.social_repository.uit-je-contacten-zit-nu-op', {'who': who}),
     ),
     SocialEventKind.other => (
-      title: 'Vriendenkring',
-      body: 'Er is iets nieuws in je vriendenkring.',
+      title: tr('core.notifications.social_repository.vriendenkring'),
+      body: tr('core.notifications.social_repository.er-is-iets-nieuws-in-je'),
     ),
   };
 }

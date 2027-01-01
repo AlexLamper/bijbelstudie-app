@@ -17,6 +17,7 @@ import '../data/price_test.dart';
 import '../data/purchase_service.dart';
 import '../domain/store_copy.dart';
 import '../../../core/api/store_pro_signal.dart';
+import '../../../i18n/i18n.dart';
 
 // ─── State ────────────────────────────────────────────────────────────────────
 
@@ -191,7 +192,7 @@ class PremiumController extends Notifier<PremiumState> {
     if (kIsWeb) {
       state = state.withPrices(
         priceStatus: PriceStatus.unavailable,
-        priceError: 'Aankopen zijn niet beschikbaar in de webversie.',
+        priceError: tr('premium.premium_controller.aankopen-zijn-niet-beschikbaar-in-de'),
         priceDiagnostics: _diagnostics(keySource: keySource, configured: false),
       );
       return;
@@ -205,15 +206,12 @@ class PremiumController extends Notifier<PremiumState> {
       state = state.withPrices(
         priceStatus: PriceStatus.unavailable,
         priceError:
-            'Deze build bevat geen winkelconfiguratie, dus prijzen kunnen niet '
-            'worden opgehaald.',
+            tr('premium.premium_controller.deze-build-bevat-geen-winkelconfiguratie-dus'),
         priceDiagnostics: _diagnostics(
           keySource: keySource,
           configured: false,
           extra:
-              'Geen RevenueCat SDK-sleutel in deze build. Bouw met '
-              '--dart-define=REVENUECAT_APPLE_KEY=appl_xxx, of gebruik een '
-              'TestFlight-build.',
+              tr('premium.premium_controller.geen-revenuecat-sdk-sleutel-in-deze'),
         ),
       );
       return;
@@ -350,19 +348,15 @@ class PremiumController extends Notifier<PremiumState> {
     required bool failed,
   }) {
     if (!configured) {
-      return 'De verbinding met ${StoreCopy.storeInSentence} kon niet worden opgezet. Sluit de '
-          'app helemaal af en open hem opnieuw.';
+      return tr('premium.premium_controller.de-verbinding-met-kon-niet-worden', {'storeInSentence': StoreCopy.storeInSentence});
     }
     if (failed) {
-      return 'Prijzen konden niet worden geladen. Controleer je verbinding en '
-          'probeer het opnieuw.';
+      return tr('premium.premium_controller.prijzen-konden-niet-worden-geladen-controleer');
     }
     if (partial) {
-      return 'Eén van de twee abonnementen kwam niet terug uit ${StoreCopy.storeInSentence}. '
-          'Het andere kun je gewoon nemen.';
+      return tr('premium.premium_controller.een-van-de-twee-abonnementen-kwam', {'storeInSentence': StoreCopy.storeInSentence});
     }
-    return '${StoreCopy.isPlay ? 'Google Play' : 'De App Store'} gaf geen abonnementen terug. Controleer of de '
-        'producten actief en goedgekeurd zijn.';
+    return tr('premium.premium_controller.gaf-geen-abonnementen-terug-controleer-of', {'deApp': StoreCopy.isPlay ? tr('premium.premium_controller.google-play') : tr('premium.premium_controller.de-app-store')});
   }
 
   /// The technical block behind "Details" on the paywall.
@@ -489,7 +483,7 @@ class PremiumController extends Notifier<PremiumState> {
       state = state.copyWith(
         status: PurchaseStatus.error,
         errorMessage:
-            'Product niet gevonden in ${StoreCopy.storeName}/RevenueCat. Controleer of je IAP-producten gekoppeld en beschikbaar zijn.',
+            tr('premium.premium_controller.product-niet-gevonden-in-revenuecat-controleer', {'storeName': StoreCopy.storeName}),
       );
       _log(
         'Product lookup failed. Requested="$productId", error="$e". '
@@ -499,7 +493,7 @@ class PremiumController extends Notifier<PremiumState> {
     } catch (e) {
       state = state.copyWith(
         status: PurchaseStatus.error,
-        errorMessage: 'Aankoop mislukt: $e',
+        errorMessage: tr('premium.premium_controller.aankoop-mislukt', {'e': e}),
       );
       _log('Purchase failed with error: $e');
     }
@@ -532,7 +526,7 @@ class PremiumController extends Notifier<PremiumState> {
     } catch (e) {
       state = state.copyWith(
         status: PurchaseStatus.error,
-        errorMessage: 'Herstel mislukt. Probeer het opnieuw.',
+        errorMessage: tr('premium.premium_controller.herstel-mislukt-probeer-het-opnieuw'),
       );
       _log('Restore failed: $e');
     }
@@ -606,10 +600,10 @@ class PremiumController extends Notifier<PremiumState> {
     state = state.copyWith(
       status: PurchaseStatus.error,
       errorMessage: storePro
-          ? 'Je aankoop is gelukt, maar Pro wordt nog verwerkt. Open de app over een minuut opnieuw.'
+          ? tr('premium.premium_controller.je-aankoop-is-gelukt-maar-pro')
           : restore
-              ? 'Geen actief Pro-abonnement gevonden om te herstellen.'
-              : 'Je betaling is ontvangen, maar Pro kon niet worden geactiveerd. Tik later op "Aankopen herstellen" of neem contact met ons op.',
+              ? tr('premium.premium_controller.geen-actief-pro-abonnement-gevonden-om')
+              : tr('premium.premium_controller.je-betaling-is-ontvangen-maar-pro'),
     );
   }
 
@@ -617,21 +611,21 @@ class PremiumController extends Notifier<PremiumState> {
     switch (code) {
       case PurchasesErrorCode.networkError:
       case PurchasesErrorCode.offlineConnectionError:
-        return 'Geen internetverbinding. Controleer je verbinding en probeer opnieuw.';
+        return tr('premium.premium_controller.geen-internetverbinding-controleer-je-verbinding');
       case PurchasesErrorCode.productAlreadyPurchasedError:
-        return 'Je hebt dit product al aangeschaft. Gebruik "Aankopen herstellen".';
+        return tr('premium.premium_controller.je-hebt-dit-product-al-aangeschaft');
       case PurchasesErrorCode.purchaseNotAllowedError:
-        return 'Aankopen zijn niet toegestaan op dit apparaat. Controleer je ${StoreCopy.storeName}-instellingen.';
+        return tr('premium.premium_controller.aankopen-zijn-niet-toegestaan-op-dit', {'storeName': StoreCopy.storeName});
       case PurchasesErrorCode.paymentPendingError:
-        return 'Je betaling wordt nog verwerkt. Premium wordt geactiveerd zodra dit voltooid is.';
+        return tr('premium.premium_controller.je-betaling-wordt-nog-verwerkt-premium');
       case PurchasesErrorCode.productNotAvailableForPurchaseError:
-        return 'Dit product is momenteel niet beschikbaar in de store. Probeer het later opnieuw.';
+        return tr('premium.premium_controller.dit-product-is-momenteel-niet-beschikbaar');
       case PurchasesErrorCode.storeProblemError:
-        return 'Er is een probleem met de store. Probeer het later opnieuw.';
+        return tr('premium.premium_controller.er-is-een-probleem-met-de');
       case PurchasesErrorCode.insufficientPermissionsError:
-        return 'Geen toestemming om aankopen te doen.';
+        return tr('premium.premium_controller.geen-toestemming-om-aankopen-te-doen');
       default:
-        return 'Aankoop mislukt. Probeer het opnieuw.';
+        return tr('premium.premium_controller.aankoop-mislukt-probeer-het-opnieuw');
     }
   }
 }

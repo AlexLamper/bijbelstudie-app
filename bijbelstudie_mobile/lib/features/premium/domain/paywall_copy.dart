@@ -1,5 +1,6 @@
 import '../data/paywall_goal.dart';
 import 'personal_plan.dart';
+import '../../../i18n/i18n.dart';
 
 /// The paywall's headline and benefit lines, chosen for the reader in front of
 /// it.
@@ -16,17 +17,17 @@ import 'personal_plan.dart';
 class PaywallCopy {
   const PaywallCopy._();
 
-  static const defaultHeadline = 'Verdiep je studie met Pro';
+  static final defaultHeadline = tr('premium.paywall_copy.verdiep-je-studie-met-pro');
 
   /// Short paywall lines keyed by `kProBenefits` title, in the default order:
   /// the two features people actually come for first.
-  static const Map<String, String> lines = {
-    'Alle commentaren': 'Alle commentaren: Matthew Henry en Dachsel',
-    'Meer AI-vragen': '200 AI-vragen per dag in plaats van 3',
-    'Grondtekst': 'Grondtekst in Hebreeuws en Grieks',
-    'Onbeperkt notities': 'Onbeperkt notities bij elk vers',
-    'Offline lezen': 'Offline lezen, zonder verbinding',
-    'Achtergrondmuziek': 'Rustige achtergrondmuziek bij het lezen',
+  static final Map<String, String> lines = {
+    'Alle commentaren': tr('premium.paywall_copy.alle-commentaren-matthew-henry-en-dachsel'),
+    'Meer AI-vragen': tr('premium.paywall_copy.200-ai-vragen-per-dag-in'),
+    'Grondtekst': tr('premium.paywall_copy.grondtekst-in-hebreeuws-en-grieks'),
+    'Onbeperkt notities': tr('premium.paywall_copy.onbeperkt-notities-bij-elk-vers'),
+    'Offline lezen': tr('premium.paywall_copy.offline-lezen-zonder-verbinding'),
+    'Achtergrondmuziek': tr('premium.paywall_copy.rustige-achtergrondmuziek-bij-het-lezen'),
   };
 
   /// How many lines the design has room for above the plans.
@@ -34,15 +35,15 @@ class PaywallCopy {
 
   /// Per gate (`PaywallGate.id`): what the blocked reader was after, as the
   /// headline. Gates without one fall back to the goal or the default.
-  static const Map<String, String> gateHeadlines = {
-    'ai': 'Blijf doorvragen met Pro',
-    'commentary': 'Lees elk commentaar met Pro',
-    'grondtekst': 'Lees de grondtekst met Pro',
-    'offline': 'Lees overal, ook zonder verbinding',
-    'notities': 'Schrijf onbeperkt notities met Pro',
-    'muziek': 'Lees met rustige muziek met Pro',
-    'crossrefs': 'Zie alle verwante teksten met Pro',
-    'lessen': 'Onbeperkte energie met Pro',
+  static final Map<String, String> gateHeadlines = {
+    'ai': tr('premium.paywall_copy.blijf-doorvragen-met-pro'),
+    'commentary': tr('premium.paywall_copy.lees-elk-commentaar-met-pro'),
+    'grondtekst': tr('premium.paywall_copy.lees-de-grondtekst-met-pro'),
+    'offline': tr('premium.paywall_copy.lees-overal-ook-zonder-verbinding'),
+    'notities': tr('premium.paywall_copy.schrijf-onbeperkt-notities-met-pro'),
+    'muziek': tr('premium.paywall_copy.lees-met-rustige-muziek-met-pro'),
+    'crossrefs': tr('premium.paywall_copy.zie-alle-verwante-teksten-met-pro'),
+    'lessen': tr('premium.paywall_copy.onbeperkte-energie-met-pro'),
   };
 
   /// The benefit a stated goal makes most relevant, lifted to the top.
@@ -72,19 +73,19 @@ class PaywallCopy {
   // i18n-on
 
   static String goalHeadline(StudyGoal goal) => switch (goal) {
-    StudyGoal.understandBible => 'Begrijp de Bijbel beter met Pro',
-    StudyGoal.difficultPassages => 'Begrijp ook de moeilijke passages',
-    StudyGoal.dailyHabit => 'Maak van bijbelstudie een gewoonte',
-    StudyGoal.learnAboutJesus => 'Leer Jezus beter kennen met Pro',
-    StudyGoal.theology => 'Ga dieper de theologie in met Pro',
+    StudyGoal.understandBible => tr('premium.paywall_copy.begrijp-de-bijbel-beter-met-pro'),
+    StudyGoal.difficultPassages => tr('premium.paywall_copy.begrijp-ook-de-moeilijke-passages'),
+    StudyGoal.dailyHabit => tr('premium.paywall_copy.maak-van-bijbelstudie-een-gewoonte'),
+    StudyGoal.learnAboutJesus => tr('premium.paywall_copy.leer-jezus-beter-kennen-met-pro'),
+    StudyGoal.theology => tr('premium.paywall_copy.ga-dieper-de-theologie-in-met'),
   };
 
   /// Per entry point (`?source=`), for the moments that have something
   /// specific to say. Only true statements: the referral week did end, the
   /// streak was reached.
-  static const Map<String, String> sourceHeadlines = {
-    'app_referral_end': 'Je Pro-week is voorbij. Ga verder met Pro',
-    'app_streak': 'Mooi volgehouden! Ga nog dieper met Pro',
+  static final Map<String, String> sourceHeadlines = {
+    'app_referral_end': tr('premium.paywall_copy.je-pro-week-is-voorbij-ga'),
+    'app_streak': tr('premium.paywall_copy.mooi-volgehouden-ga-nog-dieper-met'),
   };
 
   /// The headline: a gate the reader just hit wins over the moment that
@@ -99,7 +100,7 @@ class PaywallCopy {
   }
 
   /// The first line for a reader whose personal limit is studies.
-  static const studiesLine = 'Onbeperkte energie voor lessen en oefenen';
+  static final studiesLine = tr('premium.paywall_copy.onbeperkte-energie-voor-lessen-en-oefenen');
 
   /// The lines for a reader after the reverse trial: their feature first.
   static List<String> benefitsFor(ProFeature feature, {StudyGoal? goal}) {

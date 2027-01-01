@@ -13,6 +13,7 @@ import 'bible_providers.dart';
 import 'book_download_button.dart';
 import 'reader_kit.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Offline lezen": what is on this device, and how to add or remove a book.
 ///
@@ -43,7 +44,7 @@ class _OfflineLibrary extends ConsumerWidget {
       maxChildSize: 0.92,
       builder: (context, controller) => Column(
         children: [
-          const ReaderSheetHeader(title: 'Offline lezen'),
+          ReaderSheetHeader(title: tr('bible.offline_library_sheet.offline-lezen')),
           Expanded(
             child: ListView(
               controller: controller,
@@ -59,8 +60,7 @@ class _OfflineLibrary extends ConsumerWidget {
                 if (chapters.isEmpty) ...[
                   const SizedBox(height: 8),
                   Text(
-                    'De hoofdstukkenlijst van dit boek is nog niet geladen. '
-                    'Maak verbinding om het boek te kunnen downloaden.',
+                    tr('bible.offline_library_sheet.de-hoofdstukkenlijst-van-dit-boek-is'),
                     style: AppTheme.small,
                   ),
                 ],
@@ -68,11 +68,11 @@ class _OfflineLibrary extends ConsumerWidget {
                 const RuleLine(),
                 const SizedBox(height: 16),
                 Text(
-                  'Op dit apparaat'.toUpperCase(),
+                  tr('bible.offline_library_sheet.op-dit-apparaat').toUpperCase(),
                   style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
                 ),
                 const SizedBox(height: 2),
-                Text('Opgeslagen boeken', style: AppTheme.h3),
+                Text(tr('bible.offline_library_sheet.opgeslagen-boeken'), style: AppTheme.h3),
                 const SizedBox(height: 6),
                 OfflineBooksList(
                   onOpen: (offline) {
@@ -112,14 +112,13 @@ class OfflineBooksList extends ConsumerWidget {
         child: SkeletonText(lines: 4, lineHeight: 12, gap: 14),
       ),
       error: (_, __) => Text(
-        'Opgeslagen boeken konden niet worden gelezen.',
+        tr('bible.offline_library_sheet.opgeslagen-boeken-konden-niet-worden-gelezen'),
         style: AppTheme.meta,
       ),
       data: (books) {
         if (books.isEmpty) {
           return Text(
-            'Je hebt nog geen boeken gedownload. Gedownloade boeken blijven bewaard, '
-            'ook als de cache wordt geleegd.',
+            tr('bible.offline_library_sheet.je-hebt-nog-geen-boeken-gedownload'),
             style: AppTheme.meta,
           );
         }
@@ -160,10 +159,9 @@ class _OfflineBookTile extends ConsumerWidget {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text('${book.book} verwijderen?', style: AppTheme.h2),
+        title: Text(tr('bible.offline_library_sheet.verwijderen', {'book': book.book}), style: AppTheme.h2),
         content: Text(
-          'De opgeslagen tekst wordt van dit apparaat gewist. '
-          'Je kunt het boek opnieuw downloaden zolang je verbinding hebt.',
+          tr('bible.offline_library_sheet.de-opgeslagen-tekst-wordt-van-dit'),
           style: AppTheme.body,
         ),
         actionsPadding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
@@ -172,7 +170,7 @@ class _OfflineBookTile extends ConsumerWidget {
             children: [
               Expanded(
                 child: AppButton(
-                  label: 'Annuleren',
+                  label: tr('bible.offline_library_sheet.annuleren'),
                   kind: AppButtonKind.secondary,
                   onPressed: () => Navigator.of(context).pop(false),
                 ),
@@ -180,7 +178,7 @@ class _OfflineBookTile extends ConsumerWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: AppButton(
-                  label: 'Verwijderen',
+                  label: tr('bible.offline_library_sheet.verwijderen-2'),
                   kind: AppButtonKind.danger,
                   onPressed: () => Navigator.of(context).pop(true),
                 ),
@@ -227,8 +225,7 @@ class _OfflineBookTile extends ConsumerWidget {
                     Text(
                       // Chapters, not "downloaded": the number is whatever the
                       // cache holds right now.
-                      '$versionName · ${book.chapterCount} hoofdstuk'
-                      '${book.chapterCount == 1 ? '' : 'ken'} · ${formatCacheBytes(book.bytes)}',
+                      tr('bible.offline_library_sheet.hoofdstuk', {'versionName': versionName, 'chapterCount': book.chapterCount, 'ken': book.chapterCount == 1 ? '' : tr('bible.offline_library_sheet.ken'), 'bytes': formatCacheBytes(book.bytes)}),
                       style: AppTheme.small,
                     ),
                   ],
@@ -239,7 +236,7 @@ class _OfflineBookTile extends ConsumerWidget {
           ReaderIconButton(
             icon: LucideIcons.trash2,
             size: 19,
-            tooltip: '${book.book} verwijderen',
+            tooltip: tr('bible.offline_library_sheet.verwijderen-3', {'book': book.book}),
             onTap: () => _remove(context, ref),
           ),
         ],

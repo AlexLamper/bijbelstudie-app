@@ -5,6 +5,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/user_avatar.dart';
 import '../data/friend_models.dart';
 import 'friends_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// A friend's picture or initials: the shared [UserAvatar] at feed size.
 class FriendAvatar extends StatelessWidget {
@@ -40,7 +41,7 @@ Future<void> showFriendPostMoreSheet(
           children: [
             FriendsMenuLine(
               icon: LucideIcons.copy,
-              label: 'Tekst kopieren',
+              label: tr('friends.friend_post_card.tekst-kopieren'),
               onTap: () {
                 final reference = post.reference;
                 Clipboard.setData(
@@ -56,7 +57,7 @@ Future<void> showFriendPostMoreSheet(
             const Divider(height: 1),
             FriendsMenuLine(
               icon: LucideIcons.flag,
-              label: 'Melden',
+              label: tr('friends.friend_post_card.melden'),
               onTap: () {
                 Navigator.of(sheetContext).pop();
                 onReport();
@@ -68,8 +69,8 @@ Future<void> showFriendPostMoreSheet(
                 icon: LucideIcons.ban,
                 danger: true,
                 label: post.authorName.isEmpty
-                    ? 'Deze persoon blokkeren'
-                    : '${post.authorName} blokkeren',
+                    ? tr('friends.friend_post_card.deze-persoon-blokkeren')
+                    : tr('friends.friend_post_card.blokkeren', {'authorName': post.authorName}),
                 onTap: () {
                   Navigator.of(sheetContext).pop();
                   onBlock();

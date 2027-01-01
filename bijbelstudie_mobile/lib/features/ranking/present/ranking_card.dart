@@ -7,6 +7,7 @@ import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../domain/ranking.dart';
 import 'ranking_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// The ranking tile on Start. Nothing while loading, on error, or with a
 /// server that does not have the ranking yet.
@@ -20,8 +21,8 @@ class RankingCard extends ConsumerWidget {
     if (data == null) return const SizedBox.shrink();
     final me = data.me;
     final line = me == null
-        ? 'Bekijk wie bovenaan staat'
-        : 'Je staat ${me.rank}e met ${rankingPoints(me.xp)} XP';
+        ? tr('ranking.ranking_card.bekijk-wie-bovenaan-staat')
+        : tr('ranking.ranking_card.je-staat-e-met-xp', {'rank': me.rank, 'xp': rankingPoints(me.xp)});
     return AppTile(
       onTap: () => context.push('/ranglijst'),
       child: Row(
@@ -41,7 +42,7 @@ class RankingCard extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Ranglijst', style: AppTheme.h3),
+                Text(tr('ranking.ranking_card.ranglijst'), style: AppTheme.h3),
                 Text(line, style: AppTheme.meta),
               ],
             ),

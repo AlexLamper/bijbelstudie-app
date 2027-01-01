@@ -11,6 +11,7 @@ import '../../dashboard/data/daily_verse_store.dart';
 import '../../dashboard/present/dashboard_providers.dart';
 import '../../notes/present/note_row.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// The hearted daily verses, newest like first.
 ///
@@ -51,23 +52,21 @@ class FavoriteVersesScreen extends ConsumerWidget {
       // nothing stored here can tell: so they are offered, not handed over.
       body = AppEmptyState(
         icon: Icons.favorite_border,
-        title: 'Nog geen favorieten',
+        title: tr('profile.favorite_verses_screen.nog-geen-favorieten'),
         description:
-            'Op dit toestel staan nog favoriete teksten van een eerdere '
-            'aanmelding. Zet ze terug als ze van jou zijn.',
+            tr('profile.favorite_verses_screen.op-dit-toestel-staan-nog-favoriete'),
         action: SiteOutlineButton(
-          label: 'Favorieten terugzetten',
+          label: tr('profile.favorite_verses_screen.favorieten-terugzetten'),
           expand: false,
           onPressed: () => _restoreStranded(context, ref),
         ),
       );
     } else if (favorites.isEmpty) {
-      body = const AppEmptyState(
+      body = AppEmptyState(
         icon: Icons.favorite_border,
-        title: 'Nog geen favorieten',
+        title: tr('profile.favorite_verses_screen.nog-geen-favorieten'),
         description:
-            'Tik op het hartje bij de tekst van de dag om hem hier te '
-            'bewaren.',
+            tr('profile.favorite_verses_screen.tik-op-het-hartje-bij-de'),
       );
     } else {
       body = ListView.builder(
@@ -80,7 +79,7 @@ class FavoriteVersesScreen extends ConsumerWidget {
 
     return Scaffold(
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      appBar: AppBar(title: const Text('Favoriete teksten')),
+      appBar: AppBar(title: Text(tr('profile.favorite_verses_screen.favoriete-teksten'))),
       body: body,
     );
   }
@@ -96,8 +95,8 @@ class FavoriteVersesScreen extends ConsumerWidget {
       SnackBar(
         content: Text(
           restored
-              ? 'Favorieten teruggezet'
-              : 'Er was niets meer om terug te zetten',
+              ? tr('profile.favorite_verses_screen.favorieten-teruggezet')
+              : tr('profile.favorite_verses_screen.er-was-niets-meer-om-terug'),
         ),
         duration: kActionSnackBarDuration,
       ),
@@ -135,7 +134,7 @@ class _FavoriteVerseRow extends ConsumerWidget {
         children: [
           NoteMetaLine(
             reference: like.referenceWithVersion,
-            date: known ? dutchRelativeDate(like.likedAt) : 'eerder bewaard',
+            date: known ? dutchRelativeDate(like.likedAt) : tr('profile.favorite_verses_screen.eerder-bewaard'),
           ),
           if (like.text.trim().isNotEmpty) ...[
             const SizedBox(height: 9),
@@ -169,10 +168,9 @@ class _FavoriteVerseRow extends ConsumerWidget {
 
     final confirmed = await confirmNoteDelete(
       context,
-      title: 'Favoriet verwijderen',
+      title: tr('profile.favorite_verses_screen.favoriet-verwijderen'),
       message:
-          'Weet je zeker dat je ${like.reference} uit je favorieten wilt '
-          'halen?',
+          tr('profile.favorite_verses_screen.weet-je-zeker-dat-je-uit', {'reference': like.reference}),
     );
     if (!confirmed || !context.mounted) return;
 
@@ -187,10 +185,10 @@ class _FavoriteVerseRow extends ConsumerWidget {
     showTimedSnackBar(
       messenger,
       SnackBar(
-        content: const Text('Favoriet verwijderd'),
+        content: Text(tr('profile.favorite_verses_screen.favoriet-verwijderd')),
         duration: kActionSnackBarDuration,
         action: SnackBarAction(
-          label: 'Ongedaan maken',
+          label: tr('profile.favorite_verses_screen.ongedaan-maken'),
           onPressed: () => container
               .read(dailyVerseStoreProvider.notifier)
               .restoreLike(removed),

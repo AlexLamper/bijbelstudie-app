@@ -20,6 +20,7 @@ import 'learn_ui.dart';
 import 'path_art/path_art_view.dart';
 import 'streak_flame.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 // ---------------------------------------------------------------- the streak
 
@@ -33,15 +34,15 @@ Future<void> showReeksSheet(BuildContext context, WidgetRef ref) {
   return showLearnSheet(
     context,
     label: cadence.model == RetentionModel.weekGoal
-        ? 'Je weekdoel'
-        : 'Je leesreeks',
+        ? tr('learn.learn_sheets.je-weekdoel')
+        : tr('learn.learn_sheets.je-leesreeks'),
     builder: (_) => _StreakSheet(cadence: cadence, completionsThisWeek: done),
   );
 }
 
 final _weekdays = weekdayInitials;
 
-String _days(int n) => n == 1 ? '1 dag' : '$n dagen';
+String _days(int n) => n == 1 ? tr('learn.learn_sheets.1-dag') : tr('learn.learn_sheets.dagen', {'n': n});
 
 class _StreakSheet extends ConsumerWidget {
   const _StreakSheet({
@@ -55,7 +56,7 @@ class _StreakSheet extends ConsumerWidget {
   bool get _weekGoal => cadence.model == RetentionModel.weekGoal;
 
   String get _rhythm {
-    final times = '${cadence.weekGoalTarget}x per week';
+    final times = tr('learn.learn_sheets.x-per-week', {'weekGoalTarget': cadence.weekGoalTarget});
     if (cadence.fixedWeekdays.isEmpty) return times;
     final days = cadence.fixedWeekdays.toList()..sort();
     return '$times (${days.map((d) => _weekdays[d - 1]).join(', ')})';
@@ -63,16 +64,12 @@ class _StreakSheet extends ConsumerWidget {
 
   static String _freezeLine(int freezes, bool holding) {
     if (holding) {
-      return 'Een vriesdag houdt je reeks heel voor de dag die je oversloeg. '
-          'Je hebt er nog $freezes over. Lees je vandaag, dan loopt je reeks gewoon door.';
+      return tr('learn.learn_sheets.een-vriesdag-houdt-je-reeks-heel', {'freezes': freezes});
     }
     if (freezes > 0) {
-      return 'Je hebt $freezes ${freezes == 1 ? 'vriesdag' : 'vriesdagen'} gespaard: '
-          'mis je een dag, dan blijft je reeks staan. '
-          'Je krijgt er een bij elke zevende dag op rij.';
+      return tr('learn.learn_sheets.je-hebt-gespaard-mis-je-een', {'freezes': freezes, 'vriesdagen': freezes == 1 ? tr('learn.learn_sheets.vriesdag') : tr('learn.learn_sheets.vriesdagen')});
     }
-    return 'Nog geen vriesdagen. Lees zeven dagen op rij, dan krijg je er een: '
-        'die vangt een dag op die je mist.';
+    return tr('learn.learn_sheets.nog-geen-vriesdagen-lees-zeven-dagen');
   }
 
   @override
@@ -89,10 +86,10 @@ class _StreakSheet extends ConsumerWidget {
         MediaQuery.disableAnimationsOf(context);
 
     final count = _weekGoal
-        ? '$completionsThisWeek van de ${cadence.weekGoalTarget} keer deze week'
+        ? tr('learn.learn_sheets.van-de-keer-deze-week', {'completionsThisWeek': completionsThisWeek, 'weekGoalTarget': cadence.weekGoalTarget})
         : streak > 0
-        ? '${_days(streak)} op rij'
-        : 'Lees vandaag een hoofdstuk en je reeks begint';
+        ? tr('learn.learn_sheets.op-rij', {'streak': _days(streak)})
+        : tr('learn.learn_sheets.lees-vandaag-een-hoofdstuk-en-je');
 
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -130,7 +127,7 @@ class _StreakSheet extends ConsumerWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    _weekGoal ? 'Je weekdoel' : 'Je leesreeks',
+                    _weekGoal ? tr('learn.learn_sheets.je-weekdoel') : tr('learn.learn_sheets.je-leesreeks'),
                     style: AppTheme.h2,
                   ),
                   Text(
@@ -143,8 +140,8 @@ class _StreakSheet extends ConsumerWidget {
                   if (!_weekGoal && best > 0)
                     Text(
                       streak >= best
-                          ? 'Je beste reeks tot nu toe'
-                          : 'Beste reeks: ${_days(best)}',
+                          ? tr('learn.learn_sheets.je-beste-reeks-tot-nu-toe')
+                          : tr('learn.learn_sheets.beste-reeks', {'best': _days(best)}),
                       style: AppTheme.small,
                     ),
                 ],
@@ -157,8 +154,8 @@ class _StreakSheet extends ConsumerWidget {
         const SizedBox(height: 20),
         Text(
           _weekGoal
-              ? 'Je doel: $_rhythm een hoofdstuk lezen of een les afronden.'
-              : 'Elke dag een hoofdstuk lezen of een les afronden houdt je reeks lopend.',
+              ? tr('learn.learn_sheets.je-doel-een-hoofdstuk-lezen-of', {'rhythm': _rhythm})
+              : tr('learn.learn_sheets.elke-dag-een-hoofdstuk-lezen-of'),
           style: AppTheme.body,
         ),
         if (!_weekGoal) ...[
@@ -186,7 +183,7 @@ class _StreakSheet extends ConsumerWidget {
         ],
         const SizedBox(height: 20),
         LearnButton(
-          label: 'Verder',
+          label: tr('learn.learn_sheets.verder'),
           trailing: Icons.arrow_forward_rounded,
           onPressed: () => Navigator.of(context).pop(),
         ),
@@ -216,10 +213,10 @@ class _Week extends StatelessWidget {
           Expanded(
             child: Semantics(
               label: day.count > 0
-                  ? '${day.label}: gelezen'
+                  ? tr('learn.learn_sheets.gelezen', {'label': day.label})
                   : day.frozen
-                  ? '${day.label}: vriesdag gebruikt, je reeks bleef staan'
-                  : '${day.label}: niets gelezen',
+                  ? tr('learn.learn_sheets.vriesdag-gebruikt-je-reeks-bleef-staan', {'label': day.label})
+                  : tr('learn.learn_sheets.niets-gelezen', {'label': day.label}),
               excludeSemantics: true,
               child: Column(
                 children: [
@@ -436,7 +433,7 @@ class _LearnChestScreenState extends ConsumerState<LearnChestScreen>
         onClose: _leave,
         foot: [
           LearnButton(
-            label: open ? 'Verder' : 'Open de kist',
+            label: open ? tr('learn.learn_sheets.verder') : tr('learn.learn_sheets.open-de-kist'),
             onPressed: switch (_phase) {
               _Chest.shut => _open,
               _Chest.shaking => () {},
@@ -481,7 +478,7 @@ class _LearnChestScreenState extends ConsumerState<LearnChestScreen>
     child: Column(
       children: [
         Text(
-          'Je beloning ligt klaar',
+          tr('learn.learn_sheets.je-beloning-ligt-klaar'),
           textAlign: TextAlign.center,
           style: AppTheme.h1,
         ),
@@ -520,7 +517,7 @@ class _LearnChestScreenState extends ConsumerState<LearnChestScreen>
             child: Transform.translate(
               offset: Offset(0, 10 * (1 - head)),
               child: Text(
-                'Goed gedaan!',
+                tr('learn.learn_sheets.goed-gedaan'),
                 textAlign: TextAlign.center,
                 style: AppTheme.h1,
               ),
@@ -534,7 +531,7 @@ class _LearnChestScreenState extends ConsumerState<LearnChestScreen>
                   1020,
                   const ArtPicture('bolt', size: 26, ground: false, still: true),
                   '+${(20 * _at(1080, 500)).round()}',
-                  'extra XP',
+                  tr('learn.learn_sheets.extra-xp'),
                 ),
               ),
               const SizedBox(width: 10),
@@ -548,7 +545,7 @@ class _LearnChestScreenState extends ConsumerState<LearnChestScreen>
                     strokeWidth: 2.4,
                   ),
                   '+1',
-                  'vriesdag',
+                  tr('learn.learn_sheets.vriesdag'),
                 ),
               ),
             ],
@@ -642,7 +639,7 @@ class _LearnChestScreenState extends ConsumerState<LearnChestScreen>
           ],
           Semantics(
             button: !open,
-            label: open ? null : 'Open de kist',
+            label: open ? null : tr('learn.learn_sheets.open-de-kist'),
             child: GestureDetector(
               onTap: open ? null : _open,
               child: Transform(

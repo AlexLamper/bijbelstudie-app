@@ -9,6 +9,7 @@ import '../../../settings/data/reading_settings.dart';
 import '../../../studies/present/study_settings_sheet.dart';
 import '../../domain/lesson_models.dart';
 import 'lesson_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The settings a reader can change without leaving the lesson.
 ///
@@ -129,11 +130,11 @@ class _LessonSettingsSheet extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const Padding(
-              padding: EdgeInsets.fromLTRB(20, 16, 20, 12),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 16, 20, 12),
               child: Align(
                 alignment: Alignment.centerLeft,
-                child: Eyebrow('Instellingen'),
+                child: Eyebrow(tr('study.lesson.lesson_settings_sheet.instellingen')),
               ),
             ),
             const RuleLine(),
@@ -142,10 +143,10 @@ class _LessonSettingsSheet extends ConsumerWidget {
                 padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
                 shrinkWrap: true,
                 children: [
-                  Text('Studievertaling', style: AppTheme.bodyStrong),
+                  Text(tr('study.lesson.lesson_settings_sheet.studievertaling'), style: AppTheme.bodyStrong),
                   const SizedBox(height: 4),
                   Text(
-                    'Geldt voor de hele studie, vanaf nu.',
+                    tr('study.lesson.lesson_settings_sheet.geldt-voor-de-hele-studie-vanaf'),
                     style: AppTheme.caption,
                   ),
                   const SizedBox(height: 10),
@@ -158,7 +159,7 @@ class _LessonSettingsSheet extends ConsumerWidget {
                           child: AppLoader(size: 20),
                         ),
                         error: (_, _) => Text(
-                          'De vertalingen konden niet worden geladen.',
+                          tr('study.lesson.lesson_settings_sheet.de-vertalingen-konden-niet-worden-geladen'),
                           style: AppTheme.caption,
                         ),
                         data: (sources) => TranslationPicker(
@@ -173,11 +174,10 @@ class _LessonSettingsSheet extends ConsumerWidget {
                   const RuleLine(),
                   const SizedBox(height: 20),
                   if (translations.isNotEmpty) ...[
-                    Text('Vertaling', style: AppTheme.bodyStrong),
+                    Text(tr('study.lesson.lesson_settings_sheet.vertaling'), style: AppTheme.bodyStrong),
                     const SizedBox(height: 4),
                     Text(
-                      'Geldt voor deze les. De studie zelf houdt de vertaling '
-                      'waarmee je bent begonnen.',
+                      tr('study.lesson.lesson_settings_sheet.geldt-voor-deze-les-de-studie'),
                       style: AppTheme.caption,
                     ),
                     const SizedBox(height: 10),
@@ -206,7 +206,7 @@ class _LessonSettingsSheet extends ConsumerWidget {
                     const RuleLine(),
                     const SizedBox(height: 20),
                   ],
-                  Text('Weergave', style: AppTheme.bodyStrong),
+                  Text(tr('study.lesson.lesson_settings_sheet.weergave'), style: AppTheme.bodyStrong),
                   const SizedBox(height: 12),
                   const ReaderTypographyControls(),
                 ],
@@ -250,10 +250,10 @@ class _CommentarySectionState extends ConsumerState<_CommentarySection> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Commentaar', style: AppTheme.bodyStrong),
+        Text(tr('study.lesson.lesson_settings_sheet.commentaar'), style: AppTheme.bodyStrong),
         const SizedBox(height: 4),
         Text(
-          'De uitleg die je ziet bij Verdieping.',
+          tr('study.lesson.lesson_settings_sheet.de-uitleg-die-je-ziet-bij'),
           style: AppTheme.caption,
         ),
         const SizedBox(height: 10),

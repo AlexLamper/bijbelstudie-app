@@ -26,6 +26,7 @@ import 'book_tiles.dart';
 import 'learn_ui.dart';
 import 'path_art/art_for.dart';
 import 'path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
 /// The chapters of one book. What is read has a green edge, what is studied is
 /// green. A tap tells about the chapter first: [showChapterCard].
@@ -36,7 +37,7 @@ Future<void> showChapterSheet(BuildContext context, {required int position}) =>
       closed: GuideSignal.chapterSheetClosed,
       show: () => showLearnSheet<void>(
         context,
-        label: 'Kies een hoofdstuk',
+        label: tr('learn.chapter_sheet.kies-een-hoofdstuk'),
         scroll: false,
         builder: (_) => _ChapterSheet(position: position, outside: context),
       ),
@@ -97,7 +98,7 @@ class _ChapterSheet extends ConsumerWidget {
                   children: [
                     Text(book, style: AppTheme.h2),
                     Text(
-                      'Welk hoofdstuk wil je bestuderen?',
+                      tr('learn.chapter_sheet.welk-hoofdstuk-wil-je-bestuderen'),
                       style: AppTheme.meta,
                     ),
                   ],
@@ -179,7 +180,7 @@ class _ChapterCard extends ConsumerWidget {
                 child: LearnIconButton(
                   icon: LucideIcons.arrowLeft,
                   size: 22,
-                  label: 'Alle hoofdstukken',
+                  label: tr('learn.chapter_sheet.alle-hoofdstukken'),
                   onTap: () {
                     Navigator.of(context).pop();
                     if (!outside.mounted) return;
@@ -202,13 +203,13 @@ class _ChapterCard extends ConsumerWidget {
         ),
         const SizedBox(height: 2),
         Text(
-          '1 les · ${done ? 'al bestudeerd' : '+15 XP'}',
+          tr('learn.chapter_sheet.1-les', {'n15Xp': done ? tr('learn.chapter_sheet.al-bestudeerd') : tr('learn.chapter_sheet.15-xp')}),
           textAlign: TextAlign.center,
           style: AppTheme.meta,
         ),
         if (scenes.isNotEmpty) ...[
           const SizedBox(height: 16),
-          Text('Dit ga je leren', style: AppTheme.h3),
+          Text(tr('learn.chapter_sheet.dit-ga-je-leren'), style: AppTheme.h3),
           const SizedBox(height: 8),
           LearnRows([
             for (final (i, scene) in scenes.indexed)
@@ -234,7 +235,7 @@ class _ChapterCard extends ConsumerWidget {
         TourAnchor(
           id: TourAnchorIds.learnStart,
           child: LearnButton(
-            label: '${begun ? 'Verder met' : 'Start'} ${chapter.reference}',
+            label: '${begun ? tr('learn.chapter_sheet.verder-met') : tr('learn.chapter_sheet.start')} ${chapter.reference}',
             leadingWidget: const LearnPlay(),
             onPressed: () {
               final router = GoRouter.of(context);
@@ -245,7 +246,7 @@ class _ChapterCard extends ConsumerWidget {
         ),
         const SizedBox(height: 4),
         LearnButton(
-          label: 'Eerst zelf lezen',
+          label: tr('learn.chapter_sheet.eerst-zelf-lezen'),
           kind: LearnBtnKind.text,
           size: AppButtonSize.medium,
           onPressed: () {
@@ -262,8 +263,8 @@ class _ChapterCard extends ConsumerWidget {
           const SizedBox(height: 2),
           Text(
             following.id == studyId
-                ? 'Dit hoofdstuk hoort bij je pad.'
-                : 'Je pad in ${following.shortName} blijft gewoon staan.',
+                ? tr('learn.chapter_sheet.dit-hoofdstuk-hoort-bij-je-pad')
+                : tr('learn.chapter_sheet.je-pad-in-blijft-gewoon-staan', {'shortName': following.shortName}),
             textAlign: TextAlign.center,
             style: AppTheme.small,
           ),
@@ -320,9 +321,9 @@ class ChapterGrid extends StatelessWidget {
       selected: chosen,
       label:
           '$book $n${done
-              ? ', bestudeerd'
+              ? tr('learn.chapter_sheet.bestudeerd')
               : seen
-              ? ', gelezen'
+              ? tr('learn.chapter_sheet.gelezen')
               : ''}',
       excludeSemantics: true,
       child: GestureDetector(
@@ -380,9 +381,9 @@ class ChapterGridKey extends StatelessWidget {
     AppTheme.dependOn(context);
     return Row(
       children: [
-        _key('Gelezen', false),
+        _key(tr('learn.chapter_sheet.gelezen-2'), false),
         const SizedBox(width: 16),
-        _key('Bestudeerd', true),
+        _key(tr('learn.chapter_sheet.bestudeerd-2'), true),
       ],
     );
   }

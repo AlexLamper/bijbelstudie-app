@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/segmented_track.dart';
 import '../data/reading_settings.dart';
+import '../../../i18n/i18n.dart';
 
 // The controls the Instellingen screen is built from, and with it the reader's
 // Weergave sheet. Instellingen is where these were designed, so it owns the
@@ -58,7 +59,7 @@ List<Widget> readingDisplayRows({
 }) {
   return [
     SettingsSegmentRow<ReaderFontSize>(
-      label: 'Tekstgrootte',
+      label: tr('settings.settings_controls.tekstgrootte'),
       values: ReaderFontSize.values,
       selected: settings.fontSize,
       valueLabel: (v) => v.label,
@@ -79,7 +80,7 @@ List<Widget> readingDisplayRows({
       ),
     ),
     SettingsSegmentRow<ReaderFontFamily>(
-      label: 'Lettertype',
+      label: tr('settings.settings_controls.lettertype'),
       values: ReaderFontFamily.values,
       selected: settings.fontFamily,
       valueLabel: (v) => v.label,
@@ -88,7 +89,7 @@ List<Widget> readingDisplayRows({
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
-            'Aa',
+            tr('settings.settings_controls.aa'),
             style: TextStyle(
               fontFamily: v.fontName,
               fontSize: 18,
@@ -107,7 +108,7 @@ List<Widget> readingDisplayRows({
       ),
     ),
     SettingsSegmentRow<ReaderLineHeight>(
-      label: 'Regelafstand',
+      label: tr('settings.settings_controls.regelafstand'),
       values: ReaderLineHeight.values,
       selected: settings.lineHeight,
       valueLabel: (v) => v.label,
@@ -123,7 +124,7 @@ List<Widget> readingDisplayRows({
       ),
     ),
     SettingsSegmentRow<ReaderLetterSpacing>(
-      label: 'Letterafstand',
+      label: tr('settings.settings_controls.letterafstand'),
       values: ReaderLetterSpacing.values,
       selected: settings.letterSpacing,
       valueLabel: (v) => v.label,
@@ -142,7 +143,7 @@ List<Widget> readingDisplayRows({
       ),
     ),
     SettingsRow(
-      label: 'Versnummers tonen',
+      label: tr('settings.settings_controls.versnummers-tonen'),
       switchValue: settings.showVerseNumbers,
       onSwitchChanged: controller.setShowVerseNumbers,
     ),

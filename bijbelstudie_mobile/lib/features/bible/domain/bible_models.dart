@@ -1,5 +1,6 @@
 import '../../../core/data/text_format.dart';
 import 'copy_policy.dart';
+import '../../../i18n/i18n.dart';
 
 // Shapes confirmed against the running backend (GET /api/v1/...), not
 // inferred from route names.
@@ -29,11 +30,11 @@ class BibleSource {
   String get languageLabel {
     switch (language) {
       case 'nl':
-        return 'Nederlands';
+        return tr('bible.bible_models.nederlands');
       case 'en':
-        return 'Engels';
+        return tr('bible.bible_models.engels');
       case 'de':
-        return 'Duits';
+        return tr('bible.bible_models.duits');
       default:
         return language.toUpperCase();
     }
@@ -263,5 +264,5 @@ class ContentNotLicensedException implements Exception {
 
   @override
   String toString() =>
-      'Deze bron is niet beschikbaar in de app vanwege licentievoorwaarden.';
+      tr('bible.bible_models.deze-bron-is-niet-beschikbaar-in');
 }

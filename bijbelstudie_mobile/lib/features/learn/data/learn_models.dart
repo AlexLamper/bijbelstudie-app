@@ -2,6 +2,7 @@
 library;
 
 import '../../leerpad/data/leerpad_titles.g.dart';
+import '../../../i18n/i18n.dart';
 
 int _int(Object? v) => v is num ? v.round() : 0;
 String _str(Object? v) => v is String ? v : '';
@@ -70,7 +71,7 @@ class LearnStudyCard {
 }
 
 /// What the part test is called, everywhere.
-const testTitle = 'Test je Bijbelkennis';
+final testTitle = tr('learn.learn_models.test-je-bijbelkennis');
 
 /// A server (or a cached answer) from before that name still sends the old one.
 String testName(String title) =>
@@ -205,7 +206,7 @@ class LearnState {
           nodes: [
             for (final node in nodes)
               node.kind == 'lesson' && !node.done && days.contains(node.day)
-                  ? node.copyWith(button: 'Verder met les')
+                  ? node.copyWith(button: tr('learn.learn_models.verder-met-les'))
                   : node,
           ],
           currentId: currentId,

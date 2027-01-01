@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
+import '../../../i18n/i18n.dart';
 
 /// Why a vriendenkring call did not answer.
 ///
@@ -49,12 +50,12 @@ class FriendsException implements Exception {
 
   /// Short, for a card title.
   String get title => switch (kind) {
-    FriendsFailure.offline => 'Geen verbinding',
-    FriendsFailure.server => 'Even niet beschikbaar',
-    FriendsFailure.unauthorized => 'Je bent niet meer ingelogd',
-    FriendsFailure.notFound => 'Niet meer te vinden',
-    FriendsFailure.unavailable => 'Nu niet beschikbaar',
-    FriendsFailure.unknown => 'Dat lukte niet',
+    FriendsFailure.offline => tr('friends.friends_failure.geen-verbinding'),
+    FriendsFailure.server => tr('friends.friends_failure.even-niet-beschikbaar'),
+    FriendsFailure.unauthorized => tr('friends.friends_failure.je-bent-niet-meer-ingelogd'),
+    FriendsFailure.notFound => tr('friends.friends_failure.niet-meer-te-vinden'),
+    FriendsFailure.unavailable => tr('friends.friends_failure.nu-niet-beschikbaar'),
+    FriendsFailure.unknown => tr('friends.friends_failure.dat-lukte-niet'),
   };
 
   /// One sentence under the title. Says what is wrong and what helps.
@@ -62,17 +63,15 @@ class FriendsException implements Exception {
       serverMessage ??
       switch (kind) {
         FriendsFailure.offline =>
-          'We konden je vriendenkring niet ophalen. Controleer je internet en '
-              'probeer het opnieuw.',
+          tr('friends.friends_failure.we-konden-je-vriendenkring-niet-ophalen'),
         FriendsFailure.server =>
-          'De server antwoordt nu niet. Je kring is er nog, probeer het straks '
-              'nog eens.',
+          tr('friends.friends_failure.de-server-antwoordt-nu-niet-je'),
         FriendsFailure.unauthorized =>
-          'Log opnieuw in om je vriendenkring te zien.',
-        FriendsFailure.notFound => 'Dit is er niet meer.',
-        FriendsFailure.unavailable => 'Dit onderdeel staat nu uit.',
+          tr('friends.friends_failure.log-opnieuw-in-om-je-vriendenkring'),
+        FriendsFailure.notFound => tr('friends.friends_failure.dit-is-er-niet-meer'),
+        FriendsFailure.unavailable => tr('friends.friends_failure.dit-onderdeel-staat-nu-uit'),
         FriendsFailure.unknown =>
-          'We konden je vriendenkring niet ophalen. Probeer het opnieuw.',
+          tr('friends.friends_failure.we-konden-je-vriendenkring-niet-ophalen-2'),
       };
 
   /// Whether offering a "Opnieuw proberen" button makes sense.

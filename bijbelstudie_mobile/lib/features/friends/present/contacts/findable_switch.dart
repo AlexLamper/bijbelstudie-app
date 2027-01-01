@@ -6,6 +6,7 @@ import '../../../../core/ui/app_widgets.dart';
 import '../../../auth/present/auth_controller.dart';
 import '../../../settings/present/findable_default.dart';
 import 'contact_discovery_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Laat vrienden me vinden" - the **second** consent
 /// (`VRIENDENKRING_PLAN.md` principle 1 and §6 step 7).
@@ -80,7 +81,7 @@ class _FindableSwitchTileState extends ConsumerState<FindableSwitchTile> {
     setState(() => _busy = false);
     if (!ok) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Dat lukte niet. Probeer het zo nog eens.')),
+        SnackBar(content: Text(tr('friends.contacts.findable_switch.dat-lukte-niet-probeer-het-zo'))),
       );
     }
   }
@@ -105,13 +106,10 @@ class _FindableSwitchTileState extends ConsumerState<FindableSwitchTile> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Laat vrienden je vinden', style: AppTheme.displaySmall),
+                Text(tr('friends.contacts.findable_switch.laat-vrienden-je-vinden'), style: AppTheme.displaySmall),
                 const SizedBox(height: 8),
                 Text(
-                  'We bewaren een versleutelde code van je e-mailadres, en van je '
-                  'telefoonnummer als je dat hier invult. Iemand die jou in zijn '
-                  'contacten heeft, kan je dan vinden. Je nummer zelf is voor niemand '
-                  'te zien.',
+                  tr('friends.contacts.findable_switch.we-bewaren-een-versleutelde-code-van'),
                   style: AppTheme.bodyMuted,
                 ),
                 const SizedBox(height: 16),
@@ -121,23 +119,23 @@ class _FindableSwitchTileState extends ConsumerState<FindableSwitchTile> {
                   autofillHints: const [AutofillHints.telephoneNumber],
                   // Optional, but the one that matters: people keep each other
                   // in their contacts by number far more often than by e-mail.
-                  decoration: const InputDecoration(
-                    labelText: 'Telefoonnummer',
+                  decoration: InputDecoration(
+                    labelText: tr('friends.contacts.findable_switch.telefoonnummer'),
                     hintText: '06 12345678',
-                    helperText: 'Zonder nummer vinden vrienden je alleen via je e-mailadres.',
+                    helperText: tr('friends.contacts.findable_switch.zonder-nummer-vinden-vrienden-je-alleen'),
                     helperMaxLines: 2,
                   ),
                 ),
                 const SizedBox(height: 18),
                 SiteButton(
-                  label: 'Vindbaar maken',
+                  label: tr('friends.contacts.findable_switch.vindbaar-maken'),
                   onPressed: () =>
                       Navigator.of(sheetContext).pop(controller.text.trim()),
                 ),
                 const SizedBox(height: 6),
                 TextButton(
                   onPressed: () => Navigator.of(sheetContext).pop(),
-                  child: const Text('Annuleren'),
+                  child: Text(tr('friends.contacts.findable_switch.annuleren')),
                 ),
               ],
             ),
@@ -169,13 +167,12 @@ class _FindableSwitchTileState extends ConsumerState<FindableSwitchTile> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'Laat vrienden me vinden',
+                tr('friends.contacts.findable_switch.laat-vrienden-me-vinden'),
                 style: AppTheme.bodyStrong.copyWith(fontSize: 14, color: scheme.onSurface),
               ),
               const SizedBox(height: 3),
               Text(
-                'Mensen die jouw nummer of e-mailadres in hun contacten hebben, zien '
-                'dat je BijbelStudie gebruikt. Ze kunnen je dan uitnodigen.',
+                tr('friends.contacts.findable_switch.mensen-die-jouw-nummer-of-e'),
                 style: AppTheme.caption.copyWith(fontSize: 12.5, height: 1.45),
               ),
             ],
@@ -213,20 +210,18 @@ class _ForgetContactsTileState extends ConsumerState<ForgetContactsTile> {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        title: const Text('Contacten vergeten?'),
-        content: const Text(
-          'We verwijderen de versleutelde codes van je nummer en e-mailadres en de codes '
-          'uit je contacten, en je bent niet meer te vinden via contacten. Je vrienden '
-          'blijven gewoon in je kring.',
+        title: Text(tr('friends.contacts.findable_switch.contacten-vergeten')),
+        content: Text(
+          tr('friends.contacts.findable_switch.we-verwijderen-de-versleutelde-codes-van'),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.of(dialogContext).pop(false),
-            child: const Text('Annuleren'),
+            child: Text(tr('friends.contacts.findable_switch.annuleren')),
           ),
           FilledButton(
             onPressed: () => Navigator.of(dialogContext).pop(true),
-            child: const Text('Vergeten'),
+            child: Text(tr('friends.contacts.findable_switch.vergeten')),
           ),
         ],
       ),
@@ -241,8 +236,8 @@ class _ForgetContactsTileState extends ConsumerState<ForgetContactsTile> {
       SnackBar(
         content: Text(
           ok
-              ? 'Je contactgegevens zijn verwijderd.'
-              : 'Dat lukte niet. Probeer het zo nog eens.',
+              ? tr('friends.contacts.findable_switch.je-contactgegevens-zijn-verwijderd')
+              : tr('friends.contacts.findable_switch.dat-lukte-niet-probeer-het-zo'),
         ),
       ),
     );
@@ -253,7 +248,7 @@ class _ForgetContactsTileState extends ConsumerState<ForgetContactsTile> {
     AppTheme.dependOn(context);
     return TextButton(
       onPressed: _busy ? null : _forget,
-      child: const Text('Mijn contactgegevens vergeten'),
+      child: Text(tr('friends.contacts.findable_switch.mijn-contactgegevens-vergeten')),
     );
   }
 }

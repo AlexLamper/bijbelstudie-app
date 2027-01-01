@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../domain/personal_plan.dart';
 import 'pro_access_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// The one place that decides *which* road to the paywall a reader takes.
 ///
@@ -27,43 +28,43 @@ enum PaywallGate {
   aiLimit(
     id: 'ai',
     source: 'app_ai',
-    reasonKey: 'Je gratis AI-vragen voor vandaag zijn op.',
+    reasonKey: 'premium.paywall_route.je-gratis-ai-vragen-voor-vandaag',
     benefit: 'Meer AI-vragen', // i18n-ignore
   ),
   commentary(
     id: 'commentary',
     source: 'app_commentary',
-    reasonKey: 'Dit commentaar hoort bij Pro.',
+    reasonKey: 'premium.paywall_route.dit-commentaar-hoort-bij-pro',
     benefit: 'Alle commentaren', // i18n-ignore
   ),
   originalText(
     id: 'grondtekst',
     source: 'app_grondtekst',
-    reasonKey: 'De grondtekst hoort bij Pro.',
+    reasonKey: 'premium.paywall_route.de-grondtekst-hoort-bij-pro',
     benefit: 'Grondtekst', // i18n-ignore
   ),
   offline(
     id: 'offline',
     source: 'app_offline',
-    reasonKey: 'Offline lezen hoort bij Pro.',
+    reasonKey: 'premium.paywall_route.offline-lezen-hoort-bij-pro',
     benefit: 'Offline lezen', // i18n-ignore
   ),
   crossrefs(
     id: 'crossrefs',
     source: 'app_crossrefs',
-    reasonKey: 'Alle verwante bijbelteksten horen bij Pro.',
+    reasonKey: 'premium.paywall_route.alle-verwante-bijbelteksten-horen-bij-pro',
   ),
   groups(
     id: 'groepen',
     source: 'app_groups',
-    reasonKey: 'Je kunt één groep gratis leiden.',
+    reasonKey: 'premium.paywall_route.je-kunt-een-groep-gratis-leiden',
   ),
   // The reason line says no more than the server's own `NOTE_LIMIT_REACHED`
   // message the reader has just been shown, which names the number itself.
   notes(
     id: 'notities',
     source: 'app_notes',
-    reasonKey: 'Je hebt je gratis notities gebruikt.',
+    reasonKey: 'premium.paywall_route.je-hebt-je-gratis-notities-gebruikt',
     benefit: 'Onbeperkt notities', // i18n-ignore
   ),
   // Pressing play in "Kies muziek" without Pro. Its own source since the
@@ -72,7 +73,7 @@ enum PaywallGate {
   music(
     id: 'muziek',
     source: 'app_music',
-    reasonKey: 'Achtergrondmuziek hoort bij Pro.',
+    reasonKey: 'premium.paywall_route.achtergrondmuziek-hoort-bij-pro',
     benefit: 'Achtergrondmuziek', // i18n-ignore
   ),
   // Out of energy: a free account cannot start anything new until tomorrow.
@@ -80,7 +81,7 @@ enum PaywallGate {
   lessons(
     id: 'lessen',
     source: 'app_lessons',
-    reasonKey: 'Je energie voor vandaag is op.',
+    reasonKey: 'premium.paywall_route.je-energie-voor-vandaag-is-op',
   );
 
   const PaywallGate({

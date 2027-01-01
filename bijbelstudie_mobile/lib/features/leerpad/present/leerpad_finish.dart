@@ -10,6 +10,7 @@ import '../../learn/present/learn_ui.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import '../../learn/present/streak_flame.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// The end of a lesson, told in a picture: a ring that fills to the score, the
 /// XP counting up and confetti when the ring lands.
@@ -195,9 +196,8 @@ class _LessonFinishViewState extends State<LessonFinishView>
                                     opacity: below,
                                     child: Text(
                                       widget.notes == 1
-                                          ? 'Je notitie staat bij Notities.'
-                                          : 'Je ${widget.notes} notities staan '
-                                                'bij Notities.',
+                                          ? tr('leerpad.leerpad_finish.je-notitie-staat-bij-notities')
+                                          : tr('leerpad.leerpad_finish.je-notities-staan-bij-notities', {'notes': widget.notes}),
                                       style: AppTheme.meta,
                                     ),
                                   ),
@@ -226,8 +226,8 @@ class _LessonFinishViewState extends State<LessonFinishView>
   Widget _ring(double score, double fill, double pop) {
     return Semantics(
       label: widget.total == 0
-          ? 'Klaar'
-          : '${widget.correct} van ${widget.total} goed',
+          ? tr('leerpad.leerpad_finish.klaar')
+          : tr('leerpad.leerpad_finish.van-goed', {'correct': widget.correct, 'total': widget.total}),
       excludeSemantics: true,
       child: SizedBox.square(
         dimension: 230,
@@ -289,7 +289,7 @@ class _LessonFinishViewState extends State<LessonFinishView>
       children: [
         if (widget.xp > 0)
           _Reward(
-            label: '+${widget.xp} XP',
+            label: tr('leerpad.leerpad_finish.xp', {'xp': widget.xp}),
             padding: const EdgeInsets.fromLTRB(10, 8, 16, 8),
             children: [
               const ArtPicture('bolt', size: 30, ground: false),
@@ -298,14 +298,14 @@ class _LessonFinishViewState extends State<LessonFinishView>
               const SizedBox(width: 4),
               Text('$xp', style: _Reward.type),
               const SizedBox(width: 4),
-              Text('XP', style: _Reward.type),
+              Text(tr('leerpad.leerpad_finish.xp-2'), style: _Reward.type),
             ],
           ),
         if (widget.xp > 0 && streak != null && streak > 0)
           const SizedBox(width: 12),
         if (streak != null && streak > 0)
           _Reward(
-            label: 'Leesreeks: $streak',
+            label: tr('leerpad.leerpad_finish.leesreeks', {'streak': streak}),
             padding: const EdgeInsets.fromLTRB(12, 8, 16, 8),
             children: [
               const StreakFlame(size: 26),

@@ -39,6 +39,7 @@ import 'reader_settings_sheet.dart';
 import 'source_picker_sheet.dart';
 import 'verse_sheet.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// Set by [DailyVerseCard] immediately before it navigates here, naming the
 /// verse this screen should scroll to and briefly highlight once its chapter
@@ -564,7 +565,7 @@ class _ReaderBar extends ConsumerWidget {
                       name: versionName,
                     ),
                     label: versionName,
-                    semanticLabel: 'Vertaling: $versionName. Vertaling kiezen',
+                    semanticLabel: tr('bible.read_screen.vertaling-vertaling-kiezen', {'versionName': versionName}),
                     onTap: () => showVersionPickerSheet(context, ref),
                   ),
                 ),
@@ -579,14 +580,14 @@ class _ReaderBar extends ConsumerWidget {
                   children: [
                     ReaderIconButton(
                       icon: LucideIcons.search,
-                      tooltip: 'Zoeken in de Bijbel',
+                      tooltip: tr('bible.read_screen.zoeken-in-de-bijbel'),
                       onTap: () => context.push(
                         '/search?book=${Uri.encodeComponent(location.book)}',
                       ),
                     ),
                     ReaderIconButton.glyph(
                       glyph: 'Aa',
-                      tooltip: 'Weergave',
+                      tooltip: tr('bible.read_screen.weergave'),
                       onTap: () => showReaderSettingsSheet(context, ref),
                     ),
                     ReaderMoreButton(
@@ -696,7 +697,7 @@ class ReaderChapterBody extends StatelessWidget {
                 ArtPicture(chapterDrawing(book, chapterNumber), size: 128),
                 const SizedBox(height: 12),
                 ReaderButton(
-                  label: 'Bestudeer dit hoofdstuk',
+                  label: tr('bible.read_screen.bestudeer-dit-hoofdstuk'),
                   icon: LucideIcons.graduationCap,
                   onPressed: () =>
                       context.push(chapterStudyRoute(chapter.book, chapter.chapter)),
@@ -790,7 +791,7 @@ class _VerseRow extends ConsumerWidget {
             ? null
             : Semantics(
                 button: true,
-                label: 'Notitie bij dit vers bekijken',
+                label: tr('bible.read_screen.notitie-bij-dit-vers-bekijken'),
                 child: GestureDetector(
                   onTap: onLongPress,
                   behavior: HitTestBehavior.opaque,
@@ -830,8 +831,8 @@ class _VerseRow extends ConsumerWidget {
 
     return Semantics(
       label: hasNote
-          ? 'Vers ${verse.number}. ${verse.text} Heeft een notitie.'
-          : 'Vers ${verse.number}. ${verse.text}',
+          ? tr('bible.read_screen.vers-heeft-een-notitie', {'number': verse.number, 'text': verse.text})
+          : tr('bible.read_screen.vers', {'number': verse.number, 'text': verse.text}),
       button: true,
       child: Padding(
         padding: const EdgeInsets.only(bottom: 10),
@@ -1029,7 +1030,7 @@ class _OfflineNotice extends StatelessWidget {
         const SizedBox(width: 8),
         Flexible(
           child: Text(
-            'Offline gelezen uit je opgeslagen tekst',
+            tr('bible.read_screen.offline-gelezen-uit-je-opgeslagen-tekst'),
             style: AppTheme.small,
           ),
         ),
@@ -1047,12 +1048,11 @@ class ReaderChapterError extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (error is ContentNotLicensedException) {
-      return const ReaderEmptyState(
+      return ReaderEmptyState(
         size: 128,
-        title: 'Niet beschikbaar in de app',
+        title: tr('bible.read_screen.niet-beschikbaar-in-de-app'),
         description:
-            'Deze vertaling mag alleen op de website worden aangeboden. '
-            'Kies een andere vertaling.',
+            tr('bible.read_screen.deze-vertaling-mag-alleen-op-de'),
       );
     }
     // Reaching this means the chapter is not on the device either - the
@@ -1060,11 +1060,10 @@ class ReaderChapterError extends StatelessWidget {
     // the fix rather than claiming the reader already has something offline.
     return ReaderEmptyState(
       size: 128,
-      title: 'Hoofdstuk niet geladen',
-      action: TextButton(onPressed: onRetry, child: const Text('Opnieuw')),
+      title: tr('bible.read_screen.hoofdstuk-niet-geladen'),
+      action: TextButton(onPressed: onRetry, child: Text(tr('bible.read_screen.opnieuw'))),
       description:
-          'Dit hoofdstuk staat niet op je apparaat. Controleer je verbinding, of '
-          'bewaar boeken vooraf via het menu bovenaan.',
+          tr('bible.read_screen.dit-hoofdstuk-staat-niet-op-je'),
     );
   }
 }
@@ -1091,12 +1090,12 @@ class _ChapterArrows extends ConsumerWidget {
         children: [
           _ArrowButton(
             icon: LucideIcons.arrowLeft,
-            label: 'Vorig hoofdstuk',
+            label: tr('bible.read_screen.vorig-hoofdstuk'),
             onTap: hasPrevious ? () => controller.previousChapter(chapters) : null,
           ),
           _ArrowButton(
             icon: LucideIcons.arrowRight,
-            label: 'Volgend hoofdstuk',
+            label: tr('bible.read_screen.volgend-hoofdstuk'),
             onTap: hasNext ? () => controller.nextChapter(chapters) : null,
           ),
         ],

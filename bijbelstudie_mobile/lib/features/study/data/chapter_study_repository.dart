@@ -5,6 +5,7 @@ import '../../auth/present/auth_controller.dart';
 import '../../../core/api/api_client.dart';
 import '../domain/chapter_study_models.dart';
 import 'lesson_repository.dart';
+import '../../../i18n/i18n.dart';
 
 final chapterStudyRepositoryProvider = Provider((ref) {
   return ChapterStudyRepository(ref.watch(apiClientProvider));
@@ -34,16 +35,16 @@ class ChapterStudyRepository {
       );
       final study = ChapterStudy.fromJson(response.data as Map<String, dynamic>);
       if (study == null) {
-        throw const LessonException('Dit hoofdstuk kon niet worden geladen.');
+        throw LessonException(tr('study.chapter_study_repository.dit-hoofdstuk-kon-niet-worden-geladen'));
       }
       return study;
     } on DioException catch (e) {
       final refusal = personalLimitRefusal(e);
       if (refusal != null) throw refusal;
       if (e.response?.statusCode == 404) {
-        throw const LessonException('Dit hoofdstuk bestaat niet.');
+        throw LessonException(tr('study.chapter_study_repository.dit-hoofdstuk-bestaat-niet'));
       }
-      throw const LessonException('Dit hoofdstuk kon niet worden geladen.');
+      throw LessonException(tr('study.chapter_study_repository.dit-hoofdstuk-kon-niet-worden-geladen'));
     }
   }
 }

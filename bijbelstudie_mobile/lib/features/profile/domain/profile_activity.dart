@@ -4,6 +4,7 @@ import '../../notes/domain/note_models.dart';
 import '../../studies/data/study_models.dart';
 import 'profile_stats.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// What produced an entry in the activity feed.
 enum ProfileActivityKind { highlight, note, study, badge }
@@ -13,11 +14,11 @@ enum ProfileActivityFilter { all, highlights, notes, studies, badges }
 
 extension ProfileActivityFilterX on ProfileActivityFilter {
   String get label => switch (this) {
-    ProfileActivityFilter.all => 'Alle activiteit',
-    ProfileActivityFilter.highlights => 'Markeringen',
-    ProfileActivityFilter.notes => 'Notities',
-    ProfileActivityFilter.studies => 'Bijbelstudies',
-    ProfileActivityFilter.badges => 'Beloningen',
+    ProfileActivityFilter.all => tr('profile.profile_activity.alle-activiteit'),
+    ProfileActivityFilter.highlights => tr('profile.profile_activity.markeringen'),
+    ProfileActivityFilter.notes => tr('profile.profile_activity.notities'),
+    ProfileActivityFilter.studies => tr('profile.profile_activity.bijbelstudies'),
+    ProfileActivityFilter.badges => tr('profile.profile_activity.beloningen'),
   };
 
   IconData get icon => switch (this) {
@@ -31,26 +32,26 @@ extension ProfileActivityFilterX on ProfileActivityFilter {
   /// The empty-state heading. Written out rather than derived from [label],
   /// which would read as "Nog geen alle activiteit".
   String get emptyTitle => switch (this) {
-    ProfileActivityFilter.all => 'Nog geen activiteit',
-    ProfileActivityFilter.highlights => 'Nog geen markeringen',
-    ProfileActivityFilter.notes => 'Nog geen notities',
-    ProfileActivityFilter.studies => 'Nog geen bijbelstudies',
-    ProfileActivityFilter.badges => 'Nog geen beloningen',
+    ProfileActivityFilter.all => tr('profile.profile_activity.nog-geen-activiteit'),
+    ProfileActivityFilter.highlights => tr('profile.profile_activity.nog-geen-markeringen'),
+    ProfileActivityFilter.notes => tr('profile.profile_activity.nog-geen-notities'),
+    ProfileActivityFilter.studies => tr('profile.profile_activity.nog-geen-bijbelstudies'),
+    ProfileActivityFilter.badges => tr('profile.profile_activity.nog-geen-beloningen'),
   };
 
   /// The empty-state line for this tab. The feed is assembled locally, so an
   /// empty tab means the account genuinely has nothing of that kind.
   String get emptyLine => switch (this) {
     ProfileActivityFilter.all =>
-      'Zodra je markeert, notities schrijft of een bijbelstudie start, verschijnt het hier.',
+      tr('profile.profile_activity.zodra-je-markeert-notities-schrijft-of'),
     ProfileActivityFilter.highlights =>
-      'Houd een vers ingedrukt in de lezer om het te markeren.',
+      tr('profile.profile_activity.houd-een-vers-ingedrukt-in-de'),
     ProfileActivityFilter.notes =>
-      'Houd een vers ingedrukt in de lezer om er een notitie bij te schrijven.',
+      tr('profile.profile_activity.houd-een-vers-ingedrukt-in-de-2'),
     ProfileActivityFilter.studies =>
-      'Start een bijbelstudie om je voortgang hier terug te zien.',
+      tr('profile.profile_activity.start-een-bijbelstudie-om-je-voortgang'),
     ProfileActivityFilter.badges =>
-      'Lees, markeer en schrijf notities om je eerste beloning te verdienen.',
+      tr('profile.profile_activity.lees-markeer-en-schrijf-notities-om'),
   };
 
   bool matches(ProfileActivityKind kind) => switch (this) {
@@ -120,11 +121,11 @@ String formatActivityTimestamp(DateTime when, {DateTime? now}) {
     today.day,
   ).difference(DateTime(when.year, when.month, when.day)).inDays;
 
-  if (days <= 0) return 'vandaag';
-  if (days == 1) return 'gisteren';
-  if (days < 7) return '$days dagen geleden';
-  if (days < 14) return 'vorige week';
-  if (days < 60) return '${days ~/ 7} weken geleden';
+  if (days <= 0) return tr('profile.profile_activity.vandaag');
+  if (days == 1) return tr('profile.profile_activity.gisteren');
+  if (days < 7) return tr('profile.profile_activity.dagen-geleden', {'days': days});
+  if (days < 14) return tr('profile.profile_activity.vorige-week');
+  if (days < 60) return tr('profile.profile_activity.weken-geleden', {'days': days ~/ 7});
 
   return dayMonthShortYear(when);
 }

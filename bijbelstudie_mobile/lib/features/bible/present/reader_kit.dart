@@ -8,6 +8,7 @@ import '../../../core/ui/press_down.dart';
 import '../../learn/present/path_art/art_for.dart';
 import '../../learn/present/path_art/path_art.dart';
 import '../../learn/present/path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
 // The small parts the Bijbel screen and every sheet that opens from it share:
 // the reader, its pickers, the verse sheet, commentary, cross-references,
@@ -324,7 +325,7 @@ class ReaderSheetHeader extends StatelessWidget {
                 ?trailing,
                 ReaderIconButton(
                   icon: LucideIcons.x,
-                  tooltip: 'Sluiten',
+                  tooltip: tr('bible.reader_kit.sluiten'),
                   onTap: () => Navigator.of(context).maybePop(),
                 ),
               ],

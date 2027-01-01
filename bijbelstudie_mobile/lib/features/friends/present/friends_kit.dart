@@ -7,6 +7,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../learn/present/path_art/art_layout.dart';
 import '../../learn/present/path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
 /// The pieces Vriendenkring, a friend's profile and Groepen share.
 
@@ -46,7 +47,7 @@ class FriendsHeader extends StatelessWidget implements PreferredSizeWidget {
                       FriendsIconButton(
                         icon: LucideIcons.chevronLeft,
                         size: 25,
-                        tooltip: 'Terug',
+                        tooltip: tr('friends.friends_kit.terug'),
                         onPressed: () => Navigator.of(context).maybePop(),
                       ),
                       const SizedBox(width: 2),
@@ -190,7 +191,7 @@ class FriendFlame extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Semantics(
-      label: 'Reeks van $days dagen',
+      label: tr('friends.friends_kit.reeks-van-dagen', {'days': days}),
       excludeSemantics: true,
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -302,7 +303,7 @@ Future<bool> askFriendsConfirm(
                   children: [
                     Expanded(
                       child: AppButton(
-                        label: 'Annuleren',
+                        label: tr('friends.friends_kit.annuleren'),
                         kind: AppButtonKind.secondary,
                         onPressed: () => Navigator.of(dialogContext).pop(false),
                       ),

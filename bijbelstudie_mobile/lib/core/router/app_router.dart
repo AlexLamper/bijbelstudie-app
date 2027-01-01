@@ -53,6 +53,7 @@ import '../../features/studies/present/book_overview_screen.dart';
 import '../../features/studies/present/study_detail_screen.dart';
 import '../../features/study/present/study_pane_controller.dart';
 import '../../features/study/present/study_screen.dart';
+import '../../i18n/i18n.dart';
 
 /// Bottom tabs, mirroring the website's sidebar
 /// (`components/layout/app-sidebar.tsx`): Dashboard, Bijbelstudie, Studies,
@@ -139,11 +140,11 @@ class MainScaffold extends ConsumerWidget {
   // Start, Bijbel and Notities wear the website's Lucide icons (House,
   // BookMarked, NotebookPen from components/shell/nav.ts); the others keep
   // their Material outlined/"_rounded" pair.
-  static const List<_NavItemData> _items = [
+  static final List<_NavItemData> _items = [
     _NavItemData(
       Icons.home_outlined,
       Icons.home_rounded,
-      'Start',
+      tr('core.router.app_router.start'),
       '/dashboard',
       'nav-dashboard',
       lucide: LucideIcons.house,
@@ -151,7 +152,7 @@ class MainScaffold extends ConsumerWidget {
     _NavItemData(
       Icons.menu_book_outlined,
       Icons.menu_book_rounded,
-      'Bijbel',
+      tr('core.router.app_router.bijbel'),
       '/study',
       TourAnchorIds.navStudy,
       lucide: LucideIcons.bookMarked,
@@ -159,7 +160,7 @@ class MainScaffold extends ConsumerWidget {
     _NavItemData(
       Icons.school_outlined,
       Icons.school_rounded,
-      'Studie',
+      tr('core.router.app_router.studie'),
       '/studies',
       TourAnchorIds.navStudies,
       lucide: LucideIcons.graduationCap,
@@ -167,7 +168,7 @@ class MainScaffold extends ConsumerWidget {
     _NavItemData(
       Icons.edit_note_outlined,
       Icons.edit_note_rounded,
-      'Notities',
+      tr('core.router.app_router.notities'),
       '/notes',
       TourAnchorIds.navNotes,
       lucide: LucideIcons.notebookPen,
@@ -175,7 +176,7 @@ class MainScaffold extends ConsumerWidget {
     _NavItemData(
       Icons.person_outline,
       Icons.person_rounded,
-      'Profiel',
+      tr('core.router.app_router.profiel'),
       '/profile',
       TourAnchorIds.navProfile,
     ),
@@ -669,17 +670,16 @@ class _RouteNotFound extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text('Deze pagina bestaat niet', style: AppTheme.displayLarge),
+                Text(tr('core.router.app_router.deze-pagina-bestaat-niet'), style: AppTheme.displayLarge),
                 const SizedBox(height: 14),
                 Text(
-                  'We konden "$location" niet vinden. Ga terug naar je dashboard '
-                  'om verder te lezen.',
+                  tr('core.router.app_router.we-konden-niet-vinden-ga-terug', {'location': location}),
                   textAlign: TextAlign.center,
                   style: AppTheme.bodyLead,
                 ),
                 const SizedBox(height: 32),
                 SiteButton(
-                  label: 'Naar dashboard',
+                  label: tr('core.router.app_router.naar-dashboard'),
                   trailingIcon: Icons.arrow_forward,
                   onPressed: () => context.go('/dashboard'),
                 ),

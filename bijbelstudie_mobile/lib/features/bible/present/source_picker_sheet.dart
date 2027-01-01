@@ -15,6 +15,7 @@ import '../domain/version_catalog.dart';
 import 'bible_providers.dart';
 import 'book_download_button.dart';
 import 'reader_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// Translation picker. Only allowlisted versions ever reach the client, so
 /// there is nothing to filter here - the server already did it.
@@ -77,7 +78,7 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
       builder: (context, controller) => Column(
         children: [
           ReaderSheetHeader(
-            title: 'Vertalingen',
+            title: tr('bible.source_picker_sheet.vertalingen'),
             titleWidget: _searching
                 ? _VersionSearchField(
                     controller: _query,
@@ -86,7 +87,7 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                 : null,
             trailing: ReaderIconButton(
               icon: _searching ? LucideIcons.undo2 : LucideIcons.search,
-              tooltip: _searching ? 'Zoeken sluiten' : 'Zoek een vertaling',
+              tooltip: _searching ? tr('bible.source_picker_sheet.zoeken-sluiten') : tr('bible.source_picker_sheet.zoek-een-vertaling'),
               onTap: _toggleSearch,
             ),
           ),
@@ -114,9 +115,9 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
         .watch(bibleVersionsProvider)
         .when(
           loading: () => const SkeletonList(rows: 8),
-          error: (_, _) => const ReaderEmptyState(
-            title: 'Vertalingen niet geladen',
-            description: 'Controleer je verbinding en probeer het opnieuw.',
+          error: (_, _) => ReaderEmptyState(
+            title: tr('bible.source_picker_sheet.vertalingen-niet-geladen'),
+            description: tr('bible.source_picker_sheet.controleer-je-verbinding-en-probeer-het'),
           ),
           data: (versions) {
             final found = [
@@ -126,9 +127,9 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                 ...group.versions,
             ];
             if (found.isEmpty) {
-              return const ReaderEmptyState(
-                title: 'Geen vertalingen gevonden',
-                description: 'Probeer een andere naam of afkorting.',
+              return ReaderEmptyState(
+                title: tr('bible.source_picker_sheet.geen-vertalingen-gevonden'),
+                description: tr('bible.source_picker_sheet.probeer-een-andere-naam-of-afkorting'),
               );
             }
             // The first language, plus the one being read. The rest waits
@@ -172,7 +173,7 @@ class _VersionPickerState extends ConsumerState<_VersionPicker> {
                   Padding(
                     padding: const EdgeInsets.fromLTRB(10, 14, 10, 0),
                     child: AppButton(
-                      label: 'Meer vertalingen',
+                      label: tr('bible.source_picker_sheet.meer-vertalingen'),
                       kind: AppButtonKind.secondary,
                       onPressed: () => setState(() => _all = true),
                     ),
@@ -214,7 +215,7 @@ class _VersionSearchField extends StatelessWidget {
         isDense: true,
         filled: true,
         fillColor: AppTheme.sunken,
-        hintText: 'Zoek een vertaling',
+        hintText: tr('bible.source_picker_sheet.zoek-een-vertaling'),
       ),
     );
   }
@@ -234,22 +235,22 @@ Map<String, int> _offlineBookCounts(List<OfflineBook> books) {
 /// The one short line over a translation's name. Only what is certain; a
 /// translation this build does not know gets its language.
 String _versionLine(BibleSource version) => switch (version.id) {
-  'statenvertaling' => 'Uit 1637',
-  'hsv' => 'Uit 2010',
-  'openvertaling' => 'Vrij beschikbaar',
-  'nbg51' => 'Bijbelgenootschap',
-  'canisiusbijbel' => 'Katholieke vertaling',
-  'heilige_schrift_1917' => 'Uit 1917',
-  'nbv' => 'Uit 2004',
-  'bgt' => 'Uit 2014',
-  'kjv' => 'Engels, uit 1611',
-  'asv' => 'Engels, uit 1901',
-  'coverdale' => 'Engels, uit 1535',
+  'statenvertaling' => tr('bible.source_picker_sheet.uit-1637'),
+  'hsv' => tr('bible.source_picker_sheet.uit-2010'),
+  'openvertaling' => tr('bible.source_picker_sheet.vrij-beschikbaar'),
+  'nbg51' => tr('bible.source_picker_sheet.bijbelgenootschap'),
+  'canisiusbijbel' => tr('bible.source_picker_sheet.katholieke-vertaling'),
+  'heilige_schrift_1917' => tr('bible.source_picker_sheet.uit-1917'),
+  'nbv' => tr('bible.source_picker_sheet.uit-2004'),
+  'bgt' => tr('bible.source_picker_sheet.uit-2014'),
+  'kjv' => tr('bible.source_picker_sheet.engels-uit-1611'),
+  'asv' => tr('bible.source_picker_sheet.engels-uit-1901'),
+  'coverdale' => tr('bible.source_picker_sheet.engels-uit-1535'),
   _ => version.languageLabel,
 };
 
 String _offlineLine(int books) =>
-    books == 1 ? '1 boek offline' : '$books boeken offline';
+    books == 1 ? tr('bible.source_picker_sheet.1-boek-offline') : tr('bible.source_picker_sheet.boeken-offline', {'books': books});
 
 /// The square with the short code, in the reader's serif.
 class _VersionTile extends StatelessWidget {
@@ -336,7 +337,7 @@ class _VersionRow extends StatelessWidget {
               version.name,
               'afkorting ${VersionCatalog.shortCode(version)}',
               line,
-              if (selected) 'nu geopend',
+              if (selected) tr('bible.source_picker_sheet.nu-geopend'),
             ].join(', '),
             excludeSemantics: true,
             child: InkWell(
@@ -395,7 +396,7 @@ class _VersionRow extends StatelessWidget {
         ),
         ReaderIconButton(
           icon: LucideIcons.ellipsis,
-          tooltip: 'Meer over ${version.name}',
+          tooltip: tr('bible.source_picker_sheet.meer-over', {'name': version.name}),
           onTap: onMore,
         ),
         const SizedBox(width: 4),
@@ -451,20 +452,20 @@ void _showVersionInfo(
               fact(
                 LucideIcons.copy,
                 restricted
-                    ? 'Je kunt losse verzen kopiëren, geen hele hoofdstukken.'
-                    : 'Verzen en hoofdstukken mag je kopiëren en delen.',
+                    ? tr('bible.source_picker_sheet.je-kunt-losse-verzen-kopieren-geen')
+                    : tr('bible.source_picker_sheet.verzen-en-hoofdstukken-mag-je-kopieren'),
               ),
               fact(
                 LucideIcons.cloud,
                 restricted
-                    ? 'Alleen online te lezen.'
+                    ? tr('bible.source_picker_sheet.alleen-online-te-lezen')
                     : offlineBooks > 0
                     ? _offlineLine(offlineBooks)
-                    : 'Boeken downloaden kan via het menu in de Bijbel.',
+                    : tr('bible.source_picker_sheet.boeken-downloaden-kan-via-het-menu'),
               ),
               const SizedBox(height: 20),
               AppButton(
-                label: 'Terug naar vertalingen',
+                label: tr('bible.source_picker_sheet.terug-naar-vertalingen'),
                 kind: AppButtonKind.secondary,
                 onPressed: () => Navigator.of(sheet).pop(),
               ),
@@ -498,17 +499,17 @@ class _BookPickerState extends ConsumerState<_BookPicker> {
       maxChildSize: 0.92,
       builder: (context, controller) => Column(
         children: [
-          const ReaderSheetHeader(title: 'Boek en hoofdstuk'),
+          ReaderSheetHeader(title: tr('bible.source_picker_sheet.boek-en-hoofdstuk')),
           Expanded(
             child: booksAsync.when(
               loading: () => const SkeletonList(rows: 10),
               error: (error, __) => ReaderEmptyState(
                 title: error is ContentNotLicensedException
-                    ? 'Niet beschikbaar in de app'
-                    : 'Boeken niet geladen',
+                    ? tr('bible.source_picker_sheet.niet-beschikbaar-in-de-app')
+                    : tr('bible.source_picker_sheet.boeken-niet-geladen'),
                 description: error is ContentNotLicensedException
-                    ? 'Deze vertaling mag alleen op de website worden aangeboden.'
-                    : 'Controleer je verbinding en probeer het opnieuw.',
+                    ? tr('bible.source_picker_sheet.deze-vertaling-mag-alleen-op-de')
+                    : tr('bible.source_picker_sheet.controleer-je-verbinding-en-probeer-het'),
               ),
               data: (books) {
                 final ntStart = _newTestamentStart(books);
@@ -525,7 +526,7 @@ class _BookPickerState extends ConsumerState<_BookPicker> {
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         if (index == ntStart)
-                          const _TestamentDivider(label: 'Nieuwe Testament'),
+                          _TestamentDivider(label: tr('bible.source_picker_sheet.nieuwe-testament')),
                         _BookRow(
                           bookRef: BookRef(location.versionId, book),
                           expanded: expanded,
@@ -625,7 +626,7 @@ class _BookRow extends ConsumerWidget {
                   ),
                 ),
               ),
-              if (current) ...[const ReaderTag('Nu'), const SizedBox(width: 10)],
+              if (current) ...[ReaderTag(tr('bible.source_picker_sheet.nu')), const SizedBox(width: 10)],
               if (count != null) ...[
                 Text('$count', style: AppTheme.small),
                 const SizedBox(width: 10),
@@ -707,7 +708,7 @@ class _ChapterGrid extends ConsumerWidget {
           child: SkeletonText(lines: 2, lineHeight: 12, gap: 12),
         ),
         error: (_, __) =>
-            Text('Hoofdstukken niet geladen', style: AppTheme.body),
+            Text(tr('bible.source_picker_sheet.hoofdstukken-niet-geladen'), style: AppTheme.body),
         data: (chapters) => Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -723,7 +724,7 @@ class _ChapterGrid extends ConsumerWidget {
                       _ChapterCell(
                         width: width,
                         chapter: chapter,
-                        label: '$book hoofdstuk $chapter',
+                        label: tr('bible.source_picker_sheet.hoofdstuk', {'book': book, 'chapter': chapter}),
                         current: chapter == currentChapter,
                         onTap: () {
                           ref

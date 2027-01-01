@@ -6,6 +6,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../settings/data/reading_settings.dart';
 import 'commentary_pane.dart';
+import '../../../i18n/i18n.dart';
 
 /// Standalone commentary view.
 ///
@@ -62,7 +63,7 @@ class _CommentaryScreenState extends ConsumerState<CommentaryScreen>
               child: AnimatedBuilder(
                 animation: _tabController,
                 builder: (context, _) => AppUnderlineTabs(
-                  labels: const ['Commentaar', 'Grondtekst'],
+                  labels: [tr('commentary.commentary_screen.commentaar'), tr('commentary.commentary_screen.grondtekst')],
                   selectedIndex: _tabController.index,
                   onChanged: _tabController.animateTo,
                 ),

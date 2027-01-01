@@ -8,6 +8,7 @@ import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_tap_target.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// One friend in the "Je vrienden" list: avatar, name, a quiet line, the
 /// streak chip (only with a real streak) and a chevron. The whole row opens
@@ -24,18 +25,18 @@ class FriendListRow extends StatelessWidget {
   /// "Vrienden sinds mei 2025" when known, else "Leest mee".
   String get subtitle {
     final since = friend.friendsSince;
-    if (since == null) return 'Leest mee';
-    return 'Vrienden sinds ${monthName(since.month)} ${since.year}';
+    if (since == null) return tr('friends.friend_list_row.leest-mee');
+    return tr('friends.friend_list_row.vrienden-sinds', {'month': monthName(since.month), 'year': since.year});
   }
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final name = friend.name.isEmpty ? 'Een vriend' : friend.name;
+    final name = friend.name.isEmpty ? tr('friends.friend_list_row.een-vriend') : friend.name;
 
     return Semantics(
       button: true,
-      label: friend.streak > 0 ? '$name, reeks van ${friend.streak} dagen' : name,
+      label: friend.streak > 0 ? tr('friends.friend_list_row.reeks-van-dagen', {'name': name, 'streak': friend.streak}) : name,
       excludeSemantics: true,
       child: FriendTapTarget(
         onTap: () => openFriendProfile(context, friend.userId),

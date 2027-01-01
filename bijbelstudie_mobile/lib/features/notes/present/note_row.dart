@@ -21,6 +21,7 @@ import '../domain/note_models.dart';
 import 'notes_providers.dart';
 import 'verse_action_sheet.dart' show SheetGrab, showEditNoteDialog;
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// One note: where it is from and when, the note itself, then the verse it
 /// hangs off, told apart by the serif face and the muted ink alone. A highlight
@@ -223,7 +224,7 @@ class _NoteRowState extends ConsumerState<NoteRow> {
       return;
     }
 
-    final kind = note.isHighlight ? 'Markering' : 'Notitie';
+    final kind = note.isHighlight ? tr('notes.note_row.markering') : tr('notes.note_row.notitie');
 
     if (picked == NoteRowAction.share) {
       final reference = _shareReference();
@@ -253,9 +254,9 @@ class _NoteRowState extends ConsumerState<NoteRow> {
 
     final confirmed = await confirmNoteDelete(
       context,
-      title: '$kind verwijderen',
+      title: tr('notes.note_row.verwijderen', {'kind': kind}),
       message:
-          'Weet je zeker dat je de ${kind.toLowerCase()} bij ${note.reference} wilt verwijderen?',
+          tr('notes.note_row.weet-je-zeker-dat-je-de', {'kind': kind.toLowerCase(), 'reference': note.reference}),
     );
     if (!confirmed || !context.mounted) return;
 
@@ -273,10 +274,10 @@ class _NoteRowState extends ConsumerState<NoteRow> {
       showTimedSnackBar(
         messenger,
         SnackBar(
-          content: Text('$kind verwijderd'),
+          content: Text(tr('notes.note_row.verwijderd', {'kind': kind})),
           duration: kActionSnackBarDuration,
           action: SnackBarAction(
-            label: 'Ongedaan maken',
+            label: tr('notes.note_row.ongedaan-maken'),
             onPressed: () async {
               try {
                 // A fresh id: the server tombstoned the old one on delete and
@@ -334,7 +335,7 @@ class ReflectionNoteBody extends StatelessWidget {
             LucideIcon(LucideIcons.bookOpen, size: 13, color: AppTheme.tealStrong),
             const SizedBox(width: 5),
             Text(
-              'Reflectie uit je studie',
+              tr('notes.note_row.reflectie-uit-je-studie'),
               style: AppTheme.small.copyWith(color: AppTheme.tealStrong),
             ),
           ],
@@ -384,8 +385,7 @@ class CommentaryNoteLine extends StatelessWidget {
           const SizedBox(width: 5),
           Expanded(
             child: Text(
-              'Commentaar: ${commentaryDisplayName(anchor.commentaryId)}, '
-              '${anchor.sectionLabel.toLowerCase()}',
+              tr('notes.note_row.commentaar', {'commentaryId': commentaryDisplayName(anchor.commentaryId), 'sectionLabel': anchor.sectionLabel.toLowerCase()}),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: AppTheme.small.copyWith(color: AppTheme.tealStrong),
@@ -472,27 +472,27 @@ Future<NoteRowAction?> showNoteRowMenu(
             mainAxisSize: MainAxisSize.min,
             children: [
               const SheetGrab(),
-              if (canEdit) act(NoteRowAction.edit, LucideIcons.pencil, 'Bewerken'),
+              if (canEdit) act(NoteRowAction.edit, LucideIcons.pencil, tr('notes.note_row.bewerken')),
               if (canShare)
                 act(
                   NoteRowAction.share,
                   LucideIcons.share,
-                  'Delen',
-                  sub: canShareToKring ? 'Via de apps op je telefoon' : null,
+                  tr('notes.note_row.delen'),
+                  sub: canShareToKring ? tr('notes.note_row.via-de-apps-op-je-telefoon') : null,
                 ),
               if (canShareToKring)
                 act(
                   NoteRowAction.shareToKring,
                   LucideIcons.users,
-                  'Deel met je vrienden',
-                  sub: 'In je vriendenkring in de app',
+                  tr('notes.note_row.deel-met-je-vrienden'),
+                  sub: tr('notes.note_row.in-je-vriendenkring-in-de-app'),
                   iconColor: AppTheme.tealStrong,
                 ),
               Divider(height: 13, color: AppTheme.rule),
               act(
                 NoteRowAction.delete,
                 LucideIcons.trash2,
-                'Verwijderen',
+                tr('notes.note_row.verwijderen-2'),
                 color: AppTheme.danger,
               ),
             ],
@@ -531,7 +531,7 @@ Future<bool> confirmNoteDelete(
               children: [
                 Expanded(
                   child: AppButton(
-                    label: 'Annuleren',
+                    label: tr('notes.note_row.annuleren'),
                     kind: AppButtonKind.secondary,
                     onPressed: () => Navigator.of(dialogContext).pop(false),
                   ),
@@ -539,7 +539,7 @@ Future<bool> confirmNoteDelete(
                 const SizedBox(width: 10),
                 Expanded(
                   child: AppButton(
-                    label: 'Verwijderen',
+                    label: tr('notes.note_row.verwijderen-2'),
                     kind: AppButtonKind.danger,
                     onPressed: () => Navigator.of(dialogContext).pop(true),
                   ),
@@ -570,7 +570,7 @@ Future<void> shareRowText(BuildContext context, {required String text, String? s
     if (context.mounted) {
       ScaffoldMessenger.of(
         context,
-      ).showSnackBar(const SnackBar(content: Text('Delen is niet gelukt.')));
+      ).showSnackBar(SnackBar(content: Text(tr('notes.note_row.delen-is-niet-gelukt'))));
     }
   }
 }
@@ -689,7 +689,7 @@ class NoteListRow extends StatelessWidget {
               height: _menuWidth,
               child: Semantics(
                 button: true,
-                label: 'Acties',
+                label: tr('notes.note_row.acties'),
                 child: GestureDetector(
                   behavior: HitTestBehavior.opaque,
                   onTap: onMenu,

@@ -6,6 +6,7 @@ import '../../../core/ui/app_button.dart';
 import '../../onboarding/present/onboarding_ui.dart';
 import 'auth_controller.dart';
 import 'widgets/auth_ui.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Wachtwoord vergeten": mails a link; the new password is chosen on the site.
 class ForgotPasswordScreen extends ConsumerStatefulWidget {
@@ -34,7 +35,7 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
   Future<void> _send() async {
     final email = _email.text.trim();
     if (!RegExp(r'^[^\s@]+@[^\s@]+\.[^\s@]+$').hasMatch(email)) {
-      setState(() => _error = 'Voer een geldig e-mailadres in.');
+      setState(() => _error = tr('auth.forgot_password_screen.voer-een-geldig-e-mailadres-in'));
       return;
     }
     FocusManager.instance.primaryFocus?.unfocus();
@@ -62,18 +63,17 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
     void back() => Navigator.of(context).maybePop();
     final sent = _sent;
     return AuthPage(
-      title: sent == null ? 'Wachtwoord vergeten' : 'Kijk in je mail',
+      title: sent == null ? tr('auth.forgot_password_screen.wachtwoord-vergeten') : tr('auth.forgot_password_screen.kijk-in-je-mail'),
       sub: sent ??
-          'Vul je e-mailadres in. We sturen je een link om een nieuw '
-              'wachtwoord te kiezen.',
+          tr('auth.forgot_password_screen.vul-je-e-mailadres-in-we'),
       onBack: back,
       children: [
         const Center(child: LivingDrawing('letter', size: 128)),
         const SizedBox(height: 18),
         if (sent == null) ...[
           AuthField(
-            label: 'E-mail',
-            hint: 'jij@voorbeeld.nl',
+            label: tr('auth.forgot_password_screen.e-mail'),
+            hint: tr('auth.forgot_password_screen.jij-voorbeeld-nl'),
             controller: _email,
             keyboardType: TextInputType.emailAddress,
             autofill: AutofillHints.email,
@@ -86,7 +86,7 @@ class _ForgotPasswordScreenState extends ConsumerState<ForgotPasswordScreen> {
           const SizedBox(height: 20),
         ],
         AppButton(
-          label: sent == null ? 'Stuur de link' : 'Terug naar inloggen',
+          label: sent == null ? tr('auth.forgot_password_screen.stuur-de-link') : tr('auth.forgot_password_screen.terug-naar-inloggen'),
           size: AppButtonSize.large,
           loading: _busy,
           onPressed: _busy

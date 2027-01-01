@@ -20,6 +20,7 @@ import 'profile_provider.dart';
 import 'profile_ui.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../../premium/present/paywall_route.dart';
+import '../../../i18n/i18n.dart';
 
 /// The hamburger menu: everything the profile screen used to list as sections.
 ///
@@ -66,27 +67,27 @@ Future<void> showProfileMenuSheet(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const ProfileSheetTitle('Menu'),
+              ProfileSheetTitle(tr('profile.profile_menu_sheet.menu')),
               ProfileRowGroup(
                 children: [
                   _row(
                     LucideIcons.notebookPen,
-                    'Notities en markeringen',
+                    tr('profile.profile_menu_sheet.notities-en-markeringen'),
                     () => go(() => context.go('/notes')),
                   ),
                   _row(
                     LucideIcons.heart,
-                    'Favoriete teksten',
+                    tr('profile.profile_menu_sheet.favoriete-teksten'),
                     () => go(() => context.push('/profile/favorieten')),
                   ),
                   _row(
                     LucideIcons.library,
-                    'Bibliotheek',
+                    tr('profile.profile_menu_sheet.bibliotheek'),
                     () => go(() => context.go('/bronnen')),
                   ),
                   _row(
                     LucideIcons.search,
-                    'Zoeken',
+                    tr('profile.profile_menu_sheet.zoeken'),
                     () => go(() => context.push('/search')),
                   ),
                   // Guideline 3.1.1: a subscriber - certainly a web
@@ -96,13 +97,13 @@ Future<void> showProfileMenuSheet(
                   if (isPro)
                     _row(
                       LucideIcons.award,
-                      'Abonnement',
+                      tr('profile.profile_menu_sheet.abonnement'),
                       () => go(() => context.push('/premium')),
                     )
                   else
                     _row(
                       LucideIcons.award,
-                      'BijbelStudie Pro',
+                      tr('profile.profile_menu_sheet.bijbelstudie-pro'),
                       () => go(() => openPaywall(context, source: 'app_profile')),
                     ),
                 ],
@@ -115,22 +116,22 @@ Future<void> showProfileMenuSheet(
                   if (isAdmin)
                     _row(
                       LucideIcons.shield,
-                      'Beheer',
+                      tr('profile.profile_menu_sheet.beheer'),
                       () => go(() => context.push('/admin')),
                     ),
                   _row(
                     LucideIcons.slidersHorizontal,
-                    'Lezen en meldingen',
+                    tr('profile.profile_menu_sheet.lezen-en-meldingen'),
                     () => go(() => context.push('/settings')),
                   ),
                   _row(
                     LucideIcons.compass,
-                    'Rondleiding opnieuw bekijken',
+                    tr('profile.profile_menu_sheet.rondleiding-opnieuw-bekijken'),
                     () => go(() => context.push('/tour')),
                   ),
                   _row(
                     LucideIcons.messageSquare,
-                    'Feedback geven',
+                    tr('profile.profile_menu_sheet.feedback-geven'),
                     () => go(() => showFeedbackSheet(context, ref)),
                   ),
                   // The one place the app may send someone to the store
@@ -141,7 +142,7 @@ Future<void> showProfileMenuSheet(
                   // store is named because the row leaves the app.
                   _row(
                     LucideIcons.star,
-                    'Beoordeel de app in ${StoreCopy.storeInSentence}',
+                    tr('profile.profile_menu_sheet.beoordeel-de-app-in', {'storeInSentence': StoreCopy.storeInSentence}),
                     () => go(() => openStoreListingForReview(ref)),
                   ),
                 ],
@@ -151,12 +152,12 @@ Future<void> showProfileMenuSheet(
                 children: [
                   _row(
                     LucideIcons.shieldCheck,
-                    'Privacybeleid',
+                    tr('profile.profile_menu_sheet.privacybeleid'),
                     () => go(() => _open(AppConfig.privacyPolicyUrl)),
                   ),
                   _row(
                     LucideIcons.fileText,
-                    'Gebruiksvoorwaarden',
+                    tr('profile.profile_menu_sheet.gebruiksvoorwaarden'),
                     () => go(() => _open(AppConfig.termsOfUseUrl)),
                   ),
                 ],
@@ -168,7 +169,7 @@ Future<void> showProfileMenuSheet(
                   // and no chevron promising a screen that never opens.
                   ProfileRow(
                     icon: LucideIcons.logOut,
-                    label: 'Uitloggen',
+                    label: tr('profile.profile_menu_sheet.uitloggen'),
                     danger: true,
                     onTap: () => go(() => _logout(context, ref)),
                   ),
@@ -222,21 +223,21 @@ Future<void> showProfileNameDialog(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text('Naam wijzigen', style: AppTheme.h2),
+            Text(tr('profile.profile_menu_sheet.naam-wijzigen'), style: AppTheme.h2),
             const SizedBox(height: 14),
             Text(
-              'Je naam',
+              tr('profile.profile_menu_sheet.je-naam'),
               style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
             ),
             const SizedBox(height: 6),
             Semantics(
-              label: 'Je naam',
+              label: tr('profile.profile_menu_sheet.je-naam'),
               child: TextField(
                 controller: controller,
                 autofocus: true,
                 textCapitalization: TextCapitalization.words,
                 decoration: InputDecoration(
-                  hintText: isPlaceholder ? 'Vul je naam in' : null,
+                  hintText: isPlaceholder ? tr('profile.profile_menu_sheet.vul-je-naam-in') : null,
                 ),
                 onSubmitted: (_) => save(),
               ),
@@ -247,7 +248,7 @@ Future<void> showProfileNameDialog(
               children: [
                 Flexible(
                   child: AppButton(
-                    label: 'Annuleren',
+                    label: tr('profile.profile_menu_sheet.annuleren'),
                     kind: AppButtonKind.text,
                     expand: false,
                     onPressed: () => Navigator.of(dialogContext).pop(),
@@ -255,7 +256,7 @@ Future<void> showProfileNameDialog(
                 ),
                 const SizedBox(width: 8),
                 Flexible(
-                  child: AppButton(label: 'Opslaan', expand: false, onPressed: save),
+                  child: AppButton(label: tr('profile.profile_menu_sheet.opslaan'), expand: false, onPressed: save),
                 ),
               ],
             ),
@@ -275,8 +276,8 @@ Future<void> showProfileNameDialog(
   } catch (_) {
     if (!context.mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
-        content: Text('Naam opslaan mislukt. Probeer het opnieuw.'),
+      SnackBar(
+        content: Text(tr('profile.profile_menu_sheet.naam-opslaan-mislukt-probeer-het-opnieuw')),
       ),
     );
   }

@@ -4,6 +4,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
 import '../../bible/present/reader_kit.dart';
 import 'commentary_jump.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Ga naar vers": every verse of the chapter as a grid, styled like the
 /// chapter grid in the book picker.
@@ -64,7 +65,7 @@ class VerseJumpSheet extends StatelessWidget {
     final hasIntro = hasEntry.contains(0);
 
     return ReaderSheetBody(
-      title: 'Ga naar vers',
+      title: tr('commentary.verse_jump_sheet.ga-naar-vers'),
       children: [
         LayoutBuilder(
           builder: (context, box) {
@@ -77,8 +78,8 @@ class VerseJumpSheet extends StatelessWidget {
               children: [
                 if (hasIntro)
                   _VerseCell(
-                    label: 'Inleiding',
-                    semanticsLabel: 'Inleiding',
+                    label: tr('commentary.verse_jump_sheet.inleiding'),
+                    semanticsLabel: tr('commentary.verse_jump_sheet.inleiding'),
                     width: width,
                     available: true,
                     current: currentEntry == 0,
@@ -93,8 +94,7 @@ class VerseJumpSheet extends StatelessWidget {
         if (hasEntry.length + sharedVerses.length < verseCount + (hasIntro ? 1 : 0)) ...[
           const SizedBox(height: 14),
           Text(
-            'Lichte nummers hebben geen eigen commentaar; je gaat dan naar '
-            'het commentaar ervoor.',
+            tr('commentary.verse_jump_sheet.lichte-nummers-hebben-geen-eigen-commentaar'),
             style: AppTheme.small,
           ),
         ],
@@ -107,19 +107,18 @@ class VerseJumpSheet extends StatelessWidget {
     final available = hasEntry.contains(verse) || shared != null;
     final String semanticsLabel;
     if (hasEntry.contains(verse)) {
-      semanticsLabel = 'Vers $verse';
+      semanticsLabel = tr('commentary.verse_jump_sheet.vers', {'verse': verse});
     } else if (shared != null) {
-      semanticsLabel = 'Vers $verse, samen met vers $shared';
+      semanticsLabel = tr('commentary.verse_jump_sheet.vers-samen-met-vers', {'verse': verse, 'shared': shared});
     } else {
       final index = commentaryEntryIndexFor(entryNumbers, verse);
       final fallback = index == null ? null : entryNumbers[index];
       semanticsLabel = fallback == null
-          ? 'Vers $verse, geen commentaar'
-          : 'Vers $verse, geen eigen commentaar. Toont '
-                '${fallback == 0 ? 'de inleiding' : 'vers $fallback'}';
+          ? tr('commentary.verse_jump_sheet.vers-geen-commentaar', {'verse': verse})
+          : tr('commentary.verse_jump_sheet.vers-geen-eigen-commentaar-toont', {'verse': verse, 'deInleiding': fallback == 0 ? tr('commentary.verse_jump_sheet.de-inleiding') : tr('commentary.verse_jump_sheet.vers-2', {'fallback': fallback})});
     }
     return _VerseCell(
-      label: 'Vers $verse',
+      label: tr('commentary.verse_jump_sheet.vers', {'verse': verse}),
       semanticsLabel: semanticsLabel,
       width: width,
       available: available,

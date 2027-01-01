@@ -5,6 +5,7 @@ import '../../../core/api/api_client.dart';
 import '../../../core/config/preview_config.dart';
 import '../../auth/present/auth_controller.dart';
 import 'enrollment_models.dart';
+import '../../../i18n/i18n.dart';
 
 final enrollmentRepositoryProvider = Provider((ref) {
   return EnrollmentRepository(ref.watch(apiClientProvider));
@@ -42,7 +43,7 @@ class EnrollmentRepository {
           .map(StudyEnrollment.fromJson)
           .toList(growable: false);
     } on DioException catch (e) {
-      throw _translate(e, 'Je studies konden niet worden geladen.');
+      throw _translate(e, tr('studies.enrollment_repository.je-studies-konden-niet-worden-geladen'));
     }
   }
 
@@ -57,7 +58,7 @@ class EnrollmentRepository {
       return StudyEnrollment.fromJson(enrollment);
     } on DioException catch (e) {
       if (e.response?.statusCode == 404) return null;
-      throw _translate(e, 'Deze studie kon niet worden geladen.');
+      throw _translate(e, tr('studies.enrollment_repository.deze-studie-kon-niet-worden-geladen'));
     }
   }
 
@@ -75,7 +76,7 @@ class EnrollmentRepository {
       final data = response.data as Map<String, dynamic>;
       return StudyEnrollment.fromJson(data['enrollment'] as Map<String, dynamic>);
     } on DioException catch (e) {
-      throw _translate(e, 'De studie kon niet worden gestart.');
+      throw _translate(e, tr('studies.enrollment_repository.de-studie-kon-niet-worden-gestart'));
     }
   }
 
@@ -93,7 +94,7 @@ class EnrollmentRepository {
       final data = response.data as Map<String, dynamic>;
       return StudyEnrollment.fromJson(data['enrollment'] as Map<String, dynamic>);
     } on DioException catch (e) {
-      throw _translate(e, 'De instellingen konden niet worden opgeslagen.');
+      throw _translate(e, tr('studies.enrollment_repository.de-instellingen-konden-niet-worden-opgeslagen'));
     }
   }
 
@@ -103,20 +104,20 @@ class EnrollmentRepository {
     try {
       await _apiClient.dio.delete('/study-enrollments/$studyId');
     } on DioException catch (e) {
-      throw _translate(e, 'De studie kon niet worden gestopt.');
+      throw _translate(e, tr('studies.enrollment_repository.de-studie-kon-niet-worden-gestopt'));
     }
   }
 
   EnrollmentException _translate(DioException e, String fallback) {
     final status = e.response?.statusCode;
     if (status == 401) {
-      return const EnrollmentException(
-        'Meld je aan om een studie te volgen.',
+      return EnrollmentException(
+        tr('studies.enrollment_repository.meld-je-aan-om-een-studie'),
         isUnauthorized: true,
       );
     }
     if (status == 404) {
-      return const EnrollmentException('Deze studie bestaat niet meer.');
+      return EnrollmentException(tr('studies.enrollment_repository.deze-studie-bestaat-niet-meer'));
     }
     return EnrollmentException(fallback);
   }

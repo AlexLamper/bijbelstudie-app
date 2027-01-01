@@ -24,6 +24,7 @@ import 'friends_section.dart';
 import 'resume_providers.dart';
 import 'widgets/home_header_actions.dart';
 import 'widgets/home_streak_button.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/dashboard`, folded into one column: header, one main card, the tekst van
 /// de dag, then "Je Bijbel", de Bibliotheek en "Bij je vrienden".
@@ -60,10 +61,10 @@ class DashboardScreen extends ConsumerWidget {
         error: (error, _) => SafeArea(
           child: AppEmptyState(
             icon: Icons.cloud_off_outlined,
-            title: 'Dashboard niet geladen',
+            title: tr('dashboard.dashboard_screen.dashboard-niet-geladen'),
             description: '$error',
             action: SiteButton(
-              label: 'Opnieuw proberen',
+              label: tr('dashboard.dashboard_screen.opnieuw-proberen'),
               expand: false,
               onPressed: () => ref.invalidate(dashboardProvider),
             ),

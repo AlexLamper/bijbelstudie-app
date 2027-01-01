@@ -10,6 +10,7 @@ import '../../onboarding/present/onboarding_ui.dart';
 import '../domain/paywall_copy.dart';
 import '../domain/price_framing.dart';
 import '../domain/trial_offer.dart';
+import '../../../i18n/i18n.dart';
 
 /// The Pro paywall, design 35c.
 ///
@@ -116,11 +117,11 @@ class ProPaywallView extends StatelessWidget {
   final Widget? priceNotice;
 
   /// The lines for a reader nothing is known about.
-  static const List<String> defaultBenefits = [
-    'Alle commentaren: Matthew Henry en Dachsel',
-    '200 AI-vragen per dag in plaats van 3',
-    'Grondtekst in Hebreeuws en Grieks',
-    'Onbeperkt notities bij elk vers',
+  static final List<String> defaultBenefits = [
+    tr('premium.pro_paywall_view.alle-commentaren-matthew-henry-en-dachsel'),
+    tr('premium.pro_paywall_view.200-ai-vragen-per-dag-in'),
+    tr('premium.pro_paywall_view.grondtekst-in-hebreeuws-en-grieks'),
+    tr('premium.pro_paywall_view.onbeperkt-notities-bij-elk-vers'),
   ];
 
   @override
@@ -165,26 +166,26 @@ class ProPaywallView extends StatelessWidget {
                             // Weekly first: it carries the trial and is the
                             // default.
                             ProPlanCard(
-                              title: 'Wekelijks',
+                              title: tr('premium.pro_paywall_view.wekelijks'),
                               // The billed amount stays the most prominent
                               // figure (3.1.2(c)).
                               perWeek: trial != null
-                                  ? '${trial!.label} gratis, daarna $weeklyPrice per week'
+                                  ? tr('premium.pro_paywall_view.gratis-daarna-per-week', {'label': trial!.label, 'weeklyPrice': weeklyPrice})
                                   : null,
                               price: weeklyPrice,
-                              period: 'per week',
+                              period: tr('premium.pro_paywall_view.per-week'),
                               selected: !yearlySelected,
                               onTap: onSelectWeekly,
                             ),
                             const SizedBox(height: 13),
                             ProPlanCard(
-                              title: 'Jaarlijks',
+                              title: tr('premium.pro_paywall_view.jaarlijks'),
                               perWeek: yearlyPerWeek,
                               price: yearlyPrice,
-                              period: 'per jaar',
+                              period: tr('premium.pro_paywall_view.per-jaar'),
                               selected: yearlySelected,
                               badge: discountPercent != null
-                                  ? 'Bespaar $discountPercent%'
+                                  ? tr('premium.pro_paywall_view.bespaar', {'discountPercent': discountPercent})
                                   : null,
                               highlightPerWeek: true,
                               onTap: onSelectYearly,
@@ -197,12 +198,12 @@ class ProPaywallView extends StatelessWidget {
                   _BottomBlock(
                     busy: busy,
                     ctaLabel: _trialSelected
-                        ? 'Probeer ${trial!.label} gratis'
-                        : ctaLabelNoTrial ?? 'Word Pro',
+                        ? tr('premium.pro_paywall_view.probeer-gratis', {'label': trial!.label})
+                        : ctaLabelNoTrial ?? tr('premium.pro_paywall_view.word-pro'),
                     // Price, period and auto-renewal in one line (3.1.2).
                     renewalNotice: _trialSelected
-                        ? 'Na ${trial!.days} dagen $weeklyPrice per week, automatisch verlengd. Altijd opzegbaar.'
-                        : 'Verlengt automatisch. Altijd opzegbaar.',
+                        ? tr('premium.pro_paywall_view.na-dagen-per-week-automatisch-verlengd', {'days': trial!.days, 'weeklyPrice': weeklyPrice})
+                        : tr('premium.pro_paywall_view.verlengt-automatisch-altijd-opzegbaar'),
                     onContinue: onContinue,
                     onTerms: onTerms,
                     onPrivacy: onPrivacy,
@@ -301,7 +302,7 @@ class _ArtHeader extends StatelessWidget {
             child: _DelayedReveal(
               delay: closeDelay,
               child: IconButton(
-                tooltip: 'Sluiten',
+                tooltip: tr('premium.pro_paywall_view.sluiten'),
                 onPressed: onClose,
                 icon: LucideIcon(LucideIcons.x, size: 24, color: AppTheme.inkMuted),
               ),
@@ -520,10 +521,10 @@ class _BottomBlock extends StatelessWidget {
               alignment: WrapAlignment.center,
               spacing: 4,
               children: [
-                _FooterLink(label: 'Voorwaarden', onTap: onTerms),
-                _FooterLink(label: 'Privacy', onTap: onPrivacy),
+                _FooterLink(label: tr('premium.pro_paywall_view.voorwaarden'), onTap: onTerms),
+                _FooterLink(label: tr('premium.pro_paywall_view.privacy'), onTap: onPrivacy),
                 // App Store review requires a visible restore action.
-                _FooterLink(label: 'Herstellen', onTap: onRestore),
+                _FooterLink(label: tr('premium.pro_paywall_view.herstellen'), onTap: onRestore),
               ],
             ),
             if (skipLabel case final label?)
@@ -572,9 +573,9 @@ class TrialTimeline extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final steps = <(IconData, String, String)>[
-      (Icons.lock_open_rounded, 'Vandaag', 'Alles van Pro staat open. Je betaalt nu niets.'),
-      (Icons.notifications_none_rounded, 'Dag ${trial.reminderDay}', 'We sturen je een herinnering dat je proefperiode bijna afloopt.'),
-      (Icons.event_available_outlined, 'Dag ${trial.days}', 'Je jaarabonnement van $yearlyPrice gaat in. Eerder opzeggen kan altijd.'),
+      (Icons.lock_open_rounded, tr('premium.pro_paywall_view.vandaag'), tr('premium.pro_paywall_view.alles-van-pro-staat-open-je')),
+      (Icons.notifications_none_rounded, tr('premium.pro_paywall_view.dag', {'reminderDay': trial.reminderDay}), tr('premium.pro_paywall_view.we-sturen-je-een-herinnering-dat')),
+      (Icons.event_available_outlined, tr('premium.pro_paywall_view.dag-2', {'days': trial.days}), tr('premium.pro_paywall_view.je-jaarabonnement-van-gaat-in-eerder', {'yearlyPrice': yearlyPrice})),
     ];
     return Container(
       padding: const EdgeInsets.fromLTRB(14, 14, 14, 4),
@@ -587,7 +588,7 @@ class TrialTimeline extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'Zo werkt je gratis proefperiode',
+            tr('premium.pro_paywall_view.zo-werkt-je-gratis-proefperiode'),
             style: AppTheme.displayTitle.copyWith(fontSize: 14.5, height: 1.2),
           ),
           const SizedBox(height: 12),
@@ -680,12 +681,11 @@ class AnnualDealLine extends StatelessWidget {
             text: deal.monthlyTimesTwelve,
             style: base.copyWith(decoration: TextDecoration.lineThrough, decorationColor: AppTheme.inkSoft),
           ),
-          TextSpan(text: ' bij 12 x maandprijs - bespaar ${deal.savePercent}%'),
+          TextSpan(text: tr('premium.pro_paywall_view.bij-12-x-maandprijs-bespaar', {'savePercent': deal.savePercent})),
         ],
       ),
       semanticsLabel:
-          '${deal.annual} per jaar, tegenover ${deal.monthlyTimesTwelve} bij twaalf keer de maandprijs: '
-          'bespaar ${deal.savePercent} procent, ${deal.perMonth} per maand',
+          tr('premium.pro_paywall_view.per-jaar-tegenover-bij-twaalf-keer', {'annual': deal.annual, 'monthlyTimesTwelve': deal.monthlyTimesTwelve, 'savePercent': deal.savePercent, 'perMonth': deal.perMonth}),
     );
   }
 }

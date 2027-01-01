@@ -7,6 +7,7 @@ import '../../../core/ui/haptics.dart';
 import '../../progress_tree/present/level_up_celebration.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import 'daily_goal_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// Watches the daily goal for the screen that shows it (Studie): the first time
 /// the goal is seen reached it says so and [builder] gets `burst: true`, and an
@@ -30,7 +31,7 @@ class _DailyGoalMomentsState extends ConsumerState<DailyGoalMoments> {
       if (!mounted || _burst) return;
       setState(() => _burst = true);
       ScaffoldMessenger.maybeOf(context)?.showSnackBar(
-        const SnackBar(content: Text('Dagdoel gehaald. +10 XP.')),
+        SnackBar(content: Text(tr('daily_goal.daily_goal_moments.dagdoel-gehaald-10-xp'))),
       );
       unawaited(Haptics.lightImpact().catchError((_) {}));
       unawaited(ref.read(dailyGoalProvider.notifier).markCelebrated());

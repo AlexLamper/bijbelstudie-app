@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../core/data/account_scope.dart';
 import '../../auth/present/auth_controller.dart' show sessionAccountProvider;
 import 'dashboard_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// Local memory for the "Tekst van de dag" card.
 ///
@@ -709,8 +710,8 @@ String versionAbbreviation(String versionId) {
 /// contractual - never reword, shorten or restyle it. It must match
 /// `BIBLE_ATTRIBUTIONS.nbg51` in the website's `lib/bible-attribution.ts`,
 /// which is what the server sends as `attribution` with today's verse.
-const String nbg51Attribution =
-    'NBG-vertaling 1951© 1951 Nederlands-Vlaams Bijbelgenootschap';
+final String nbg51Attribution =
+    tr('dashboard.daily_verse_store.nbg-vertaling-1951-1951-nederlands-vlaams');
 
 /// The notice a stored verse must carry, from the label it was stored with:
 /// the NBG51 string for an NBG51 verse, null for public domain. Days in the

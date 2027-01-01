@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../../core/data/account_scope.dart';
 import '../../auth/present/auth_controller.dart' show sessionAccountProvider;
+import '../../../i18n/i18n.dart';
 
 /// How a study is configured and how far through it the reader is, kept on the
 /// device.
@@ -29,19 +30,19 @@ extension StudyCadenceX on StudyCadence {
   };
 
   String get label => switch (this) {
-    StudyCadence.daily => 'Elke dag',
-    StudyCadence.everyOtherDay => 'Om de dag',
-    StudyCadence.threePerWeek => '3x per week',
-    StudyCadence.weekly => '1x per week',
-    StudyCadence.ownPace => 'In eigen tempo',
+    StudyCadence.daily => tr('studies.study_plan_store.elke-dag'),
+    StudyCadence.everyOtherDay => tr('studies.study_plan_store.om-de-dag'),
+    StudyCadence.threePerWeek => tr('studies.study_plan_store.3x-per-week'),
+    StudyCadence.weekly => tr('studies.study_plan_store.1x-per-week'),
+    StudyCadence.ownPace => tr('studies.study_plan_store.in-eigen-tempo'),
   };
 
   String get description => switch (this) {
-    StudyCadence.daily => 'Elke dag een les.',
-    StudyCadence.everyOtherDay => 'Om de dag een les.',
-    StudyCadence.threePerWeek => 'Drie lessen per week.',
-    StudyCadence.weekly => 'Een les per week.',
-    StudyCadence.ownPace => 'Geen vast ritme, je gaat verder wanneer je wilt.',
+    StudyCadence.daily => tr('studies.study_plan_store.elke-dag-een-les'),
+    StudyCadence.everyOtherDay => tr('studies.study_plan_store.om-de-dag-een-les'),
+    StudyCadence.threePerWeek => tr('studies.study_plan_store.drie-lessen-per-week'),
+    StudyCadence.weekly => tr('studies.study_plan_store.een-les-per-week'),
+    StudyCadence.ownPace => tr('studies.study_plan_store.geen-vast-ritme-je-gaat-verder'),
   };
 
   /// Null for [StudyCadence.ownPace], the one choice that cannot be turned into

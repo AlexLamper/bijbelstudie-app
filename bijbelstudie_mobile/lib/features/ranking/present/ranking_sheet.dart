@@ -5,6 +5,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
 import '../domain/ranking.dart';
 import 'ranking_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// The gear on the ranking: taking part, and what counts.
 Future<void> showRankingSheet(BuildContext context) => showModalBottomSheet<void>(
@@ -49,7 +50,7 @@ class RankingSheet extends ConsumerWidget {
               ),
             ),
           ),
-          Text('Ranglijst', style: AppTheme.h1),
+          Text(tr('ranking.ranking_sheet.ranglijst'), style: AppTheme.h1),
           const SizedBox(height: 14),
           if (data != null)
             _Choice(
@@ -58,12 +59,12 @@ class RankingSheet extends ConsumerWidget {
             ),
           const SizedBox(height: 16),
           Text(
-            'Elke les, oefening en behaald dagdoel geeft XP.',
+            tr('ranking.ranking_sheet.elke-les-oefening-en-behaald-dagdoel'),
             style: AppTheme.body,
           ),
           const SizedBox(height: 18),
           AppButton(
-            label: 'Klaar',
+            label: tr('ranking.ranking_sheet.klaar'),
             size: AppButtonSize.large,
             onPressed: () => Navigator.of(context).pop(),
           ),
@@ -95,7 +96,7 @@ class _Choice extends StatelessWidget {
 }
 
 String rankingChoiceText(bool participating) =>
-    participating ? 'Anderen zien je naam, je XP en of je Pro hebt.' : 'Je doet niet mee.';
+    participating ? tr('ranking.ranking_sheet.anderen-zien-je-naam-je-xp') : tr('ranking.ranking_sheet.je-doet-niet-mee');
 
 class RankingChoiceButton extends StatelessWidget {
   const RankingChoiceButton({
@@ -111,7 +112,7 @@ class RankingChoiceButton extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.only(bottom: 3),
         child: AppButton(
-          label: value ? 'Niet meer meedoen' : 'Weer meedoen',
+          label: value ? tr('ranking.ranking_sheet.niet-meer-meedoen') : tr('ranking.ranking_sheet.weer-meedoen'),
           kind: AppButtonKind.secondary,
           size: AppButtonSize.small,
           expand: false,

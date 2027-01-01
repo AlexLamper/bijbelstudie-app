@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
 import 'contact_discovery_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Laat vrienden jou ook vinden" - the reader's own number, asked for inside
 /// the contacts flow.
@@ -47,9 +48,9 @@ class _OwnNumberCardState extends ConsumerState<OwnNumberCard> {
     setState(() {
       _busy = false;
       if (ok == null) {
-        _error = 'Dit lijkt geen telefoonnummer. Bijvoorbeeld 06 12345678.';
+        _error = tr('friends.contacts.own_number_card.dit-lijkt-geen-telefoonnummer-bijvoorbeeld-06');
       } else if (!ok) {
-        _error = 'Dat lukte niet. Probeer het zo nog eens.';
+        _error = tr('friends.contacts.own_number_card.dat-lukte-niet-probeer-het-zo');
       } else {
         _done = true;
       }
@@ -70,8 +71,7 @@ class _OwnNumberCardState extends ConsumerState<OwnNumberCard> {
             const SizedBox(width: 10),
             Expanded(
               child: Text(
-                'Je bent vindbaar. Wie jouw nummer heeft, ziet je nu bij '
-                '"Mensen die je misschien kent".',
+                tr('friends.contacts.own_number_card.je-bent-vindbaar-wie-jouw-nummer'),
                 style: AppTheme.caption.copyWith(fontSize: 13, height: 1.45),
               ),
             ),
@@ -90,14 +90,12 @@ class _OwnNumberCardState extends ConsumerState<OwnNumberCard> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'Laat vrienden jou ook vinden',
+            tr('friends.contacts.own_number_card.laat-vrienden-jou-ook-vinden'),
             style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: scheme.onSurface),
           ),
           const SizedBox(height: 4),
           Text(
-            'Vul je eigen nummer in. Wie jou in zijn contacten heeft, ziet dan dat je '
-            'BijbelStudie gebruikt. We bewaren alleen een versleutelde code, je nummer '
-            'zelf is voor niemand te zien.',
+            tr('friends.contacts.own_number_card.vul-je-eigen-nummer-in-wie'),
             style: AppTheme.caption.copyWith(fontSize: 12.5, height: 1.45),
           ),
           const SizedBox(height: 12),
@@ -108,14 +106,14 @@ class _OwnNumberCardState extends ConsumerState<OwnNumberCard> {
             textInputAction: TextInputAction.done,
             onSubmitted: (_) => _save(),
             decoration: InputDecoration(
-              labelText: 'Je telefoonnummer',
+              labelText: tr('friends.contacts.own_number_card.je-telefoonnummer'),
               hintText: '06 12345678',
               errorText: _error,
             ),
           ),
           const SizedBox(height: 12),
           SiteButton(
-            label: 'Vindbaar maken',
+            label: tr('friends.contacts.own_number_card.vindbaar-maken'),
             loading: _busy,
             onPressed: _busy ? null : _save,
           ),

@@ -14,6 +14,7 @@ import '../data/profile_repository.dart';
 import 'profile_activity_feed.dart';
 import 'profile_provider.dart';
 import 'profile_ui.dart';
+import '../../../i18n/i18n.dart';
 
 /// The server refuses anything over this; we stop it on the device first.
 const int _maxAvatarBytes = 2 * 1024 * 1024;
@@ -59,12 +60,12 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
               ? [
                   ProfileRow(
                     icon: LucideIcons.camera,
-                    label: 'Nieuwe foto',
+                    label: tr('profile.profile_avatar_editor.nieuwe-foto'),
                     onTap: () => choose(_AvatarAction.replace),
                   ),
                   ProfileRow(
                     icon: LucideIcons.trash2,
-                    label: 'Foto verwijderen',
+                    label: tr('profile.profile_avatar_editor.foto-verwijderen'),
                     danger: true,
                     onTap: () => choose(_AvatarAction.remove),
                   ),
@@ -72,12 +73,12 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
               : [
                   ProfileRow(
                     icon: LucideIcons.camera,
-                    label: 'Foto maken',
+                    label: tr('profile.profile_avatar_editor.foto-maken'),
                     onTap: () => choose(_AvatarAction.camera),
                   ),
                   ProfileRow(
                     icon: LucideIcons.images,
-                    label: 'Kies uit bibliotheek',
+                    label: tr('profile.profile_avatar_editor.kies-uit-bibliotheek'),
                     onTap: () => choose(_AvatarAction.gallery),
                   ),
                 ],
@@ -106,12 +107,12 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
         children: [
           ProfileRow(
             icon: LucideIcons.camera,
-            label: 'Foto maken',
+            label: tr('profile.profile_avatar_editor.foto-maken'),
             onTap: () => Navigator.of(sheetContext).pop(ImageSource.camera),
           ),
           ProfileRow(
             icon: LucideIcons.images,
-            label: 'Kies uit bibliotheek',
+            label: tr('profile.profile_avatar_editor.kies-uit-bibliotheek'),
             onTap: () => Navigator.of(sheetContext).pop(ImageSource.gallery),
           ),
         ],
@@ -133,8 +134,8 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
     } catch (_) {
       _toast(
         source == ImageSource.camera
-            ? 'De camera is niet beschikbaar. Controleer de toegang in Instellingen.'
-            : 'Je foto\'s zijn niet beschikbaar. Controleer de toegang in Instellingen.',
+            ? tr('profile.profile_avatar_editor.de-camera-is-niet-beschikbaar-controleer')
+            : tr('profile.profile_avatar_editor.je-foto-s-zijn-niet-beschikbaar'),
       );
       return;
     }
@@ -142,7 +143,7 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
 
     final file = File(picked.path);
     if (await file.length() > _maxAvatarBytes) {
-      _toast('Deze foto is te groot (maximaal 2 MB). Kies een kleinere foto.');
+      _toast(tr('profile.profile_avatar_editor.deze-foto-is-te-groot-maximaal'));
       return;
     }
     await _run(() => ref.read(profileRepositoryProvider).uploadAvatar(file));
@@ -160,7 +161,7 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
     } on AvatarException catch (e) {
       _toast(e.message);
     } catch (_) {
-      _toast('Dat is niet gelukt. Controleer je verbinding en probeer het opnieuw.');
+      _toast(tr('profile.profile_avatar_editor.dat-is-niet-gelukt-controleer-je'));
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -174,7 +175,7 @@ class _ProfileAvatarEditorState extends ConsumerState<ProfileAvatarEditor> {
 
     return Semantics(
       button: true,
-      label: _hasPhoto ? 'Profielfoto wijzigen' : 'Profielfoto toevoegen',
+      label: _hasPhoto ? tr('profile.profile_avatar_editor.profielfoto-wijzigen') : tr('profile.profile_avatar_editor.profielfoto-toevoegen'),
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: _onTap,

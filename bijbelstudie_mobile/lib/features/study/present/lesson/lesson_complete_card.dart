@@ -20,6 +20,7 @@ import '../../../progress_tree/present/progress_tree_providers.dart';
 import '../../../profile/domain/profile_stats.dart' show BadgeCatalog;
 import '../../domain/chapter_study_models.dart';
 import '../../domain/lesson_models.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The Dutch label for a raw badge id straight from `xp.newBadges` /
 /// `xp.badges` (`CompletionSummary.fromJson`).
@@ -30,7 +31,7 @@ import '../../domain/lesson_models.dart';
 /// than the id itself: a coded string on a celebration screen would only add
 /// to a reader's doubt about whether the achievement is real.
 String _newBadgeLabel(String id) =>
-    BadgeCatalog.serverBadges[id]?.label ?? 'Nieuwe beloning';
+    BadgeCatalog.serverBadges[id]?.label ?? tr('study.lesson.lesson_complete_card.nieuwe-beloning');
 
 /// What a finished lesson looks like: what it earned, where the level stands
 /// now, and the way on.
@@ -129,7 +130,7 @@ class LessonCompleteCard extends ConsumerWidget {
         ? chapterStudyRoute(summary.chapterNextBook!, summary.chapterNextChapter!)
         : chapter.next?.route;
 
-    final eyebrow = repeat ? 'Hoofdstuk opnieuw bestudeerd' : 'Hoofdstuk bestudeerd';
+    final eyebrow = repeat ? tr('study.lesson.lesson_complete_card.hoofdstuk-opnieuw-bestudeerd') : tr('study.lesson.lesson_complete_card.hoofdstuk-bestudeerd');
     final accentText = AppTheme.tealStrong;
 
     final gained = repeat ? 0 : summary.xpAwarded;
@@ -144,18 +145,17 @@ class LessonCompleteCard extends ConsumerWidget {
     );
 
     final detail = StringBuffer(
-      '${lesson.passage.reference} gelezen in '
-      '${formatStudyMinutes(lesson.estimatedMinutes)}.',
+      tr('study.lesson.lesson_complete_card.gelezen-in', {'reference': lesson.passage.reference, 'estimatedMinutes': formatStudyMinutes(lesson.estimatedMinutes)}),
     );
     if (tree != null && !repeat) {
       detail.write(
-        ' Nog ${tree.xpToNextLevel} XP tot niveau ${tree.level + 1}.',
+        tr('study.lesson.lesson_complete_card.nog-xp-tot-niveau', {'xpToNextLevel': tree.xpToNextLevel, 'level': tree.level + 1}),
       );
     }
     detail.write(
       chapter.isWholeBook
-          ? ' ${chapter.ref.bookName} heeft één hoofdstuk, dus je hebt het hele boek bestudeerd.'
-          : ' Telt mee voor de studie ${chapter.ref.bookName}.',
+          ? tr('study.lesson.lesson_complete_card.heeft-een-hoofdstuk-dus-je-hebt', {'bookName': chapter.ref.bookName})
+          : tr('study.lesson.lesson_complete_card.telt-mee-voor-de-studie', {'bookName': chapter.ref.bookName}),
     );
 
     final sections = <Widget>[
@@ -204,7 +204,7 @@ class LessonCompleteCard extends ConsumerWidget {
               children: [
                 _Figure(
                   value: grew ? '+$gained' : '-',
-                  label: repeat ? 'telde al mee' : 'XP',
+                  label: repeat ? tr('study.lesson.lesson_complete_card.telde-al-mee') : tr('study.lesson.lesson_complete_card.xp'),
                   color: accentText,
                 ),
                 if (quizScore != null && quizTotal != null)
@@ -216,7 +216,7 @@ class LessonCompleteCard extends ConsumerWidget {
                 if (streak > 0)
                   _Figure(
                     value: '$streak',
-                    label: streak == 1 ? 'dag op rij' : 'dagen op rij',
+                    label: streak == 1 ? tr('study.lesson.lesson_complete_card.dag-op-rij') : tr('study.lesson.lesson_complete_card.dagen-op-rij'),
                     divided: true,
                   ),
               ],
@@ -236,7 +236,7 @@ class LessonCompleteCard extends ConsumerWidget {
             spacing: 8,
             runSpacing: 8,
             children: [
-              if (summary.levelledUp) SiteBadge.vermilion('Nieuw niveau'),
+              if (summary.levelledUp) SiteBadge.vermilion(tr('study.lesson.lesson_complete_card.nieuw-niveau')),
               for (final badge in summary.newBadges)
                 SiteBadge.teal(_newBadgeLabel(badge)),
             ],
@@ -262,14 +262,14 @@ class LessonCompleteCard extends ConsumerWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Je toepassing is bewaard als notitie',
+                        tr('study.lesson.lesson_complete_card.je-toepassing-is-bewaard-als-notitie'),
                         style: AppTheme.bodyStrong,
                       ),
                       if (practicesDone > 0)
                         Text(
                           practicesDone == 1
-                              ? 'Plus één voornemen voor deze week'
-                              : 'Plus $practicesDone voornemens voor deze week',
+                              ? tr('study.lesson.lesson_complete_card.plus-een-voornemen-voor-deze-week')
+                              : tr('study.lesson.lesson_complete_card.plus-voornemens-voor-deze-week', {'practicesDone': practicesDone}),
                           style: AppTheme.caption,
                         ),
                     ],
@@ -322,7 +322,7 @@ class LessonCompleteCard extends ConsumerWidget {
                 ...[
                   if (nextChapterRoute != null)
                     SiteButton(
-                      label: 'Volgend hoofdstuk bestuderen',
+                      label: tr('study.lesson.lesson_complete_card.volgend-hoofdstuk-bestuderen'),
                       height: 50,
                       onPressed: () => context.replace(nextChapterRoute),
                     ),
@@ -330,8 +330,8 @@ class LessonCompleteCard extends ConsumerWidget {
                     const SizedBox(height: 10),
                     SiteOutlineButton(
                       label: chapter.enrolled
-                          ? 'Naar de studie ${chapter.ref.bookName}'
-                          : 'Heel ${chapter.ref.bookName} als studie volgen',
+                          ? tr('study.lesson.lesson_complete_card.naar-de-studie', {'bookName': chapter.ref.bookName})
+                          : tr('study.lesson.lesson_complete_card.heel-als-studie-volgen', {'bookName': chapter.ref.bookName}),
                       height: 46,
                       onPressed: () => context.push('/studies/${chapter.followStudyId}'),
                     ),
@@ -345,7 +345,7 @@ class LessonCompleteCard extends ConsumerWidget {
                       child: Padding(
                         padding: const EdgeInsets.symmetric(vertical: 8),
                         child: Text(
-                          'Terug naar lezen',
+                          tr('study.lesson.lesson_complete_card.terug-naar-lezen'),
                           textAlign: TextAlign.center,
                           style: AppTheme.bodyStrong.copyWith(
                             color: AppTheme.inkMuted,
@@ -371,8 +371,8 @@ class LessonCompleteCard extends ConsumerWidget {
     required String lessonTitle,
   }) {
     if (level == null) return lessonTitle;
-    if (repeat) return 'Deze les telde al mee';
-    if (levelledUp) return 'Je bent nu niveau $level';
+    if (repeat) return tr('study.lesson.lesson_complete_card.deze-les-telde-al-mee');
+    if (levelledUp) return tr('study.lesson.lesson_complete_card.je-bent-nu-niveau', {'level': level});
     return lessonTitle;
   }
 }
@@ -495,7 +495,7 @@ class _LessonDone extends ConsumerWidget {
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       LearnEyebrow(
-                        summary.studyCompleted ? 'Studie afgerond' : 'Les ${lesson.day} van $total afgerond',
+                        summary.studyCompleted ? tr('study.lesson.lesson_complete_card.studie-afgerond') : tr('study.lesson.lesson_complete_card.les-van-afgerond', {'day': lesson.day, 'total': total}),
                         center: true,
                       ),
                       const SizedBox(height: 6),
@@ -506,8 +506,7 @@ class _LessonDone extends ConsumerWidget {
                       ),
                       const SizedBox(height: 6),
                       Text(
-                        '${lesson.passage.reference} gelezen'
-                        '${minutes != null && minutes > 0 ? ' in $minutes ${minutes == 1 ? 'minuut' : 'minuten'}' : ''}.',
+                        tr('study.lesson.lesson_complete_card.gelezen', {'reference': lesson.passage.reference, 'minuten': minutes != null && minutes > 0 ? tr('study.lesson.lesson_complete_card.in', {'minutes': minutes, 'minuten': minutes == 1 ? tr('study.lesson.lesson_complete_card.minuut') : tr('study.lesson.lesson_complete_card.minuten')}) : ''}),
                         textAlign: TextAlign.center,
                         style: AppTheme.bodyMuted,
                       ),
@@ -518,7 +517,7 @@ class _LessonDone extends ConsumerWidget {
                           spacing: 8,
                           runSpacing: 8,
                           children: [
-                            if (summary.levelledUp) SiteBadge.vermilion('Nieuw niveau'),
+                            if (summary.levelledUp) SiteBadge.vermilion(tr('study.lesson.lesson_complete_card.nieuw-niveau')),
                             for (final badge in summary.newBadges) SiteBadge.teal(_newBadgeLabel(badge)),
                           ],
                         ),
@@ -528,7 +527,7 @@ class _LessonDone extends ConsumerWidget {
                       Row(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          tile(number(summary.xpAwarded > 0 ? '+${summary.xpAwarded}' : '0'), 'XP verdiend'),
+                          tile(number(summary.xpAwarded > 0 ? '+${summary.xpAwarded}' : '0'), tr('study.lesson.lesson_complete_card.xp-verdiend')),
                           const SizedBox(width: 10),
                           if (streak > 0) ...[
                             tile(
@@ -540,13 +539,13 @@ class _LessonDone extends ConsumerWidget {
                                   number('$streak'),
                                 ],
                               ),
-                              streak == 1 ? 'dag op rij' : 'dagen op rij',
+                              streak == 1 ? tr('study.lesson.lesson_complete_card.dag-op-rij') : tr('study.lesson.lesson_complete_card.dagen-op-rij'),
                             ),
                             const SizedBox(width: 10),
                           ],
                           tile(
                             number(hasQuiz ? '$quizScore/$quizTotal' : '$lessons/$total'),
-                            hasQuiz ? 'goed' : 'lessen af',
+                            hasQuiz ? tr('study.lesson.lesson_complete_card.goed') : tr('study.lesson.lesson_complete_card.lessen-af'),
                           ),
                         ],
                       ),
@@ -559,7 +558,7 @@ class _LessonDone extends ConsumerWidget {
                                 Expanded(child: Text(lesson.studyTitle, style: AppTheme.bodyStrong)),
                                 const SizedBox(width: 8),
                                 Text(
-                                  '$lessons van $total lessen',
+                                  tr('study.lesson.lesson_complete_card.van-lessen', {'lessons': lessons, 'total': total}),
                                   style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
                                 ),
                               ],
@@ -577,7 +576,7 @@ class _LessonDone extends ConsumerWidget {
                             size: 17,
                             color: AppTheme.tealStrong,
                           ),
-                          label: const Text('Je antwoord staat bij je notities'),
+                          label: Text(tr('study.lesson.lesson_complete_card.je-antwoord-staat-bij-je-notities')),
                         ),
                       const SizedBox(height: 12),
                     ],
@@ -595,7 +594,7 @@ class _LessonDone extends ConsumerWidget {
               mainAxisSize: MainAxisSize.min,
               children: [
                 LearnButton(
-                  label: 'Verder',
+                  label: tr('study.lesson.lesson_complete_card.verder'),
                   trailing: Icons.arrow_forward,
                   onPressed: () async {
                     if (streak > 0) await showReeksSheet(context, ref);
@@ -603,7 +602,7 @@ class _LessonDone extends ConsumerWidget {
                   },
                 ),
                 const SizedBox(height: 6),
-                LearnButton(label: 'Terug naar mijn pad', kind: LearnBtnKind.text, onPressed: onClose),
+                LearnButton(label: tr('study.lesson.lesson_complete_card.terug-naar-mijn-pad'), kind: LearnBtnKind.text, onPressed: onClose),
               ],
             ),
           ),
@@ -702,7 +701,7 @@ class _LevelHero extends StatelessWidget {
         const SizedBox(height: 10),
         ExcludeSemantics(
           child: Text(
-            'Niveau',
+            tr('study.lesson.lesson_complete_card.niveau'),
             style: AppTheme.caption.copyWith(color: AppTheme.inkMuted),
           ),
         ),
@@ -729,7 +728,7 @@ class _DoneControls extends StatelessWidget {
           children: [
             if (onClose != null)
               IconButton(
-                tooltip: 'Les sluiten',
+                tooltip: tr('study.lesson.lesson_complete_card.les-sluiten'),
                 icon: LucideIcon(
                   LucideIcons.x,
                   size: 24,
@@ -740,7 +739,7 @@ class _DoneControls extends StatelessWidget {
             const Spacer(),
             if (onOpenAssistant != null)
               IconButton(
-                tooltip: 'AI-assistent',
+                tooltip: tr('study.lesson.lesson_complete_card.ai-assistent'),
                 icon: LucideIcon(
                   LucideIcons.bot,
                   size: 21,

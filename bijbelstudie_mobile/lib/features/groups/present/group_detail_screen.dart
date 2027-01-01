@@ -9,6 +9,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/user_avatar.dart';
 import '../../friends/present/friends_kit.dart';
 import '../data/groups_repository.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/groepen/[id]` - the group's wall, its roster, and the invite code.
 class GroupDetailScreen extends ConsumerStatefulWidget {
@@ -42,7 +43,7 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Bericht niet verstuurd.')),
+          SnackBar(content: Text(tr('groups.group_detail_screen.bericht-niet-verstuurd'))),
         );
       }
     }
@@ -71,10 +72,10 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
     return Scaffold(
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: FriendsHeader(
-        title: detail.value?.group.name ?? 'Groep',
+        title: detail.value?.group.name ?? tr('groups.group_detail_screen.groep'),
         actions: [
           PopupMenuButton<String>(
-            tooltip: 'Meer',
+            tooltip: tr('groups.group_detail_screen.meer'),
             icon: LucideIcon(LucideIcons.ellipsis, size: 20, color: AppTheme.inkMuted),
             position: PopupMenuPosition.under,
             color: AppTheme.surface,
@@ -92,7 +93,7 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
                   children: [
                     LucideIcon(LucideIcons.logOut, size: 19, color: AppTheme.inkMuted),
                     const SizedBox(width: 12),
-                    const Text('Groep verlaten'),
+                    Text(tr('groups.group_detail_screen.groep-verlaten')),
                   ],
                 ),
               ),
@@ -104,7 +105,7 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
         loading: () => const AppLoader(),
         error: (error, _) => AppEmptyState(
           icon: Icons.wifi_off_outlined,
-          title: 'Groep niet geladen',
+          title: tr('groups.group_detail_screen.groep-niet-geladen'),
           description: '$error',
         ),
         data: (data) => Column(
@@ -114,16 +115,16 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
             Expanded(
               child: messages.when(
                 loading: () => const AppLoader(),
-                error: (_, __) => const AppEmptyState(
+                error: (_, __) => AppEmptyState(
                   icon: Icons.forum_outlined,
-                  title: 'Berichten niet geladen',
-                  description: 'Controleer je verbinding.',
+                  title: tr('groups.group_detail_screen.berichten-niet-geladen'),
+                  description: tr('groups.group_detail_screen.controleer-je-verbinding'),
                 ),
                 data: (list) => list.isEmpty
-                    ? const AppEmptyState(
+                    ? AppEmptyState(
                         icon: Icons.forum_outlined,
-                        title: 'Nog geen berichten',
-                        description: 'Schrijf het eerste bericht van deze groep.',
+                        title: tr('groups.group_detail_screen.nog-geen-berichten'),
+                        description: tr('groups.group_detail_screen.schrijf-het-eerste-bericht-van-deze'),
                       )
                     : ListView.builder(
                         reverse: true,
@@ -149,15 +150,15 @@ class _GroupDetailScreenState extends ConsumerState<GroupDetailScreen> {
                         maxLines: 4,
                         textInputAction: TextInputAction.send,
                         onSubmitted: (_) => _send(),
-                        decoration: const InputDecoration(
-                          hintText: 'Schrijf een bericht…',
+                        decoration: InputDecoration(
+                          hintText: tr('groups.group_detail_screen.schrijf-een-bericht'),
                           isDense: true,
                         ),
                       ),
                     ),
                     const SizedBox(width: 8),
                     AppButton(
-                      label: 'Plaatsen',
+                      label: tr('groups.group_detail_screen.plaatsen'),
                       expand: false,
                       onPressed: _sending ? null : _send,
                     ),
@@ -200,11 +201,11 @@ class _GroupHeader extends StatelessWidget {
             children: [
               SiteBadge.neutral(
                 '${group.memberCount} '
-                '${group.memberCount == 1 ? 'lid' : 'leden'}',
+                '${group.memberCount == 1 ? tr('groups.group_detail_screen.lid') : tr('groups.group_detail_screen.leden')}',
               ),
               if (group.assignment != null)
                 SiteBadge.teal(
-                  'Deze week: ${group.assignment}',
+                  tr('groups.group_detail_screen.deze-week', {'assignment': group.assignment}),
                   icon: Icons.assignment_outlined,
                 ),
               if (group.inviteCode != null)
@@ -213,12 +214,12 @@ class _GroupHeader extends StatelessWidget {
                   onTap: () {
                     Clipboard.setData(ClipboardData(text: group.inviteCode!));
                     ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('Uitnodigingscode gekopieerd')),
+                      SnackBar(content: Text(tr('groups.group_detail_screen.uitnodigingscode-gekopieerd'))),
                     );
                   },
                   borderRadius: BorderRadius.circular(AppTheme.radiusPill),
                   child: SiteBadge(
-                    'Code ${group.inviteCode}',
+                    tr('groups.group_detail_screen.code', {'inviteCode': group.inviteCode}),
                     icon: Icons.copy_outlined,
                     foreground: AppTheme.inkMuted,
                   ),
@@ -241,7 +242,7 @@ class _GroupHeader extends StatelessWidget {
                     image: member.image,
                     size: 24,
                   ),
-                  label: Text(member.isSelf ? 'Jij' : member.name),
+                  label: Text(member.isSelf ? tr('groups.group_detail_screen.jij') : member.name),
                 );
               },
             ),
@@ -291,7 +292,7 @@ class _MessageBubble extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 2, bottom: 4),
                 child: Text(
-                  isPrayer ? 'GEBEDSVERZOEK' : 'AANKONDIGING',
+                  isPrayer ? tr('groups.group_detail_screen.gebedsverzoek') : tr('groups.group_detail_screen.aankondiging'),
                   style: AppTheme.overline.copyWith(
                     color: message.isSelf
                         ? Colors.white.withValues(alpha: 0.85)

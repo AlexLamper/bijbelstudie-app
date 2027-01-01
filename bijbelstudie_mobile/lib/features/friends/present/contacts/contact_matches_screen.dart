@@ -12,6 +12,7 @@ import 'contact_discovery_providers.dart';
 import 'contact_invite_section.dart';
 import 'contact_invites.dart';
 import 'own_number_card.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Vind je vrienden" - what connecting the contacts turns up, in three
 /// sections, the way the owner chose it ("alleen voorgestelde mensen", not the
@@ -46,7 +47,7 @@ class ContactMatchesScreen extends ConsumerWidget {
     final state = ref.watch(contactDiscoveryProvider);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Vind je vrienden')),
+      appBar: AppBar(title: Text(tr('friends.contacts.contact_matches_screen.vind-je-vrienden'))),
       body: SafeArea(child: _Body(state: state)),
     );
   }
@@ -77,13 +78,12 @@ class _Body extends ConsumerWidget {
 
       // Switched off server-side. Not a fault, so not an error card.
       case ContactDiscoveryStage.unavailable:
-        return const _WithFallback(
+        return _WithFallback(
           children: [
             AppEmptyState(
-              title: 'Dit kan nu niet',
+              title: tr('friends.contacts.contact_matches_screen.dit-kan-nu-niet'),
               description:
-                  'Zoeken via contacten is op dit moment niet beschikbaar. Je kunt wel '
-                  'iemand uitnodigen met een link of code.',
+                  tr('friends.contacts.contact_matches_screen.zoeken-via-contacten-is-op-dit'),
               icon: Icons.contacts_outlined,
             ),
           ],
@@ -96,11 +96,9 @@ class _Body extends ConsumerWidget {
         return _WithFallback(
           children: [
             AppEmptyState(
-              title: 'Geen toegang tot contacten',
+              title: tr('friends.contacts.contact_matches_screen.geen-toegang-tot-contacten'),
               description:
-                  'Zonder toegang kunnen we niet zien wie de app al gebruikt. Op een '
-                  'iPhone kun je dit alleen weer aanzetten in de instellingen. De '
-                  'Vriendenkring werkt ook met een uitnodigingslink of code.',
+                  tr('friends.contacts.contact_matches_screen.zonder-toegang-kunnen-we-niet-zien'),
               icon: Icons.lock_outline,
               action: _TwoWaysOut(
                 retry: controller.startMatch,
@@ -114,13 +112,12 @@ class _Body extends ConsumerWidget {
         return _WithFallback(
           children: [
             AppEmptyState(
-              title: 'Toegang staat uit',
+              title: tr('friends.contacts.contact_matches_screen.toegang-staat-uit'),
               description:
-                  'Contacten staat voor BijbelStudie uit in de instellingen van je '
-                  'telefoon. Je kunt het daar weer aanzetten.',
+                  tr('friends.contacts.contact_matches_screen.contacten-staat-voor-bijbelstudie-uit-in'),
               icon: Icons.settings_outlined,
               action: SiteButton(
-                label: 'Open instellingen',
+                label: tr('friends.contacts.contact_matches_screen.open-instellingen'),
                 expand: false,
                 onPressed: controller.openSystemSettings,
               ),
@@ -129,13 +126,12 @@ class _Body extends ConsumerWidget {
         );
 
       case ContactDiscoveryStage.emptyAddressBook:
-        return const _WithFallback(
+        return _WithFallback(
           children: [
             AppEmptyState(
-              title: 'Niets om te vergelijken',
+              title: tr('friends.contacts.contact_matches_screen.niets-om-te-vergelijken'),
               description:
-                  'In je contacten staan geen telefoonnummers of e-mailadressen die we '
-                  'kunnen vergelijken.',
+                  tr('friends.contacts.contact_matches_screen.in-je-contacten-staan-geen-telefoonnummers'),
               icon: Icons.contact_page_outlined,
             ),
           ],
@@ -150,8 +146,8 @@ class _Body extends ConsumerWidget {
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
           children: [
             AppEmptyState(
-              title: 'Dat lukte niet',
-              description: state.message ?? 'Probeer het zo nog eens.',
+              title: tr('friends.contacts.contact_matches_screen.dat-lukte-niet'),
+              description: state.message ?? tr('friends.contacts.contact_matches_screen.probeer-het-zo-nog-eens'),
               icon: Icons.error_outline,
               action: state.offerSettings
                   ? _TwoWaysOut(
@@ -159,7 +155,7 @@ class _Body extends ConsumerWidget {
                       settings: controller.openSystemSettings,
                     )
                   : SiteButton(
-                      label: 'Opnieuw proberen',
+                      label: tr('friends.contacts.contact_matches_screen.opnieuw-proberen'),
                       expand: false,
                       onPressed: controller.startMatch,
                     ),
@@ -191,7 +187,7 @@ class _WithFallback extends StatelessWidget {
         ...children,
         const SizedBox(height: 20),
         Text(
-          'Of nodig iemand uit met je link of code.',
+          tr('friends.contacts.contact_matches_screen.of-nodig-iemand-uit-met-je'),
           style: AppTheme.caption.copyWith(fontSize: 13),
         ),
         const SizedBox(height: 10),
@@ -214,7 +210,7 @@ class _Working extends StatelessWidget {
         children: [
           const AppLoader(),
           const SizedBox(height: 14),
-          Text('We kijken wie je kent...', style: AppTheme.caption.copyWith(fontSize: 13)),
+          Text(tr('friends.contacts.contact_matches_screen.we-kijken-wie-je-kent'), style: AppTheme.caption.copyWith(fontSize: 13)),
         ],
       ),
     );
@@ -237,9 +233,9 @@ class _TwoWaysOut extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        SiteButton(label: 'Opnieuw proberen', expand: false, onPressed: retry),
+        SiteButton(label: tr('friends.contacts.contact_matches_screen.opnieuw-proberen'), expand: false, onPressed: retry),
         const SizedBox(height: 6),
-        TextButton(onPressed: settings, child: const Text('Open instellingen')),
+        TextButton(onPressed: settings, child: Text(tr('friends.contacts.contact_matches_screen.open-instellingen'))),
       ],
     );
   }
@@ -263,18 +259,18 @@ class _MatchList extends ConsumerWidget {
       children: [
         Text(
           count == 0
-              ? 'Er is nog niets verstuurd. Kies zelf wie je toevoegt of uitnodigt.'
-              : 'Er is nog niets verstuurd. Voeg toe wie je wilt.',
+              ? tr('friends.contacts.contact_matches_screen.er-is-nog-niets-verstuurd-kies')
+              : tr('friends.contacts.contact_matches_screen.er-is-nog-niets-verstuurd-voeg'),
           style: AppTheme.caption.copyWith(fontSize: 13),
         ),
         const SizedBox(height: 16),
         SectionHeader(
-          title: 'In je contacten',
+          title: tr('friends.contacts.contact_matches_screen.in-je-contacten'),
           description: count == 0
               ? null
               : (count == 1
-                    ? 'Eén van je contacten gebruikt BijbelStudie al.'
-                    : '$count van je contacten gebruiken BijbelStudie al.'),
+                    ? tr('friends.contacts.contact_matches_screen.een-van-je-contacten-gebruikt-bijbelstudie')
+                    : tr('friends.contacts.contact_matches_screen.van-je-contacten-gebruiken-bijbelstudie-al', {'count': count})),
         ),
         const SizedBox(height: 10),
         if (count == 0)
@@ -282,10 +278,8 @@ class _MatchList extends ConsumerWidget {
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
             child: Text(
               alertsOn
-                  ? 'Nog niemand uit je contacten gevonden. Komt er iemand bij die vindbaar '
-                        'is, dan krijg je een melding.'
-                  : 'Nog niemand uit je contacten gevonden. Alleen mensen die vindbaar zijn, '
-                        'zie je hier.',
+                  ? tr('friends.contacts.contact_matches_screen.nog-niemand-uit-je-contacten-gevonden')
+                  : tr('friends.contacts.contact_matches_screen.nog-niemand-uit-je-contacten-gevonden-2'),
               style: AppTheme.caption.copyWith(fontSize: 13, height: 1.45),
             ),
           )
@@ -337,7 +331,7 @@ class _ContactMatchRowState extends ConsumerState<ContactMatchRow> {
     AppTheme.dependOn(context);
     final scheme = Theme.of(context).colorScheme;
     final match = widget.match;
-    final name = match.name.isEmpty ? 'Iemand uit je contacten' : match.name;
+    final name = match.name.isEmpty ? tr('friends.contacts.contact_matches_screen.iemand-uit-je-contacten') : match.name;
 
     return AppCard(
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
@@ -374,14 +368,14 @@ class _ContactMatchRowState extends ConsumerState<ContactMatchRow> {
                 Icon(Icons.check, size: 16, color: AppTheme.teal),
                 const SizedBox(width: 4),
                 Text(
-                  'Verzoek verstuurd',
+                  tr('friends.contacts.contact_matches_screen.verzoek-verstuurd'),
                   style: AppTheme.caption.copyWith(fontSize: 12.5, color: AppTheme.teal),
                 ),
               ],
             )
           else
             SiteButton(
-              label: 'Toevoegen',
+              label: tr('friends.contacts.contact_matches_screen.toevoegen'),
               expand: false,
               height: 38,
               loading: _busy,

@@ -37,6 +37,7 @@ import 'lesson_steps.dart';
 import 'step_context.dart';
 import 'step_depth.dart';
 import 'step_quiz.dart';
+import '../../../../i18n/i18n.dart';
 
 /// One lesson, start to finish.
 ///
@@ -407,8 +408,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     if (mustConfirm) {
       final leave = await showStopLessonSheet(
         context,
-        title: 'Les verlaten?',
-        body: 'Je voortgang is bewaard. Je kunt later verder waar je nu bent.',
+        title: tr('study.lesson.lesson_screen.les-verlaten'),
+        body: tr('study.lesson.lesson_screen.je-voortgang-is-bewaard-je-kunt'),
       );
       if (!leave) return;
     }
@@ -479,7 +480,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       return Column(
         children: [
           _TopBar(
-            title: 'Les',
+            title: tr('study.lesson.lesson_screen.les'),
             subtitle: null,
             onClose: () => _close(null),
             onTapTitle: null,
@@ -493,7 +494,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     return Column(
       children: [
         _TopBar(
-          title: 'Les',
+          title: tr('study.lesson.lesson_screen.les'),
           subtitle: null,
           onClose: () => _close(null),
           onTapTitle: null,
@@ -505,12 +506,12 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
             icon: needsEnrollment
                 ? Icons.lock_outline
                 : Icons.wifi_off_outlined,
-            title: needsEnrollment ? 'Nog niet gestart' : 'Les niet geladen',
+            title: needsEnrollment ? tr('study.lesson.lesson_screen.nog-niet-gestart') : tr('study.lesson.lesson_screen.les-niet-geladen'),
             description: error is LessonException
                 ? error.message
-                : 'Controleer je verbinding en probeer het opnieuw.',
+                : tr('study.lesson.lesson_screen.controleer-je-verbinding-en-probeer-het'),
             action: SiteButton(
-              label: needsEnrollment ? 'Naar de studie' : 'Opnieuw proberen',
+              label: needsEnrollment ? tr('study.lesson.lesson_screen.naar-de-studie') : tr('study.lesson.lesson_screen.opnieuw-proberen'),
               expand: false,
               onPressed: needsEnrollment
                   ? () => context.go('/studies/${widget.studyId}')
@@ -525,7 +526,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   Widget _shell(LessonPayload lesson, LessonCursor cursor) {
     final steps = lesson.steps;
     if (steps.isEmpty) {
-      return _error(const LessonException('Deze les heeft nog geen stappen.'));
+      return _error(LessonException(tr('study.lesson.lesson_screen.deze-les-heeft-nog-geen-stappen')));
     }
     // The step under the cursor can only disappear if a refetched payload
     // stopped sending it; opening on the first step beats rendering nothing.
@@ -552,11 +553,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       children: [
         _TopBar(
           title: widget.chapter != null
-              ? '${widget.chapter!.ref.label} · Losse studie'
+              ? tr('study.lesson.lesson_screen.losse-studie', {'label': widget.chapter!.ref.label})
               : lesson.title,
           subtitle: widget.chapter != null
-              ? 'stap ${index + 1} van ${steps.length}'
-              : 'Les ${lesson.day} van ${lesson.lessonsTotal} · stap ${index + 1} van ${steps.length}',
+              ? tr('study.lesson.lesson_screen.stap-van', {'index': index + 1, 'steps': steps.length})
+              : tr('study.lesson.lesson_screen.les-van-stap-van', {'day': lesson.day, 'lessonsTotal': lesson.lessonsTotal, 'index': index + 1, 'steps': steps.length}),
           onClose: () => _close(lesson),
           onTapTitle: widget.chapter != null
               ? () => _openChapterNavigator(widget.chapter!)
@@ -752,7 +753,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                       ),
                       const SizedBox(width: 8),
                       Expanded(
-                        child: Text('AI-assistent', style: AppTheme.bodyStrong),
+                        child: Text(tr('study.lesson.lesson_screen.ai-assistent'), style: AppTheme.bodyStrong),
                       ),
                       IconButton(
                         onPressed: () => Navigator.of(sheetContext).pop(),
@@ -761,7 +762,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                           size: 20,
                           color: AppTheme.inkMuted,
                         ),
-                        tooltip: 'Sluiten',
+                        tooltip: tr('study.lesson.lesson_screen.sluiten'),
                       ),
                     ],
                   ),
@@ -795,7 +796,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
             shrinkWrap: true,
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
             children: [
-              const Eyebrow('Losse studie'),
+              Eyebrow(tr('study.lesson.lesson_screen.losse-studie-2')),
               const SizedBox(height: 10),
               if (chapter.previous != null)
                 ListTile(
@@ -805,7 +806,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                     size: 20,
                     color: AppTheme.inkMuted,
                   ),
-                  title: Text('Vorig hoofdstuk', style: AppTheme.bodyStrong),
+                  title: Text(tr('study.lesson.lesson_screen.vorig-hoofdstuk'), style: AppTheme.bodyStrong),
                   subtitle: Text(
                     chapter.previous!.label,
                     style: AppTheme.caption,
@@ -820,7 +821,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                     size: 20,
                     color: AppTheme.inkMuted,
                   ),
-                  title: Text('Volgend hoofdstuk', style: AppTheme.bodyStrong),
+                  title: Text(tr('study.lesson.lesson_screen.volgend-hoofdstuk'), style: AppTheme.bodyStrong),
                   subtitle: Text(chapter.next!.label, style: AppTheme.caption),
                   onTap: () => go(chapter.next!.route),
                 ),
@@ -834,8 +835,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   ),
                   title: Text(
                     chapter.enrolled
-                        ? 'Naar de studie ${chapter.ref.bookName}'
-                        : 'Heel ${chapter.ref.bookName} als studie volgen',
+                        ? tr('study.lesson.lesson_screen.naar-de-studie-2', {'bookName': chapter.ref.bookName})
+                        : tr('study.lesson.lesson_screen.heel-als-studie-volgen', {'bookName': chapter.ref.bookName}),
                     style: AppTheme.bodyStrong,
                   ),
                   onTap: () {
@@ -864,7 +865,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
           shrinkWrap: true,
           padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
           children: [
-            const Eyebrow('De lessen'),
+            Eyebrow(tr('study.lesson.lesson_screen.de-lessen')),
             const SizedBox(height: 10),
             for (final entry in lesson.outline)
               _NavigatorRow(
@@ -924,7 +925,7 @@ class _TopBar extends StatelessWidget {
                   size: 24,
                   color: AppTheme.inkMuted,
                 ),
-                tooltip: 'Les sluiten',
+                tooltip: tr('study.lesson.lesson_screen.les-sluiten'),
               ),
               Expanded(
                 child: InkWell(
@@ -962,7 +963,7 @@ class _TopBar extends StatelessWidget {
                     size: 23,
                     color: AppTheme.inkMuted,
                   ),
-                  tooltip: 'Vertaling en weergave',
+                  tooltip: tr('study.lesson.lesson_screen.vertaling-en-weergave'),
                 ),
               if (onOpenAssistant != null)
                 IconButton(
@@ -972,7 +973,7 @@ class _TopBar extends StatelessWidget {
                     size: 21,
                     color: AppTheme.inkMuted,
                   ),
-                  tooltip: 'Vraag de AI-assistent',
+                  tooltip: tr('study.lesson.lesson_screen.vraag-de-ai-assistent'),
                 ),
               // With nothing on the right, the close button alone would pull
               // the title off centre, so its width is made up here. With a
@@ -1100,7 +1101,7 @@ class _Footer extends StatelessWidget {
                       ? AppTheme.inkMuted
                       : AppTheme.ruleStrong,
                 ),
-                tooltip: 'Vorige stap',
+                tooltip: tr('study.lesson.lesson_screen.vorige-stap'),
               ),
               Expanded(
                 child: Text(
@@ -1113,12 +1114,12 @@ class _Footer extends StatelessWidget {
                 width: 150,
                 child: skip
                     ? SiteOutlineButton(
-                        label: 'Overslaan',
+                        label: tr('study.lesson.lesson_screen.overslaan'),
                         height: 44,
                         onPressed: busy ? null : onNext,
                       )
                     : SiteButton(
-                        label: isLast ? 'Les afronden' : 'Volgende',
+                        label: isLast ? tr('study.lesson.lesson_screen.les-afronden') : tr('study.lesson.lesson_screen.volgende'),
                         trailingIcon: isLast
                             ? Icons.check
                             : Icons.arrow_forward,
@@ -1208,7 +1209,7 @@ class _NavigatorRow extends StatelessWidget {
               ],
             ),
           ),
-          if (isCurrent) SiteBadge.teal('Nu'),
+          if (isCurrent) SiteBadge.teal(tr('study.lesson.lesson_screen.nu')),
         ],
       ),
     );
@@ -1234,7 +1235,7 @@ class ChapterLessonScreen extends ConsumerWidget {
     final key = chapterKey;
     if (key == null) {
       return _ChapterError(
-        message: 'Dit hoofdstuk bestaat niet.',
+        message: tr('study.lesson.lesson_screen.dit-hoofdstuk-bestaat-niet'),
         onRetry: null,
       );
     }
@@ -1253,7 +1254,7 @@ class ChapterLessonScreen extends ConsumerWidget {
           error: (error, _) => _ChapterError(
             message: error is LessonException
                 ? error.message
-                : 'Controleer je verbinding en probeer het opnieuw.',
+                : tr('study.lesson.lesson_screen.controleer-je-verbinding-en-probeer-het'),
             onRetry: () => ref.invalidate(chapterStudyProvider(key)),
             personalLimit: error is LessonException && error.personalLimit,
           ),
@@ -1297,7 +1298,7 @@ class _ChapterError extends StatelessWidget {
       body: Column(
         children: [
           _TopBar(
-            title: 'Losse studie',
+            title: tr('study.lesson.lesson_screen.losse-studie-2'),
             subtitle: null,
             onClose: close,
             onTapTitle: null,
@@ -1310,10 +1311,10 @@ class _ChapterError extends StatelessWidget {
             Expanded(
               child: AppEmptyState(
                 icon: Icons.wifi_off_outlined,
-                title: 'Hoofdstuk niet geladen',
+                title: tr('study.lesson.lesson_screen.hoofdstuk-niet-geladen'),
                 description: message,
                 action: SiteButton(
-                  label: onRetry != null ? 'Opnieuw proberen' : 'Terug',
+                  label: onRetry != null ? tr('study.lesson.lesson_screen.opnieuw-proberen') : tr('study.lesson.lesson_screen.terug'),
                   expand: false,
                   onPressed: onRetry ?? close,
                 ),

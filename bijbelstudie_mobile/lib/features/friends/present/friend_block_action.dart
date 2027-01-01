@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../data/friends_repository.dart';
 import 'friends_kit.dart';
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// Asks whether to block [name], and blocks them when the answer is yes.
 ///
@@ -21,16 +22,14 @@ Future<bool> confirmAndBlockFriend(
   required String name,
 }) async {
   if (userId.isEmpty) return false;
-  final who = name.trim().isEmpty ? 'Deze persoon' : name.trim();
+  final who = name.trim().isEmpty ? tr('friends.friend_block_action.deze-persoon') : name.trim();
 
   final confirmed = await askFriendsConfirm(
     context,
-    title: 'Blokkeren?',
+    title: tr('friends.friend_block_action.blokkeren'),
     body:
-        '$who gaat uit je kring. Jullie zien elkaars berichten en verzoeken '
-        'niet meer, aan beide kanten, en jullie vinden elkaar ook niet meer '
-        'via contacten. Dit kun je in de app nog niet zelf terugdraaien.',
-    action: 'Blokkeren',
+        tr('friends.friend_block_action.gaat-uit-je-kring-jullie-zien', {'who': who}),
+    action: tr('friends.friend_block_action.blokkeren-2'),
   );
   if (!confirmed || !context.mounted) return false;
 
@@ -46,11 +45,11 @@ Future<bool> confirmAndBlockFriend(
     await ref.read(friendsFeedProvider.notifier).refresh();
     if (!context.mounted) return true;
     ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('$who is geblokkeerd.')),
+      SnackBar(content: Text(tr('friends.friend_block_action.is-geblokkeerd', {'who': who}))),
     );
   } else {
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('Dat lukte niet. Probeer het zo nog eens.')),
+      SnackBar(content: Text(tr('friends.friend_block_action.dat-lukte-niet-probeer-het-zo'))),
     );
   }
   return ok;

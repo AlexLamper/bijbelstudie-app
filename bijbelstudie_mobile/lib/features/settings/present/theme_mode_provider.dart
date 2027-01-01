@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/reading_settings.dart';
+import '../../../i18n/i18n.dart';
 
 /// The light/dark choice, as stored by [ReadingSettingsController].
 ///
@@ -16,9 +17,9 @@ final themeModeProvider = Provider<ThemeMode>(
 extension ThemeModeLabelX on ThemeMode {
   /// Dutch label, used by both the setup wizard and the settings screen.
   String get label => switch (this) {
-    ThemeMode.light => 'Licht',
-    ThemeMode.dark => 'Donker',
-    ThemeMode.system => 'Systeem',
+    ThemeMode.light => tr('settings.theme_mode_provider.licht'),
+    ThemeMode.dark => tr('settings.theme_mode_provider.donker'),
+    ThemeMode.system => tr('settings.theme_mode_provider.systeem'),
   };
 
   IconData get icon => switch (this) {

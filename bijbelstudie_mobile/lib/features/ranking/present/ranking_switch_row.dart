@@ -5,6 +5,7 @@ import '../../settings/present/settings_controls.dart';
 import '../domain/ranking.dart';
 import 'ranking_providers.dart';
 import 'ranking_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// Stepping out of the ranglijst, or back in, among the settings rows. Nothing while loading,
 /// on error, or with a server that does not have the ranking yet.
@@ -18,7 +19,7 @@ class RankingSwitchRow extends ConsumerWidget implements SettingsRowLike {
     if (data == null) return const SizedBox.shrink();
     final participating = pending ?? data.participating;
     return SettingsRow(
-      label: 'Ranglijst',
+      label: tr('ranking.ranking_switch_row.ranglijst'),
       subtitle: rankingChoiceText(participating),
       trailing: RankingChoiceButton(
         value: participating,

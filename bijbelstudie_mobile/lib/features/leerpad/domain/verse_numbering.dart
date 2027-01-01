@@ -10,6 +10,8 @@
 /// An unknown translation keeps the numbers of the lesson.
 library;
 
+import '../../../i18n/i18n.dart';
+
 /// Verses of one chapter, [from] up to and including [to].
 typedef VersePiece = ({int chapter, int from, int to});
 
@@ -296,4 +298,4 @@ List<VersePiece> versePieces(
 
 /// "Psalmen 51:1-2", or "Job 38:39-41 en 39:1-2".
 String piecesLabel(String book, List<VersePiece> pieces) =>
-    '$book ${[for (final p in pieces) p.from == p.to ? '${p.chapter}:${p.from}' : '${p.chapter}:${p.from}-${p.to}'].join(' en ')}';
+    '$book ${[for (final p in pieces) p.from == p.to ? '${p.chapter}:${p.from}' : '${p.chapter}:${p.from}-${p.to}'].join(tr('leerpad.verse_numbering.en'))}';

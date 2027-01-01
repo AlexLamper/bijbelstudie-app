@@ -38,6 +38,7 @@ import 'leerpad_widgets.dart';
 import 'lesson_insights.dart';
 import 'lesson_notes.dart';
 import 'stop_lesson_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// One interactive lesson of "Mijn pad".
 ///
@@ -402,7 +403,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(e.message),
-          action: SnackBarAction(label: 'Opnieuw', onPressed: _finish),
+          action: SnackBarAction(label: tr('leerpad.leerpad_lesson_screen.opnieuw'), onPressed: _finish),
         ),
       );
     }
@@ -451,8 +452,8 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
     _keepPlace();
     final leave = await showStopLessonSheet(
       context,
-      title: 'Les stoppen?',
-      body: 'We bewaren je plek. De volgende keer ga je hier verder.',
+      title: tr('leerpad.leerpad_lesson_screen.les-stoppen'),
+      body: tr('leerpad.leerpad_lesson_screen.we-bewaren-je-plek-de-volgende'),
     );
     if (leave && mounted) _leave();
   }
@@ -468,7 +469,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
         correct: _questions - _missed.length,
         total: _questions,
         streak: _streak,
-        nextLabel: widget.single ? 'Klaar' : 'Verder op je pad',
+        nextLabel: widget.single ? tr('leerpad.leerpad_lesson_screen.klaar') : tr('leerpad.leerpad_lesson_screen.verder-op-je-pad'),
         notes: _notes.value.length,
         onDone: _leave,
       );
@@ -536,13 +537,13 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
           LesIconButton(
             icon: LucideIcons.x,
             size: 24,
-            tooltip: 'Les stoppen',
+            tooltip: tr('leerpad.leerpad_lesson_screen.les-stoppen-2'),
             onPressed: _close,
           ),
           const SizedBox(width: 4),
           Expanded(
             child: Semantics(
-              label: 'Voortgang van de les',
+              label: tr('leerpad.leerpad_lesson_screen.voortgang-van-de-les'),
               value: '${(done * 100).round()}%',
               child: _LessonBar(value: done),
             ),
@@ -559,7 +560,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
           LesIconButton(
             icon: LucideIcons.aLargeSmall,
             size: 23,
-            tooltip: 'Leesinstellingen',
+            tooltip: tr('leerpad.leerpad_lesson_screen.leesinstellingen'),
             onPressed: () => showLessonReaderPanel(context),
           ),
         ],
@@ -626,8 +627,8 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
       _ => true,
     };
     final label = _saving
-        ? 'Opslaan...'
-        : (_index + 1 >= _queue.length ? 'Les afronden' : 'Doorgaan');
+        ? tr('leerpad.leerpad_lesson_screen.opslaan')
+        : (_index + 1 >= _queue.length ? tr('leerpad.leerpad_lesson_screen.les-afronden') : tr('leerpad.leerpad_lesson_screen.doorgaan'));
     return Column(
       children: [
         Expanded(
@@ -645,8 +646,8 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
                     step.stage,
                     kind: switch (step) {
                       ChoiceStep s => s.kind,
-                      OrderStep _ => 'Volgorde',
-                      MatchStep _ => 'Koppelen',
+                      OrderStep _ => tr('leerpad.leerpad_lesson_screen.volgorde'),
+                      MatchStep _ => tr('leerpad.leerpad_lesson_screen.koppelen'),
                       _ => null,
                     },
                   ),
@@ -680,7 +681,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
             child: ValueListenableBuilder<VoidCallback?>(
               valueListenable: _check,
               builder: (_, check, _) => LearnButton(
-                label: 'Controleer',
+                label: tr('leerpad.leerpad_lesson_screen.controleer'),
                 kind: check == null ? LearnBtnKind.off : LearnBtnKind.primary,
                 onPressed: check,
               ),
@@ -703,7 +704,7 @@ class _LeerpadRunnerState extends ConsumerState<LeerpadRunner> {
                 : Padding(
                     padding: const EdgeInsets.fromLTRB(20, 8, 20, 16),
                     child: LearnButton(
-                      label: 'Volgende plaats',
+                      label: tr('leerpad.leerpad_lesson_screen.volgende-plaats'),
                       kind: LearnBtnKind.secondary,
                       onPressed: next,
                     ),
@@ -979,7 +980,7 @@ class _OutlineState extends State<_Outline> {
           ],
         ),
         const SizedBox(height: 4),
-        Text('Hoofdstukken', style: LesText.small),
+        Text(tr('leerpad.leerpad_lesson_screen.hoofdstukken'), style: LesText.small),
         const SizedBox(height: 12),
         for (final (i, part) in parts.indexed) _part(i, part, parts.length),
       ],
@@ -987,7 +988,7 @@ class _OutlineState extends State<_Outline> {
   }
 
   static String _chapters(LeerpadPart part) =>
-      'Hoofdstuk ${part.range.replaceAll('-', ' t/m ')}';
+      tr('leerpad.leerpad_lesson_screen.hoofdstuk', {'replaceAll': part.range.replaceAll('-', ' t/m ')});
 
   Color _on(int i) => i == _open ? Colors.white : AppTheme.inkMuted;
 
@@ -1057,7 +1058,7 @@ class _OutlineState extends State<_Outline> {
                           if (here) ...[
                             const SizedBox(width: 8),
                             Text(
-                              'Je bent hier: hoofdstuk ${widget.chapter}',
+                              tr('leerpad.leerpad_lesson_screen.je-bent-hier-hoofdstuk', {'chapter': widget.chapter}),
                               style: LesText.small.copyWith(
                                 fontWeight: FontWeight.w600,
                               ),
@@ -1104,7 +1105,7 @@ class _Read extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 3),
-        Text('Lees zelf', style: LesText.title),
+        Text(tr('leerpad.leerpad_lesson_screen.lees-zelf'), style: LesText.title),
         const SizedBox(height: 6),
         Text(step.wise, style: LesText.p),
         for (final (i, p) in step.passages.indexed) ...[
@@ -1139,7 +1140,7 @@ class _Reflect extends StatelessWidget {
           textCapitalization: TextCapitalization.sentences,
           style: LesText.p.copyWith(color: AppTheme.ink),
           decoration: InputDecoration(
-            hintText: 'Schrijf op wat je bijblijft (mag ook leeg blijven)',
+            hintText: tr('leerpad.leerpad_lesson_screen.schrijf-op-wat-je-bijblijft-mag'),
             hintStyle: LesText.p.copyWith(color: AppTheme.inkFaint),
             hintMaxLines: 2,
             counterText: '',
@@ -1151,7 +1152,7 @@ class _Reflect extends StatelessWidget {
         ),
         const SizedBox(height: 8),
         Text(
-          'Wat je opschrijft vind je terug bij Notities.',
+          tr('leerpad.leerpad_lesson_screen.wat-je-opschrijft-vind-je-terug'),
           style: LesText.small,
         ),
       ],

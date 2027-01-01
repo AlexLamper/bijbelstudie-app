@@ -5,6 +5,7 @@ import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../data/friends_failure.dart';
+import '../../../i18n/i18n.dart';
 
 /// What a vriendenkring surface shows when the server did not answer.
 ///
@@ -112,7 +113,7 @@ class _RetryButtonState extends State<_RetryButton> {
   @override
   Widget build(BuildContext context) {
     return AppButton(
-      label: _busy ? 'Opnieuw proberen...' : 'Opnieuw proberen',
+      label: _busy ? tr('friends.friends_error_card.opnieuw-proberen') : tr('friends.friends_error_card.opnieuw-proberen-2'),
       kind: AppButtonKind.secondary,
       leadingWidget: LucideIcon(LucideIcons.refreshCw, size: 18, color: AppTheme.ink),
       onPressed: _busy ? null : _retry,

@@ -14,6 +14,7 @@ import '../data/enrollment_repository.dart';
 import '../data/study_models.dart';
 import 'studies_providers.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// The three questions asked before a study starts: how often, how deep, and in
 /// which translation.
@@ -133,12 +134,12 @@ class _StudySettingsSheetState extends ConsumerState<_StudySettingsSheet> {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Eyebrow(enrolled ? 'Je instellingen' : 'Stel je studie in'),
+            Eyebrow(enrolled ? tr('studies.study_settings_sheet.je-instellingen') : tr('studies.study_settings_sheet.stel-je-studie-in')),
             const SizedBox(height: 6),
             Text(widget.study.title, style: AppTheme.displaySmall),
             const SizedBox(height: 20),
 
-            Text('Studieritme', style: AppTheme.bodyStrong),
+            Text(tr('studies.study_settings_sheet.studieritme'), style: AppTheme.bodyStrong),
             const SizedBox(height: 8),
             for (final rhythm in StudyRhythm.values)
               _ChoiceRow(
@@ -158,7 +159,7 @@ class _StudySettingsSheetState extends ConsumerState<_StudySettingsSheet> {
             ],
 
             const SizedBox(height: 20),
-            Text('Type uitleg', style: AppTheme.bodyStrong),
+            Text(tr('studies.study_settings_sheet.type-uitleg'), style: AppTheme.bodyStrong),
             const SizedBox(height: 8),
             for (final depth in StudyDepth.values)
               _ChoiceRow(
@@ -169,7 +170,7 @@ class _StudySettingsSheetState extends ConsumerState<_StudySettingsSheet> {
               ),
 
             const SizedBox(height: 20),
-            Text('Bijbelvertaling', style: AppTheme.bodyStrong),
+            Text(tr('studies.study_settings_sheet.bijbelvertaling'), style: AppTheme.bodyStrong),
             const SizedBox(height: 8),
             versions.when(
               loading: () => const Padding(
@@ -177,8 +178,7 @@ class _StudySettingsSheetState extends ConsumerState<_StudySettingsSheet> {
                 child: AppLoader(size: 20),
               ),
               error: (_, _) => Text(
-                'De vertalingen konden niet worden geladen. '
-                'De studie begint in ${widget.study.startVersion}.',
+                tr('studies.study_settings_sheet.de-vertalingen-konden-niet-worden-geladen', {'startVersion': widget.study.startVersion}),
                 style: AppTheme.caption,
               ),
               data: (sources) => TranslationPicker(
@@ -199,17 +199,17 @@ class _StudySettingsSheetState extends ConsumerState<_StudySettingsSheet> {
             const SizedBox(height: 22),
             SiteButton(
               label: enrolled
-                  ? 'Opslaan'
+                  ? tr('studies.study_settings_sheet.opslaan')
                   : widget.startAfterSave
-                  ? 'Opslaan en starten'
-                  : 'Opslaan',
+                  ? tr('studies.study_settings_sheet.opslaan-en-starten')
+                  : tr('studies.study_settings_sheet.opslaan'),
               trailingIcon: enrolled ? null : Icons.arrow_forward,
               loading: _busy,
               onPressed: _busy ? null : _save,
             ),
             const SizedBox(height: 8),
             SiteOutlineButton(
-              label: 'Annuleren',
+              label: tr('studies.study_settings_sheet.annuleren'),
               onPressed: _busy ? null : () => Navigator.of(context).pop(),
             ),
           ],
@@ -387,7 +387,7 @@ class _TranslationPickerState extends State<TranslationPicker> {
                 child: Row(
                   children: [
                     Expanded(
-                      child: Text('Overige vertalingen', style: AppTheme.metaLabel),
+                      child: Text(tr('studies.study_settings_sheet.overige-vertalingen'), style: AppTheme.metaLabel),
                     ),
                     AnimatedRotation(
                       turns: _otherExpanded ? 0.5 : 0,

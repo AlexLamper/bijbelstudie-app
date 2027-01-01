@@ -21,6 +21,7 @@ import '../data/context_repository.dart';
 import 'geo_image_view.dart';
 import '../domain/summary_format.dart';
 import 'study_pane_controller.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/studie` on www.bijbelstudie.io.
 ///
@@ -357,12 +358,12 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                         // "AI-assistent" spelled out does not fit beside the
                         // other four at 390px; the robot is what marks it as
                         // the tab that is not a source of its own.
-                        labels: const [
-                          'Commentaar',
-                          'Grondtekst',
-                          'Info',
-                          'Notities',
-                          'Assistent',
+                        labels: [
+                          tr('study.study_screen.commentaar'),
+                          tr('study.study_screen.grondtekst'),
+                          tr('study.study_screen.info'),
+                          tr('study.study_screen.notities'),
+                          tr('study.study_screen.assistent'),
                         ],
                         // 14 rather than 20, purely so all five fit. The row
                         // stays scrollable for larger text settings.
@@ -471,7 +472,7 @@ class _GeneralInfoPane extends ConsumerWidget {
                           children: [
                             Semantics(
                               button: true,
-                              label: 'Foto van ${image.placeName}, vergroten',
+                              label: tr('study.study_screen.foto-van-vergroten', {'placeName': image.placeName}),
                               child: InkWell(
                                 borderRadius: BorderRadius.circular(
                                   AppTheme.radiusSm,
@@ -530,16 +531,16 @@ class _GeneralInfoPane extends ConsumerWidget {
             child: AppLoader(size: 22),
           ),
           error: (_, __) => Text(
-            'Informatie kon niet worden geladen.',
+            tr('study.study_screen.informatie-kon-niet-worden-geladen'),
             style: AppTheme.bodyMuted,
           ),
           data: (text) {
             final paragraphs = formatSummary(text);
             if (paragraphs.isEmpty) {
-              return const AppEmptyState(
+              return AppEmptyState(
                 icon: Icons.info_outline,
-                title: 'Geen achtergrondinformatie',
-                description: 'Voor dit boek is nog geen inleiding beschikbaar.',
+                title: tr('study.study_screen.geen-achtergrondinformatie'),
+                description: tr('study.study_screen.voor-dit-boek-is-nog-geen'),
               );
             }
             return Padding(
@@ -692,10 +693,10 @@ class _ChapterNotesPane extends ConsumerWidget {
 
     return notes.when(
       loading: () => const SkeletonList(),
-      error: (_, __) => const AppEmptyState(
+      error: (_, __) => AppEmptyState(
         icon: Icons.wifi_off_outlined,
-        title: 'Notities niet geladen',
-        description: 'Controleer je verbinding en probeer het opnieuw.',
+        title: tr('study.study_screen.notities-niet-geladen'),
+        description: tr('study.study_screen.controleer-je-verbinding-en-probeer-het'),
       ),
       data: (all) {
         final mine =
@@ -705,12 +706,11 @@ class _ChapterNotesPane extends ConsumerWidget {
         if (mine.isEmpty) {
           return AppEmptyState(
             icon: Icons.sticky_note_2_outlined,
-            title: 'Nog geen notities',
+            title: tr('study.study_screen.nog-geen-notities'),
             description:
-                'Houd een vers lang ingedrukt in de Bijbel-pane om een notitie '
-                'of markering te maken.',
+                tr('study.study_screen.houd-een-vers-lang-ingedrukt-in'),
             action: SiteButton(
-              label: '+ Nieuwe notitie',
+              label: tr('study.study_screen.nieuwe-notitie'),
               expand: false,
               onPressed: () => showAddNoteDialog(
                 context: context,

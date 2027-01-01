@@ -9,6 +9,7 @@ import '../../bible/present/bible_providers.dart';
 import '../../bible/present/reader_kit.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import '../../premium/present/upgrade_prompt.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Grondtekst" for one verse, from the verse action sheet: the STEPBible
 /// Hebrew/Greek of that verse alone, word by word.
@@ -56,7 +57,7 @@ class _OriginalVerseSheet extends ConsumerWidget {
       builder: (context, controller) => Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const ReaderSheetHeader(title: 'Grondtekst'),
+          ReaderSheetHeader(title: tr('commentary.original_verse_sheet.grondtekst')),
           Expanded(
             child: ListView(
               controller: controller,
@@ -119,7 +120,7 @@ class _WordCards extends StatelessWidget {
           for (final word in verse.words)
             Semantics(
               label:
-                  '${word.transliteration}, ${word.gloss}, Strong ${word.strongs}',
+                  tr('commentary.original_verse_sheet.strong', {'transliteration': word.transliteration, 'gloss': word.gloss, 'strongs': word.strongs}),
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8),
                 decoration: BoxDecoration(
@@ -171,10 +172,10 @@ class _Unavailable extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Geen grondtekst', style: AppTheme.h3),
+        Text(tr('commentary.original_verse_sheet.geen-grondtekst'), style: AppTheme.h3),
         const SizedBox(height: 4),
         Text(
-          'De Hebreeuwse/Griekse tekst is voor dit vers niet beschikbaar.',
+          tr('commentary.original_verse_sheet.de-hebreeuwse-griekse-tekst-is-voor'),
           style: AppTheme.body,
         ),
       ],
@@ -187,17 +188,16 @@ class _Paywall extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Column(
+    return Column(
       children: [
-        ArtPicture('letter', size: 112),
-        SizedBox(height: 10),
+        const ArtPicture('letter', size: 112),
+        const SizedBox(height: 10),
         UpgradePrompt(
           surface: 'original_text',
-          title: 'Bekijk de grondtekst van dit vers',
+          title: tr('commentary.original_verse_sheet.bekijk-de-grondtekst-van-dit-vers'),
           body:
-              'Met Pro open je elk vers woord voor woord in de originele grondtekst, '
-              'in het Hebreeuws en Grieks, met uitspraak en betekenis.',
-          cta: 'Ontgrendel met Pro',
+              tr('commentary.original_verse_sheet.met-pro-open-je-elk-vers'),
+          cta: tr('commentary.original_verse_sheet.ontgrendel-met-pro'),
         ),
       ],
     );

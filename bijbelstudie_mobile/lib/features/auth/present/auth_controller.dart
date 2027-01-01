@@ -30,6 +30,7 @@ import '../../notes/data/notes_repository.dart';
 import '../../premium/present/premium_controller.dart';
 import '../../profile/data/profile_repository.dart';
 import '../../premium/data/price_test.dart';
+import '../../../i18n/i18n.dart';
 
 // Provides shared access
 final authStorageProvider = Provider((ref) => AuthLocalStorage());
@@ -164,8 +165,7 @@ class AuthController extends AsyncNotifier<User?> {
   Future<void> _completeSignIn(User? user) async {
     if (user == null) {
       throw Exception(
-        'Inloggen gelukt, maar de server stuurde geen accountgegevens terug. '
-        'Probeer het opnieuw.',
+        tr('auth.auth_controller.inloggen-gelukt-maar-de-server-stuurde'),
       );
     }
     await _linkRevenueCat(user);
@@ -350,8 +350,7 @@ class AuthController extends AsyncNotifier<User?> {
         debugPrint('Google sign-in canceled on Android: ${e.description}');
         state = AsyncValue.error(
           Exception(
-            'Inloggen met Google is niet afgerond. Probeer het opnieuw, of '
-            'log in met je e-mailadres en wachtwoord.',
+            tr('auth.auth_controller.inloggen-met-google-is-niet-afgerond'),
           ),
           st,
         );
@@ -403,28 +402,24 @@ class AuthController extends AsyncNotifier<User?> {
   static String _googleErrorMessage(google_auth.GoogleSignInException e) {
     switch (e.code) {
       case google_auth.GoogleSignInExceptionCode.canceled:
-        return 'Inloggen met Google is geannuleerd.';
+        return tr('auth.auth_controller.inloggen-met-google-is-geannuleerd');
       case google_auth.GoogleSignInExceptionCode.interrupted:
-        return 'Inloggen met Google werd onderbroken. Probeer het opnieuw.';
+        return tr('auth.auth_controller.inloggen-met-google-werd-onderbroken-probeer');
       case google_auth.GoogleSignInExceptionCode.clientConfigurationError:
       case google_auth.GoogleSignInExceptionCode.providerConfigurationError:
-        return 'Inloggen met Google is op dit apparaat niet beschikbaar. '
-            'Maak een account met je e-mailadres en wachtwoord.';
+        return tr('auth.auth_controller.inloggen-met-google-is-op-dit');
       case google_auth.GoogleSignInExceptionCode.uiUnavailable:
-        return 'Het Google-venster kon niet worden geopend. Probeer het opnieuw.';
+        return tr('auth.auth_controller.het-google-venster-kon-niet-worden');
       case google_auth.GoogleSignInExceptionCode.userMismatch:
-        return 'Dit is een ander Google-account dan het vorige. Log uit bij '
-            'Google en probeer het opnieuw.';
+        return tr('auth.auth_controller.dit-is-een-ander-google-account');
       case google_auth.GoogleSignInExceptionCode.unknownError:
         // The Android plugin reports "no Google account on this device" as an
         // unknownError with this description, and it is the one case a reader
         // can actually fix themselves.
         if (e.description?.contains('No credential available') ?? false) {
-          return 'Er is geen Google-account op dit apparaat. Voeg er een toe '
-              'bij Instellingen, of maak een account met je e-mailadres.';
+          return tr('auth.auth_controller.er-is-geen-google-account-op');
         }
-        return 'Inloggen met Google mislukt. Probeer het opnieuw of gebruik je '
-            'e-mailadres en wachtwoord.';
+        return tr('auth.auth_controller.inloggen-met-google-mislukt-probeer-het');
     }
   }
 
@@ -433,8 +428,7 @@ class AuthController extends AsyncNotifier<User?> {
     final String? idToken = auth.idToken;
     if (idToken == null || idToken.isEmpty) {
       throw Exception(
-        'Google gaf geen inlogtoken terug. Probeer het opnieuw of kies een '
-        'ander Google-account.',
+        tr('auth.auth_controller.google-gaf-geen-inlogtoken-terug-probeer'),
       );
     }
 
@@ -456,7 +450,7 @@ class AuthController extends AsyncNotifier<User?> {
       final isAvailable = await SignInWithApple.isAvailable();
       if (!isAvailable && !AppleSignInConfig.hasWebFallbackConfig) {
         throw Exception(
-          'Apple-login is niet beschikbaar op dit apparaat. Voeg web fallback toe met APPLE_SERVICE_ID en APPLE_REDIRECT_URI of controleer je Apple ID/provisioning.',
+          tr('auth.auth_controller.apple-login-is-niet-beschikbaar-op'),
         );
       }
       if (!isAvailable && AppleSignInConfig.hasWebFallbackConfig) {
@@ -469,7 +463,7 @@ class AuthController extends AsyncNotifier<User?> {
 
       final identityToken = credential.identityToken;
       if (identityToken == null || identityToken.isEmpty) {
-        throw Exception('Apple gaf geen identityToken terug. Probeer opnieuw.');
+        throw Exception(tr('auth.auth_controller.apple-gaf-geen-identitytoken-terug-probeer'));
       }
 
       state = const AsyncValue.loading();
@@ -489,7 +483,7 @@ class AuthController extends AsyncNotifier<User?> {
       if (e.code == AuthorizationErrorCode.unknown) {
         state = AsyncValue.error(
           Exception(
-            'Apple-login kon niet worden gestart (AuthorizationError 1000). Dit is meestal een iOS-device/provisioning probleem: gebruik een echte iPhone (of iOS-simulator met Apple ID), vernieuw signing/provisioning in Xcode voor bundle ID com.bijbel-studie.app en installeer de app opnieuw.',
+            tr('auth.auth_controller.apple-login-kon-niet-worden-gestart'),
           ),
           StackTrace.current,
         );
@@ -513,7 +507,7 @@ class AuthController extends AsyncNotifier<User?> {
       final credential = await _getAppleCredentialViaWeb(scopes);
       if (credential != null) return credential;
       throw Exception(
-        'Apple web-fallback is niet geconfigureerd. Stel APPLE_SERVICE_ID en APPLE_REDIRECT_URI in.',
+        tr('auth.auth_controller.apple-web-fallback-is-niet-geconfigureerd'),
       );
     }
 

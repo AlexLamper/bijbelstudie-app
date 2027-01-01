@@ -7,13 +7,15 @@
 /// the two disagree the server wins.
 library;
 
+import '../../../i18n/i18n.dart';
+
 /// How often the reader intends to sit down with a study.
 enum StudyRhythm {
-  daily('dagelijks', 'Elke dag', 'Eén les per dag'),
-  threePerWeek('drie-per-week', '3x per week', 'Maandag, woensdag, vrijdag'),
-  weekly('wekelijks', 'Wekelijks', 'Eén les per week'),
-  ownDays('eigen', 'Eigen dagen', 'Kies zelf welke dagen'),
-  free('vrij', 'Geen ritme', 'Zonder herinneringen');
+  daily('dagelijks', 'studies.enrollment_models.elke-dag', 'studies.enrollment_models.een-les-per-dag'),
+  threePerWeek('drie-per-week', 'studies.enrollment_models.3x-per-week', 'studies.enrollment_models.maandag-woensdag-vrijdag'),
+  weekly('wekelijks', 'studies.enrollment_models.wekelijks', 'studies.enrollment_models.een-les-per-week'),
+  ownDays('eigen', 'studies.enrollment_models.eigen-dagen', 'studies.enrollment_models.kies-zelf-welke-dagen'),
+  free('vrij', 'studies.enrollment_models.geen-ritme', 'studies.enrollment_models.zonder-herinneringen');
 
   const StudyRhythm(this.id, this.labelKey, this.descriptionKey);
 
@@ -34,8 +36,8 @@ enum StudyRhythm {
 
 /// How much explanation the reader wants alongside the passage.
 enum StudyDepth {
-  short('kort', 'Kort & praktisch', 'Toepassing op vandaag'),
-  deep('diep', 'Diepgaand historisch', 'Achtergrond en uitleg');
+  short('kort', 'studies.enrollment_models.kort-praktisch', 'studies.enrollment_models.toepassing-op-vandaag'),
+  deep('diep', 'studies.enrollment_models.diepgaand-historisch', 'studies.enrollment_models.achtergrond-en-uitleg');
 
   const StudyDepth(this.id, this.labelKey, this.descriptionKey);
 
@@ -53,17 +55,17 @@ enum StudyDepth {
 /// Where the reader is inside a lesson. `done` is a cursor value only - it is
 /// never one of the steps a lesson renders.
 enum StudyStep {
-  intro('intro', 'Inleiding'),
-  context('context', 'Bijbelse context'),
-  word('word', 'Lezen'),
-  depth('depth', 'Verdieping'),
-  quiz('quiz', 'Quiz'),
+  intro('intro', 'studies.enrollment_models.inleiding'),
+  context('context', 'studies.enrollment_models.bijbelse-context'),
+  word('word', 'studies.enrollment_models.lezen'),
+  depth('depth', 'studies.enrollment_models.verdieping'),
+  quiz('quiz', 'studies.enrollment_models.quiz'),
   // The label moved to Toepassing but the id stays `reflection`: it is the key
   // every stored `stepsCompleted` row is written with, and [tryFromId] drops
   // ids it does not know - so renaming it would silently delete the step from
   // every build already installed.
-  reflection('reflection', 'Toepassing'),
-  done('done', 'Afgerond');
+  reflection('reflection', 'studies.enrollment_models.toepassing'),
+  done('done', 'studies.enrollment_models.afgerond');
 
   const StudyStep(this.id, this.labelKey);
 

@@ -6,6 +6,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/press_down.dart';
 import '../../bible/present/reader_kit.dart';
 import '../domain/bronnen_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// The table of contents of a work: a compact grid of numbers when every
 /// section is numbered and there are many (52 zondagen), otherwise a list with
@@ -161,7 +162,7 @@ Future<String?> showBronTocSheet(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          ReaderSheetHeader(title: 'Inhoud \u00b7 $title'),
+          ReaderSheetHeader(title: tr('bronnen.bronnen_toc.inhoud', {'title': title})),
           Flexible(
             child: SingleChildScrollView(
               padding: EdgeInsets.fromLTRB(

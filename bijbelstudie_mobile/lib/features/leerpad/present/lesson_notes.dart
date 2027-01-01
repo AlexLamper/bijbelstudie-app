@@ -6,6 +6,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../learn/present/learn_ui.dart';
 import '../data/lesson_place_store.dart';
 import 'leerpad_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the reader writes down during a lesson.
 ///
@@ -46,7 +47,7 @@ class LessonNotesScope extends InheritedNotifier<LessonNotes> {
       context.dependOnInheritedWidgetOfExactType<LessonNotesScope>()?.notifier;
 }
 
-const _notesHeading = 'Notities bij de les:';
+final _notesHeading = tr('leerpad.lesson_notes.notities-bij-de-les');
 
 /// The answer to the last question and the notes, as one text. [before] is what
 /// an earlier time through this lesson left behind; it is kept.
@@ -92,8 +93,8 @@ class LessonNotesButton extends StatelessWidget {
           icon: LucideIcons.notebookPen,
           size: 21,
           tooltip: list.isEmpty
-              ? 'Notitie maken'
-              : 'Notitie maken, ${list.length} bij deze les',
+              ? tr('leerpad.lesson_notes.notitie-maken')
+              : tr('leerpad.lesson_notes.notitie-maken-bij-deze-les', {'list': list.length}),
           onPressed: onPressed,
         ),
         if (list.isNotEmpty)
@@ -138,7 +139,7 @@ Future<void> showLessonNoteSheet(
   required String reference,
 }) => showLearnSheet<void>(
   context,
-  label: 'Notitie bij de les',
+  label: tr('leerpad.lesson_notes.notitie-bij-de-les'),
   builder: (_) => _NoteSheet(notes: notes, reference: reference),
 );
 
@@ -181,12 +182,11 @@ class _NoteSheetState extends State<_NoteSheet> {
           children: [
             LesEyebrow(widget.reference),
             const SizedBox(height: 2),
-            Text('Notitie', style: LesText.title),
+            Text(tr('leerpad.lesson_notes.notitie'), style: LesText.title),
             const SizedBox(height: 10),
             if (widget.notes.full)
               Text(
-                'Deze les zit vol. Verwijder een notitie om er een nieuwe bij '
-                'te zetten.',
+                tr('leerpad.lesson_notes.deze-les-zit-vol-verwijder-een'),
                 style: LesText.p,
               )
             else ...[
@@ -199,7 +199,7 @@ class _NoteSheetState extends State<_NoteSheet> {
                 textCapitalization: TextCapitalization.sentences,
                 style: LesText.p.copyWith(color: AppTheme.ink),
                 decoration: InputDecoration(
-                  hintText: 'Wat wil je onthouden?',
+                  hintText: tr('leerpad.lesson_notes.wat-wil-je-onthouden'),
                   hintStyle: LesText.p.copyWith(color: AppTheme.inkFaint),
                   counterText: '',
                   contentPadding: const EdgeInsets.symmetric(
@@ -212,7 +212,7 @@ class _NoteSheetState extends State<_NoteSheet> {
               ValueListenableBuilder(
                 valueListenable: _text,
                 builder: (_, value, _) => LearnButton(
-                  label: 'Bewaren',
+                  label: tr('leerpad.lesson_notes.bewaren'),
                   kind: value.text.trim().isEmpty
                       ? LearnBtnKind.off
                       : LearnBtnKind.primary,
@@ -222,13 +222,13 @@ class _NoteSheetState extends State<_NoteSheet> {
             ],
             if (list.isNotEmpty) ...[
               const SizedBox(height: 18),
-              Text('Bij deze les', style: AppTheme.h3),
+              Text(tr('leerpad.lesson_notes.bij-deze-les'), style: AppTheme.h3),
               for (final note in list)
                 _Row(note, onRemove: widget.notes.remove),
             ],
             const SizedBox(height: 10),
             Text(
-              'Als de les klaar is, vind je dit terug bij Notities.',
+              tr('leerpad.lesson_notes.als-de-les-klaar-is-vind'),
               textAlign: TextAlign.center,
               style: LesText.small,
             ),
@@ -270,7 +270,7 @@ class _Row extends StatelessWidget {
         LesIconButton(
           icon: LucideIcons.x,
           size: 18,
-          tooltip: 'Notitie verwijderen',
+          tooltip: tr('leerpad.lesson_notes.notitie-verwijderen'),
           onPressed: AppHaptics.tap(() => onRemove(note)),
         ),
       ],

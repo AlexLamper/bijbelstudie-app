@@ -7,6 +7,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/pressable.dart';
 import '../../auth/present/auth_controller.dart';
 import '../../learn/present/learn_ui.dart';
+import '../../../i18n/i18n.dart';
 
 /// Everything the owner needs to find a reported question again. It travels as
 /// readable text in `POST /api/v1/feedback`, so no backend change is needed.
@@ -67,7 +68,7 @@ class QuestionFlagButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => IconButton(
-    tooltip: 'Fout in deze vraag melden',
+    tooltip: tr('feedback.question_report.fout-in-deze-vraag-melden'),
     visualDensity: VisualDensity.compact,
     icon: Icon(Icons.flag_outlined, size: 22, color: AppTheme.inkMuted),
     onPressed: AppHaptics.tap(() => showQuestionReportSheet(context, report)),
@@ -101,11 +102,11 @@ class _ReportForm extends ConsumerStatefulWidget {
 }
 
 class _ReportFormState extends ConsumerState<_ReportForm> {
-  static const _reasons = [
-    'De vraag klopt niet',
-    'Het antwoord is niet juist',
-    'Spelfout',
-    'Iets anders',
+  static final _reasons = [
+    tr('feedback.question_report.de-vraag-klopt-niet'),
+    tr('feedback.question_report.het-antwoord-is-niet-juist'),
+    tr('feedback.question_report.spelfout'),
+    tr('feedback.question_report.iets-anders'),
   ];
 
   final _note = TextEditingController();
@@ -151,10 +152,10 @@ class _ReportFormState extends ConsumerState<_ReportForm> {
         _sending = false;
         _error = switch (e) {
           _ when e.response?.statusCode == 429 =>
-            'Je hebt vandaag al veel meldingen gestuurd. Probeer het morgen weer.',
+            tr('feedback.question_report.je-hebt-vandaag-al-veel-meldingen'),
           _ when e.response == null =>
-            'Geen verbinding. Controleer je internet en probeer het opnieuw.',
-          _ => 'Versturen mislukt. Probeer het later opnieuw.',
+            tr('feedback.question_report.geen-verbinding-controleer-je-internet-en'),
+          _ => tr('feedback.question_report.versturen-mislukt-probeer-het-later-opnieuw'),
         };
       });
     }
@@ -182,26 +183,26 @@ class _ReportFormState extends ConsumerState<_ReportForm> {
     Icon(Icons.check_circle_rounded, size: 48, color: AppTheme.positive),
     const SizedBox(height: 12),
     Text(
-      'Bedankt!',
+      tr('feedback.question_report.bedankt'),
       textAlign: TextAlign.center,
       style: AppTheme.screenTitle.copyWith(fontSize: 22),
     ),
     const SizedBox(height: 6),
     Text(
-      'Je melding is doorgestuurd.',
+      tr('feedback.question_report.je-melding-is-doorgestuurd'),
       textAlign: TextAlign.center,
       style: AppTheme.bodyMuted,
     ),
     const SizedBox(height: 20),
     LearnButton(
-      label: 'Sluiten',
+      label: tr('feedback.question_report.sluiten'),
       onPressed: () => Navigator.of(context).pop(),
     ),
   ];
 
   List<Widget> _form() => [
     Text(
-      'Wat klopt er niet?',
+      tr('feedback.question_report.wat-klopt-er-niet'),
       style: AppTheme.screenTitle.copyWith(fontSize: 21),
     ),
     const SizedBox(height: 14),
@@ -217,8 +218,8 @@ class _ReportFormState extends ConsumerState<_ReportForm> {
       maxLines: 4,
       maxLength: 500,
       textCapitalization: TextCapitalization.sentences,
-      decoration: const InputDecoration(
-        hintText: 'Toelichting (niet verplicht)',
+      decoration: InputDecoration(
+        hintText: tr('feedback.question_report.toelichting-niet-verplicht'),
         counterText: '',
       ),
     ),
@@ -231,7 +232,7 @@ class _ReportFormState extends ConsumerState<_ReportForm> {
     ],
     const SizedBox(height: 14),
     LearnButton(
-      label: _sending ? 'Versturen...' : 'Doorsturen',
+      label: _sending ? tr('feedback.question_report.versturen') : tr('feedback.question_report.doorsturen'),
       kind: _reason == null ? LearnBtnKind.off : LearnBtnKind.primary,
       onPressed: _reason == null || _sending ? null : _send,
     ),

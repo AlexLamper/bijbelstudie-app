@@ -21,6 +21,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/press_down.dart';
 import '../../../core/ui/pressable.dart';
 import 'note_art.dart';
+import '../../../i18n/i18n.dart';
 
 /// Everything the reader has written down, as a list they can scan.
 ///
@@ -126,9 +127,9 @@ class _Header extends ConsumerWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         PageHeader(
-          title: 'Notities',
-          meta: '${_plural(notes, 'notitie', 'notities')} · '
-              '${_plural(highlights, 'markering', 'markeringen')}',
+          title: tr('notes.notes_screen.notities'),
+          meta: '${_plural(notes, tr('notes.notes_screen.notitie'), tr('notes.notes_screen.notities-2'))} · '
+              '${_plural(highlights, tr('notes.notes_screen.markering'), tr('notes.notes_screen.markeringen'))}',
           bottomPadding: 12,
         ),
         TourAnchor(
@@ -149,7 +150,7 @@ class _Tabs extends StatelessWidget {
 
   final TabController controller;
 
-  static const _labels = ['Notities', 'Markeringen', 'Bladwijzers'];
+  static final _labels = [tr('notes.notes_screen.notities'), tr('notes.notes_screen.markeringen-2'), tr('notes.notes_screen.bladwijzers')];
 
   @override
   Widget build(BuildContext context) {
@@ -228,10 +229,10 @@ class _NewNoteButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final radius = BorderRadius.circular(AppTheme.radiusPill);
     return Tooltip(
-      message: 'Nieuwe notitie',
+      message: tr('notes.notes_screen.nieuwe-notitie'),
       child: Semantics(
         button: true,
-        label: 'Nieuwe notitie',
+        label: tr('notes.notes_screen.nieuwe-notitie'),
         child: PressDown(
           depth: 6,
           radius: radius,
@@ -271,12 +272,12 @@ class _NotesTab extends ConsumerWidget {
         error: (_, _) => const _Fill(child: _LoadError()),
         data: (notes) {
           if (notes.isEmpty) {
-            return const _Fill(
+            return _Fill(
               child: ArtState(
                 art: 'letter',
-                title: 'Nog geen notities',
+                title: tr('notes.notes_screen.nog-geen-notities'),
                 description:
-                    'Houd een vers ingedrukt in de lezer om er een notitie bij te schrijven.',
+                    tr('notes.notes_screen.houd-een-vers-ingedrukt-in-de'),
               ),
             );
           }
@@ -307,11 +308,11 @@ class _HighlightsTab extends ConsumerWidget {
         error: (_, _) => const _Fill(child: _LoadError()),
         data: (highlights) {
           if (highlights.isEmpty) {
-            return const _Fill(
+            return _Fill(
               child: ArtState(
                 art: 'wisdom',
-                title: 'Nog geen markeringen',
-                description: 'Houd een vers ingedrukt en kies een kleur.',
+                title: tr('notes.notes_screen.nog-geen-markeringen'),
+                description: tr('notes.notes_screen.houd-een-vers-ingedrukt-en-kies'),
               ),
             );
           }
@@ -343,11 +344,11 @@ class _BookmarksTab extends ConsumerWidget {
         error: (_, _) => const _Fill(child: _LoadError()),
         data: (bookmarks) {
           if (bookmarks.isEmpty) {
-            return const _Fill(
+            return _Fill(
               child: ArtState(
                 art: 'tent',
-                title: 'Nog geen bladwijzers',
-                description: 'Bewaar een vers om er later snel bij te komen.',
+                title: tr('notes.notes_screen.nog-geen-bladwijzers'),
+                description: tr('notes.notes_screen.bewaar-een-vers-om-er-later'),
               ),
             );
           }
@@ -417,9 +418,9 @@ class _BookmarksTab extends ConsumerWidget {
 
     final confirmed = await confirmNoteDelete(
       context,
-      title: 'Bladwijzer verwijderen',
+      title: tr('notes.notes_screen.bladwijzer-verwijderen'),
       message:
-          'Weet je zeker dat je de bladwijzer bij ${bookmark.reference} wilt verwijderen?',
+          tr('notes.notes_screen.weet-je-zeker-dat-je-de', {'reference': bookmark.reference}),
     );
     if (!confirmed || !context.mounted) return;
 
@@ -436,10 +437,10 @@ class _BookmarksTab extends ConsumerWidget {
       showTimedSnackBar(
         messenger,
         SnackBar(
-          content: const Text('Bladwijzer verwijderd'),
+          content: Text(tr('notes.notes_screen.bladwijzer-verwijderd')),
           duration: kActionSnackBarDuration,
           action: SnackBarAction(
-            label: 'Ongedaan maken',
+            label: tr('notes.notes_screen.ongedaan-maken'),
             onPressed: () async {
               try {
                 // A fresh id: the server tombstoned the old one on delete and
@@ -537,11 +538,11 @@ class _LoadError extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const ArtState(
+    return ArtState(
       art: 'boat',
       asleep: true,
-      title: 'Niet geladen',
-      description: 'Controleer je verbinding en probeer het opnieuw.',
+      title: tr('notes.notes_screen.niet-geladen'),
+      description: tr('notes.notes_screen.controleer-je-verbinding-en-probeer-het'),
     );
   }
 }

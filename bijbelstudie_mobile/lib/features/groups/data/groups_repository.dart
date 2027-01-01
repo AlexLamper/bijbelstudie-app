@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 final groupsRepositoryProvider = Provider((ref) {
   return GroupsRepository(ref.watch(apiClientProvider));
@@ -72,7 +73,7 @@ class GroupMember {
   factory GroupMember.fromJson(Map<String, dynamic> json) {
     return GroupMember(
       userId: json['userId'] as String? ?? '',
-      name: json['name'] as String? ?? 'Onbekend',
+      name: json['name'] as String? ?? tr('groups.groups_repository.onbekend'),
       role: json['role'] as String? ?? 'member',
       isSelf: json['isSelf'] as bool? ?? false,
       image: json['image'] as String?,
@@ -106,7 +107,7 @@ class GroupMessage {
       id: json['id'] as String? ?? '',
       type: json['type'] as String? ?? 'bericht',
       content: json['content'] as String? ?? '',
-      authorName: json['authorName'] as String? ?? 'Onbekend',
+      authorName: json['authorName'] as String? ?? tr('groups.groups_repository.onbekend'),
       isSelf: json['isSelf'] as bool? ?? false,
       authorImage: json['authorImage'] as String?,
       createdAt:
@@ -139,7 +140,7 @@ class GroupsRepository {
           .map((g) => StudyGroup.fromJson(g as Map<String, dynamic>))
           .toList(growable: false);
     } on DioException catch (e) {
-      throw Exception('Fout bij ophalen groepen: ${e.message}');
+      throw Exception(tr('groups.groups_repository.fout-bij-ophalen-groepen', {'message': e.message}));
     }
   }
 
@@ -200,10 +201,10 @@ class GroupsRepository {
     } on DioException catch (e) {
       final data = e.response?.data;
       if (data is Map && data['error'] == 'INVALID_INVITE_CODE') {
-        return 'Die uitnodigingscode klopt niet.';
+        return tr('groups.groups_repository.die-uitnodigingscode-klopt-niet');
       }
       if (data is Map && data['message'] is String) return data['message'] as String;
-      return 'Deelnemen mislukt. Probeer het opnieuw.';
+      return tr('groups.groups_repository.deelnemen-mislukt-probeer-het-opnieuw');
     }
   }
 
@@ -214,7 +215,7 @@ class GroupsRepository {
     } on DioException catch (e) {
       final data = e.response?.data;
       if (data is Map && data['message'] is String) return data['message'] as String;
-      return 'Verlaten mislukt. Probeer het opnieuw.';
+      return tr('groups.groups_repository.verlaten-mislukt-probeer-het-opnieuw');
     }
   }
 }

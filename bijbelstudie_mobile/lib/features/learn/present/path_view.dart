@@ -11,6 +11,7 @@ import 'learn_ui.dart';
 import 'path_art/art_layout.dart';
 import 'path_art/path_art_view.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// The zigzag, relative to the middle. Repeats every eight nodes.
 const _wave = <double>[0, -48, -70, -40, 12, 56, 62, 30];
@@ -315,7 +316,7 @@ Map<int, String> _sectionLabels(List<LearnNode> nodes) {
     final blocks = (count / _maxBlock).ceil();
     final size = (count / blocks).ceil();
     for (var b = 0; b < blocks; b++) {
-      labels[i + b * size] = b == 0 ? 'Deel $number' : 'Deel $number · vervolg';
+      labels[i + b * size] = b == 0 ? tr('learn.path_view.deel', {'number': number}) : tr('learn.path_view.deel-vervolg', {'number': number});
     }
     i = end;
   }
@@ -379,7 +380,7 @@ class _StartTagState extends State<_StartTag>
           ],
         ),
         child: Text(
-          'START',
+          tr('learn.path_view.start'),
           style: AppTheme.body.copyWith(
             height: 1.4,
             fontWeight: FontWeight.w700,
@@ -493,7 +494,7 @@ class _NodeState extends State<_Node> with SingleTickerProviderStateMixin {
       button: true,
       onTap: _tap,
       label:
-          '${node.title}${locked ? ', op slot' : (node.done ? ', klaar' : '')}',
+          '${node.title}${locked ? tr('learn.path_view.op-slot') : (node.done ? tr('learn.path_view.klaar') : '')}',
       excludeSemantics: true,
       child: AnimatedBuilder(
         animation: _shake,
@@ -575,7 +576,7 @@ class _LockedBubble extends StatelessWidget {
                     ],
                   ),
                   child: Text(
-                    'Rond eerst alle stappen hierboven af om deze te openen',
+                    tr('learn.path_view.rond-eerst-alle-stappen-hierboven-af'),
                     textAlign: TextAlign.center,
                     style: AppTheme.body.copyWith(
                       height: 1.35,

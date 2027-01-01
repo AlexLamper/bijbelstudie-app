@@ -8,6 +8,7 @@
 library;
 
 import 'verse_numbering.dart';
+import '../../../i18n/i18n.dart';
 
 /// A stretch of verses in one chapter. The book defaults to the course's book.
 class LeerpadPassage {
@@ -189,7 +190,7 @@ class AskBeat extends LeerpadBeat {
 
 class MapStep extends LeerpadStep {
   const MapStep({
-    String stageKey = 'Verhaallijn',
+    String stageKey = 'leerpad.leerpad_models.verhaallijn',
     required this.title,
     required this.focus,
     required this.notes,
@@ -221,7 +222,7 @@ class MapTask {
 
 class OrderStep extends LeerpadStep {
   const OrderStep({
-    String stageKey = 'Verhaallijn',
+    String stageKey = 'leerpad.leerpad_models.verhaallijn',
     required this.id,
     required this.q,
     required this.items,
@@ -239,7 +240,7 @@ class OrderStep extends LeerpadStep {
 }
 
 class ReadStep extends LeerpadStep {
-  const ReadStep({required this.wise, required this.passages}) : super('Lezen');
+  const ReadStep({required this.wise, required this.passages}) : super('leerpad.leerpad_models.lezen');
 
   final String wise;
   final List<LeerpadPassage> passages;
@@ -272,7 +273,7 @@ class MatchStep extends LeerpadStep {
     required this.pairs,
     required this.exp,
     required this.passage,
-  }) : super('Begrip');
+  }) : super('leerpad.leerpad_models.begrip');
 
   final String id;
   final List<(String, String)> pairs;
@@ -281,7 +282,7 @@ class MatchStep extends LeerpadStep {
 }
 
 class ReflectStep extends LeerpadStep {
-  const ReflectStep({required this.q}) : super('Verdieping');
+  const ReflectStep({required this.q}) : super('leerpad.leerpad_models.verdieping');
 
   final String q;
 }
@@ -377,7 +378,7 @@ LeerpadBeat _beat(Map<String, dynamic> j, String book) => switch (j['k']) {
     answer: (j['answer'] as num).toInt(),
     reply: j['reply'] as String? ?? '',
   ),
-  _ => throw FormatException('Unknown leerpad beat: ${j['k']}'),
+  _ => throw FormatException(tr('leerpad.leerpad_models.unknown-leerpad-beat', {'j': j['k']})),
 };
 
 LeerpadStep _step(Map<String, dynamic> j, String book) {
@@ -443,7 +444,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       );
     case 'map':
       return MapStep(
-        stageKey: stage.isEmpty ? 'Verhaallijn' : stage,
+        stageKey: stage.isEmpty ? 'leerpad.leerpad_models.verhaallijn' : stage,
         title: j['title'] as String,
         focus: (j['focus'] as List).cast<String>(),
         notes: (j['notes'] as Map<String, dynamic>).map(
@@ -462,7 +463,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
       );
     case 'order':
       return OrderStep(
-        stageKey: stage.isEmpty ? 'Verhaallijn' : stage,
+        stageKey: stage.isEmpty ? 'leerpad.leerpad_models.verhaallijn' : stage,
         id: j['id'] as String,
         q: j['q'] as String,
         items: (j['items'] as List).cast<String>(),
@@ -499,5 +500,5 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
     case 'reflect':
       return ReflectStep(q: j['q'] as String);
   }
-  throw FormatException('Unknown leerpad step: ${j['t']}');
+  throw FormatException(tr('leerpad.leerpad_models.unknown-leerpad-step', {'j': j['t']}));
 }

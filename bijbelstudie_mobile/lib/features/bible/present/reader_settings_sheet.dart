@@ -5,6 +5,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../settings/present/settings_controls.dart';
 import 'reader_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// The reader's own typography controls, reachable from the reader bar.
 ///
@@ -16,9 +17,9 @@ import 'reader_kit.dart';
 Future<void> showReaderSettingsSheet(BuildContext context, WidgetRef ref) {
   return showReaderSheet<void>(
     context: context,
-    builder: (_) => const ReaderSheetBody(
-      title: 'Weergave',
-      children: [ReaderTypographyControls()],
+    builder: (_) => ReaderSheetBody(
+      title: tr('bible.reader_settings_sheet.weergave'),
+      children: const [ReaderTypographyControls()],
     ),
   );
 }
@@ -87,8 +88,8 @@ class _Preview extends StatelessWidget {
                   color: AppTheme.tealStrong,
                 ),
               ),
-            const TextSpan(
-              text: 'In den beginne schiep God den hemel en de aarde.',
+            TextSpan(
+              text: tr('bible.reader_settings_sheet.in-den-beginne-schiep-god-den'),
             ),
           ],
         ),

@@ -5,6 +5,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_button.dart';
 import '../../../../core/ui/app_widgets.dart';
 import '../../../../core/ui/lucide_icon.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Je mist wat je vrienden lezen" - what the Start tab shows a reader whose
 /// contacts are not connected and who has no kring yet.
@@ -40,7 +41,7 @@ class MissingFriendsCard extends StatelessWidget {
               const SizedBox(width: 12),
               Expanded(
                 child: Text(
-                  'Je mist wat je vrienden lezen',
+                  tr('dashboard.widgets.missing_friends_card.je-mist-wat-je-vrienden-lezen'),
                   style: AppTheme.h3,
                 ),
               ),
@@ -48,13 +49,12 @@ class MissingFriendsCard extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           Text(
-            'Vrienden uit je contacten gebruiken BijbelStudie al. Zolang je '
-            'contacten niet verbonden zijn, zie je niet wat zij lezen en delen.',
+            tr('dashboard.widgets.missing_friends_card.vrienden-uit-je-contacten-gebruiken-bijbelstudie'),
             style: AppTheme.bodyMuted.copyWith(fontSize: 13.5),
           ),
           const SizedBox(height: 14),
           AppButton(
-            label: 'Verbind contacten',
+            label: tr('dashboard.widgets.missing_friends_card.verbind-contacten'),
             onPressed: () => context.push('/vriendenkring'),
           ),
           const SizedBox(height: 4),
@@ -70,7 +70,7 @@ class MissingFriendsCard extends StatelessWidget {
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               ),
               child: Text(
-                'Ik heb een code van een vriend',
+                tr('dashboard.widgets.missing_friends_card.ik-heb-een-code-van-een'),
                 style: AppTheme.caption.copyWith(
                   fontSize: 12,
                   decoration: TextDecoration.underline,

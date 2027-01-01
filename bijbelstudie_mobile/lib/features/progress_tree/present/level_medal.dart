@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
+import '../../../i18n/i18n.dart';
 
 /// The level as a medal: a disc with the number, inside a ring that shows how
 /// far the reader is. With [ribbon] it hangs from two tails, for a level-up.
@@ -28,7 +29,7 @@ class LevelMedal extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return Semantics(
-      label: 'Niveau $level',
+      label: tr('progress_tree.level_medal.niveau', {'level': level}),
       excludeSemantics: true,
       child: CustomPaint(
         painter: _MedalPainter(

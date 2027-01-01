@@ -12,12 +12,13 @@ import '../../learn/present/learn_ui.dart';
 import '../../learn/present/path_art/path_art_view.dart';
 import '../domain/pro_gift.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
-const _unlocked = [
-  (LucideIcons.zap, 'Onbeperkte energie'),
-  (LucideIcons.messageSquareText, 'Alle commentaren'),
-  (LucideIcons.languages, 'Grondtekst'),
-  (LucideIcons.notebookPen, 'Onbeperkt notities'),
+final _unlocked = [
+  (LucideIcons.zap, tr('premium.pro_gift_screen.onbeperkte-energie')),
+  (LucideIcons.messageSquareText, tr('premium.pro_gift_screen.alle-commentaren')),
+  (LucideIcons.languages, tr('premium.pro_gift_screen.grondtekst')),
+  (LucideIcons.notebookPen, tr('premium.pro_gift_screen.onbeperkt-notities')),
 ];
 
 /// Opens [ProGiftScreen] over everything. [onSeen] runs once, as soon as the
@@ -192,7 +193,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
                     Padding(
                       padding: const EdgeInsets.only(top: 6),
                       child: Text(
-                        'Stopt vanzelf. Je hoeft niets te doen.',
+                        tr('premium.pro_gift_screen.stopt-vanzelf-je-hoeft-niets-te'),
                         textAlign: TextAlign.center,
                         style: AppTheme.small.copyWith(
                           fontSize: 13,
@@ -202,7 +203,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
                     ),
                   LearnFoot([
                     LearnButton(
-                      label: open ? 'Aan de slag' : 'Open je cadeau',
+                      label: open ? tr('premium.pro_gift_screen.aan-de-slag') : tr('premium.pro_gift_screen.open-je-cadeau'),
                       onPressed: switch (_phase) {
                         _Phase.shut => _open,
                         _Phase.shaking => () {},
@@ -217,7 +218,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
                 right: 12,
                 child: LearnIconButton(
                   icon: LucideIcons.x,
-                  label: 'Sluiten',
+                  label: tr('premium.pro_gift_screen.sluiten'),
                   onTap: _close,
                 ),
               ),
@@ -234,14 +235,14 @@ class _ProGiftScreenState extends State<ProGiftScreen>
     final from = _from;
     final (title, text) = switch (from) {
       null => (
-        'Er ligt een cadeau\nvoor je klaar',
-        'Van BijbelStudie, speciaal voor jou.',
+        tr('premium.pro_gift_screen.er-ligt-een-cadeau-voor-je'),
+        tr('premium.pro_gift_screen.van-bijbelstudie-speciaal-voor-jou'),
       ),
       ProGiftFrom(invitedMe: true) => (
-        '${from.name} heeft een cadeau\nvoor je',
-        'Omdat je de uitnodiging hebt aangenomen.',
+        tr('premium.pro_gift_screen.heeft-een-cadeau-voor-je', {'name': from.name}),
+        tr('premium.pro_gift_screen.omdat-je-de-uitnodiging-hebt-aangenomen'),
       ),
-      _ => ('${from.name} doet mee\ndankzij jou', 'Daar hoort een cadeau bij.'),
+      _ => (tr('premium.pro_gift_screen.doet-mee-dankzij-jou', {'name': from.name}), tr('premium.pro_gift_screen.daar-hoort-een-cadeau-bij')),
     };
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
@@ -249,7 +250,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
       children: [
         Semantics(
           button: true,
-          label: 'Open je cadeau',
+          label: tr('premium.pro_gift_screen.open-je-cadeau'),
           child: GestureDetector(
             onTap: _open,
             child: SizedBox.square(
@@ -345,7 +346,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
               children: [
                 if (from != null) ...[
                   Semantics(
-                    label: '${from.name} en jij',
+                    label: tr('premium.pro_gift_screen.en-jij', {'name': from.name}),
                     excludeSemantics: true,
                     child: SizedBox(
                       width: 98,
@@ -372,8 +373,8 @@ class _ProGiftScreenState extends State<ProGiftScreen>
                 ],
                 Text(
                   from != null && from.both
-                      ? 'Jij en ${from.name} krijgen allebei'
-                      : 'Je krijgt cadeau',
+                      ? tr('premium.pro_gift_screen.jij-en-krijgen-allebei', {'name': from.name})
+                      : tr('premium.pro_gift_screen.je-krijgt-cadeau'),
                   textAlign: TextAlign.center,
                   style: AppTheme.bodyStrong.copyWith(
                     fontSize: 14,
@@ -398,8 +399,7 @@ class _ProGiftScreenState extends State<ProGiftScreen>
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Tot ${dayMonth(until)} staat alles '
-                  'voor je open.',
+                  tr('premium.pro_gift_screen.tot-staat-alles-voor-je-open', {'until': dayMonth(until)}),
                   textAlign: TextAlign.center,
                   style: AppTheme.body.copyWith(fontSize: 15),
                 ),

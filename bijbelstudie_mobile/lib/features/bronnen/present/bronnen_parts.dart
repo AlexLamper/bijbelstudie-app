@@ -1,4 +1,5 @@
 import 'package:flutter/widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// Every work as a book or a scroll (`art_volumes.dart`); the same map as the
 /// website's (`components/bronnen/parts.tsx`). A work the app does not know yet
@@ -17,7 +18,7 @@ const _art = {
   'ziekentroost': 'boekZiekentroost',
 };
 
-String artForWork(String slug) => _art[slug] ?? 'boek';
+String artForWork(String slug) => _art[slug] ?? tr('bronnen.bronnen_parts.boek');
 
 /// `.a-rise`: fades in while it comes up ten points.
 class BronRise extends StatelessWidget {

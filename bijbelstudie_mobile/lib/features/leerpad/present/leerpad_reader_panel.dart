@@ -11,6 +11,7 @@ import '../../bible/present/reader_kit.dart';
 import '../../bible/present/source_picker_sheet.dart';
 import '../../settings/data/reading_settings.dart';
 import '../../settings/present/settings_controls.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Leesinstellingen" in a lesson: translation, text size, typeface, verse
 /// numbers and insights in one low panel, so the verses stay in view above it. Opened from
@@ -113,10 +114,10 @@ class ReaderPanelButton extends ConsumerWidget {
     final name = _versionName(ref);
     return Semantics(
       button: true,
-      label: name == null ? 'Leesinstellingen' : 'Leesinstellingen, nu $name',
+      label: name == null ? tr('leerpad.leerpad_reader_panel.leesinstellingen') : tr('leerpad.leerpad_reader_panel.leesinstellingen-nu', {'name': name}),
       excludeSemantics: true,
       child: Tooltip(
-        message: 'Leesinstellingen',
+        message: tr('leerpad.leerpad_reader_panel.leesinstellingen'),
         child: GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: AppHaptics.tap(
@@ -227,9 +228,9 @@ class _ReaderPanel extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const ReaderSheetHeader(title: 'Leesinstellingen'),
+            ReaderSheetHeader(title: tr('leerpad.leerpad_reader_panel.leesinstellingen')),
             _Line(
-              label: 'Vertaling',
+              label: tr('leerpad.leerpad_reader_panel.vertaling'),
               first: true,
               onTap: () => showVersionPickerSheet(context, ref),
               child: Row(
@@ -237,7 +238,7 @@ class _ReaderPanel extends ConsumerWidget {
                 children: [
                   Flexible(
                     child: Text(
-                      _versionName(ref) ?? 'Kiezen',
+                      _versionName(ref) ?? tr('leerpad.leerpad_reader_panel.kiezen'),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: AppTheme.meta.copyWith(fontSize: 14.5),
@@ -253,7 +254,7 @@ class _ReaderPanel extends ConsumerWidget {
               ),
             ),
             _Line(
-              label: 'Tekstgrootte',
+              label: tr('leerpad.leerpad_reader_panel.tekstgrootte'),
               child: SegmentedTrack(
                 selectedIndex: settings.fontSize.index,
                 onChanged: (i) =>
@@ -277,7 +278,7 @@ class _ReaderPanel extends ConsumerWidget {
               ),
             ),
             _Line(
-              label: 'Lettertype',
+              label: tr('leerpad.leerpad_reader_panel.lettertype'),
               child: SegmentedTrack(
                 selectedIndex: fonts.indexOf(settings.fontFamily),
                 onChanged: (i) => controller.setFontFamily(fonts[i]),
@@ -287,9 +288,9 @@ class _ReaderPanel extends ConsumerWidget {
                       semanticLabel: font.label,
                       builder: (_, _, color) => Text(
                         switch (font) {
-                          ReaderFontFamily.serif => 'Serif',
-                          ReaderFontFamily.sans => 'Modern',
-                          ReaderFontFamily.mono => 'Mono',
+                          ReaderFontFamily.serif => tr('leerpad.leerpad_reader_panel.serif'),
+                          ReaderFontFamily.sans => tr('leerpad.leerpad_reader_panel.modern'),
+                          ReaderFontFamily.mono => tr('leerpad.leerpad_reader_panel.mono'),
                         },
                         maxLines: 1,
                         style: TextStyle(
@@ -307,7 +308,7 @@ class _ReaderPanel extends ConsumerWidget {
             Semantics(
               toggled: settings.showVerseNumbers,
               child: _Line(
-                label: 'Versnummers',
+                label: tr('leerpad.leerpad_reader_panel.versnummers'),
                 onTap: () =>
                     controller.setShowVerseNumbers(!settings.showVerseNumbers),
                 child: Align(
@@ -320,8 +321,8 @@ class _ReaderPanel extends ConsumerWidget {
             Semantics(
               toggled: settings.showInsights,
               child: _Line(
-                label: 'Inzichten tonen',
-                note: 'Grondtekst en uitleggers',
+                label: tr('leerpad.leerpad_reader_panel.inzichten-tonen'),
+                note: tr('leerpad.leerpad_reader_panel.grondtekst-en-uitleggers'),
                 onTap: () => controller.setShowInsights(!settings.showInsights),
                 child: Align(
                   alignment: Alignment.centerRight,

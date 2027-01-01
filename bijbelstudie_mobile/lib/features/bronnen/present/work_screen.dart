@@ -13,6 +13,7 @@ import '../domain/bronnen_models.dart';
 import 'bronnen_parts.dart';
 import 'bronnen_providers.dart';
 import 'bronnen_toc.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/bronnen/:slug` - one work: what it is, where to start or resume, the
 /// table of contents and where the text comes from.
@@ -36,7 +37,7 @@ class BronWorkScreen extends ConsumerWidget {
       body: Column(
         children: [
           PageHeader(
-            title: work.value?.shortTitle ?? 'Bibliotheek',
+            title: work.value?.shortTitle ?? tr('bronnen.work_screen.bibliotheek'),
             surface: true,
             hairline: true,
             topInset: MediaQuery.paddingOf(context).top,
@@ -47,10 +48,10 @@ class BronWorkScreen extends ConsumerWidget {
               loading: () => const SkeletonList(rows: 6),
               error: (error, _) => AppEmptyState(
                 icon: Icons.wifi_off_outlined,
-                title: 'Tekst niet geladen',
+                title: tr('bronnen.work_screen.tekst-niet-geladen'),
                 description: '$error'.replaceFirst('Exception: ', ''),
                 action: AppButton(
-                  label: 'Opnieuw proberen',
+                  label: tr('bronnen.work_screen.opnieuw-proberen'),
                   expand: false,
                   onPressed: () => ref.invalidate(bronWorkProvider(slug)),
                 ),
@@ -90,19 +91,19 @@ class BronWorkScreen extends ConsumerWidget {
                     const SizedBox(height: 18),
                     if (resume != null) ...[
                       AppButton(
-                        label: 'Verder lezen: ${resume.label}',
+                        label: tr('bronnen.work_screen.verder-lezen', {'label': resume.label}),
                         onPressed: () => _openSection(context, resume.id),
                       ),
                       const SizedBox(height: 8),
                       AppButton(
-                        label: 'Begin met lezen',
+                        label: tr('bronnen.work_screen.begin-met-lezen'),
                         kind: AppButtonKind.secondary,
                         onPressed: start,
                       ),
                     ] else
-                      AppButton(label: 'Begin met lezen', onPressed: start),
+                      AppButton(label: tr('bronnen.work_screen.begin-met-lezen'), onPressed: start),
                     const SizedBox(height: 24),
-                    Semantics(header: true, child: Text('Inhoud', style: AppTheme.h2)),
+                    Semantics(header: true, child: Text(tr('bronnen.work_screen.inhoud'), style: AppTheme.h2)),
                     const SizedBox(height: 12),
                     BronToc(
                       sections: heads,
@@ -148,7 +149,7 @@ class _AboutText extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('Over deze tekst', style: AppTheme.h3),
+          Text(tr('bronnen.work_screen.over-deze-tekst'), style: AppTheme.h3),
           if (work.rights.isNotEmpty) ...[
             const SizedBox(height: 6),
             Text(work.rights, style: small),
@@ -162,7 +163,7 @@ class _AboutText extends StatelessWidget {
                 child: Padding(
                   padding: const EdgeInsets.symmetric(vertical: 8),
                   child: Text(
-                    'Bron: ${work.source.name}',
+                    tr('bronnen.work_screen.bron', {'name': work.source.name}),
                     style: small.copyWith(
                       fontWeight: FontWeight.w600,
                       color: hasUrl ? AppTheme.tealStrong : AppTheme.inkMuted,
@@ -173,7 +174,7 @@ class _AboutText extends StatelessWidget {
             )
           else
             const SizedBox(height: 8),
-          Text('Schriftteksten uit de Statenvertaling.', style: AppTheme.small),
+          Text(tr('bronnen.work_screen.schriftteksten-uit-de-statenvertaling'), style: AppTheme.small),
         ],
       ),
     );

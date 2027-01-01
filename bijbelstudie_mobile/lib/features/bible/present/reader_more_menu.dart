@@ -15,6 +15,7 @@ import 'bible_providers.dart';
 import 'book_download_button.dart';
 import 'offline_library_sheet.dart';
 import 'reader_settings_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 enum _MoreAction { music, display, offlineLibrary, paywall, bookmarks, share }
 
@@ -65,7 +66,7 @@ class ReaderMoreButton extends ConsumerWidget {
     AppTheme.dependOn(context);
 
     return PopupMenuButton<_MoreAction>(
-      tooltip: 'Meer',
+      tooltip: tr('bible.reader_more_menu.meer'),
       color: AppTheme.surface,
       elevation: 12,
       shadowColor: const Color(0x66111827),
@@ -84,22 +85,22 @@ class ReaderMoreButton extends ConsumerWidget {
           child: _MusicRow(),
         ),
         if (planMode)
-          const PopupMenuItem(
+          PopupMenuItem(
             value: _MoreAction.display,
             height: rowHeight,
-            child: _MenuRow(icon: LucideIcons.aLargeSmall, label: 'Weergave'),
+            child: _MenuRow(icon: LucideIcons.aLargeSmall, label: tr('bible.reader_more_menu.weergave')),
           ),
         _DownloadMenuItem(bookRef: BookRef(location.versionId, location.book)),
         if (!planMode)
-          const PopupMenuItem(
+          PopupMenuItem(
             value: _MoreAction.bookmarks,
             height: rowHeight,
-            child: _MenuRow(icon: LucideIcons.bookmark, label: 'Bladwijzers'),
+            child: _MenuRow(icon: LucideIcons.bookmark, label: tr('bible.reader_more_menu.bladwijzers')),
           ),
-        const PopupMenuItem(
+        PopupMenuItem(
           value: _MoreAction.share,
           height: rowHeight,
-          child: _MenuRow(icon: LucideIcons.share, label: 'Hoofdstuk delen'),
+          child: _MenuRow(icon: LucideIcons.share, label: tr('bible.reader_more_menu.hoofdstuk-delen')),
         ),
       ],
       child: child,
@@ -191,18 +192,18 @@ class _DownloadRow extends ConsumerWidget {
     if (progress != null) {
       return _MenuRow(
         icon: LucideIcons.download,
-        label: '${progress.done} van ${progress.total} hoofdstukken',
+        label: tr('bible.reader_more_menu.van-hoofdstukken', {'done': progress.done, 'total': progress.total}),
         progress: progress.fraction,
       );
     }
     if (complete) {
       return _MenuRow(
         icon: LucideIcons.check,
-        label: 'Offline beschikbaar',
+        label: tr('bible.reader_more_menu.offline-beschikbaar'),
         iconColor: AppTheme.tealStrong,
       );
     }
-    return const _MenuRow(icon: LucideIcons.download, label: 'Downloaden voor offline');
+    return _MenuRow(icon: LucideIcons.download, label: tr('bible.reader_more_menu.downloaden-voor-offline'));
   }
 }
 
@@ -219,7 +220,7 @@ class _MusicRow extends ConsumerWidget {
     return _MenuRow(
       icon: MusicIcons.note,
       iconColor: playing ? AppTheme.tealStrong : null,
-      label: 'Achtergrondmuziek',
+      label: tr('bible.reader_more_menu.achtergrondmuziek'),
     );
   }
 }

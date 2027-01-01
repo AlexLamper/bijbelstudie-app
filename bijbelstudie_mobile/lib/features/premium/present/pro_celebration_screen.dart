@@ -10,6 +10,7 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../onboarding/present/onboarding_ui.dart';
 import '../domain/pro_benefits.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/pro-welkom` - the moment right after Pro is bought or restored.
 ///
@@ -190,7 +191,7 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
                                       borderRadius: BorderRadius.circular(7),
                                     ),
                                     child: Text(
-                                      'BijbelStudie Pro',
+                                      tr('premium.pro_celebration_screen.bijbelstudie-pro'),
                                       style: AppTheme.small.copyWith(
                                         fontSize: 11.5,
                                         fontWeight: FontWeight.w700,
@@ -202,7 +203,7 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
                                   Semantics(
                                     header: true,
                                     child: Text(
-                                      'Welkom bij Pro',
+                                      tr('premium.pro_celebration_screen.welkom-bij-pro'),
                                       textAlign: TextAlign.center,
                                       style: AppTheme.h1,
                                     ),
@@ -216,8 +217,7 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
                               begin: 0.3,
                               end: 0.58,
                               child: Text(
-                                'Dank je wel. Je abonnement is actief en dit '
-                                'staat nu allemaal voor je open.',
+                                tr('premium.pro_celebration_screen.dank-je-wel-je-abonnement-is'),
                                 textAlign: TextAlign.center,
                                 style: AppTheme.body,
                               ),
@@ -263,7 +263,7 @@ class _ProCelebrationScreenState extends State<ProCelebrationScreen>
                       begin: 0.7,
                       end: 1,
                       child: AppButton(
-                        label: 'Aan de slag',
+                        label: tr('premium.pro_celebration_screen.aan-de-slag'),
                         size: AppButtonSize.large,
                         trailing: Icons.arrow_forward,
                         onPressed: _done,

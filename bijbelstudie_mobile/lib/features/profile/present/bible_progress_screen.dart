@@ -27,6 +27,7 @@ import '../data/finished_books_store.dart';
 import '../domain/bible_progress.dart';
 import '../domain/bookcase.dart';
 import 'bible_book_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// Every book with the reader's progress, derived from `/dashboard`.
 final bibleProgressProvider = Provider.autoDispose<AsyncValue<BibleProgress>>((ref) {
@@ -218,7 +219,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
       body: Column(
         children: [
           PageHeader(
-            title: 'Je Bijbel',
+            title: tr('profile.bible_progress_screen.je-bijbel'),
             onBack: () => context.canPop() ? context.pop() : context.go('/dashboard'),
             surface: true,
             hairline: true,
@@ -231,10 +232,10 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                 child: SingleChildScrollView(
                   child: AppEmptyState(
                     icon: Icons.wifi_off_outlined,
-                    title: 'Leesvoortgang niet geladen',
-                    description: 'Controleer je verbinding en probeer het opnieuw.',
+                    title: tr('profile.bible_progress_screen.leesvoortgang-niet-geladen'),
+                    description: tr('profile.bible_progress_screen.controleer-je-verbinding-en-probeer-het'),
                     action: SiteButton(
-                      label: 'Opnieuw proberen',
+                      label: tr('profile.bible_progress_screen.opnieuw-proberen'),
                       expand: false,
                       onPressed: () => ref.invalidate(dashboardProvider),
                     ),
@@ -253,14 +254,13 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
         title: book.name,
         art: bookArt[canonIndex[book.name]!],
         line: book.completed
-            ? 'Helemaal gelezen'
+            ? tr('profile.bible_progress_screen.helemaal-gelezen')
             : book.started
-                ? '${book.readCount} van ${book.chapters} gelezen'
-                : '${book.chapters} ${book.chapters == 1 ? 'hoofdstuk' : 'hoofdstukken'}',
+                ? tr('profile.bible_progress_screen.van-gelezen', {'readCount': book.readCount, 'chapters': book.chapters})
+                : '${book.chapters} ${book.chapters == 1 ? tr('profile.bible_progress_screen.hoofdstuk') : tr('profile.bible_progress_screen.hoofdstukken')}',
         share: book.readCount / math.max(1, book.chapters),
         complete: book.completed,
-        spoken: '${book.name}, ${book.completed ? 'uit, ' : ''}'
-            '${book.readCount} van ${book.chapters} hoofdstukken gelezen',
+        spoken: tr('profile.bible_progress_screen.van-hoofdstukken-gelezen', {'book': book.name, 'uit': book.completed ? tr('profile.bible_progress_screen.uit') : '', 'readCount': book.readCount, 'chapters': book.chapters}),
       );
 
   Widget _content(BibleProgress p) {
@@ -301,8 +301,8 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                       progress: p,
                       image: ref.watch(learnStateProvider).value?.study?.image ?? '',
                       action: again
-                          ? 'Begin opnieuw bij ${restart.reference}'
-                          : 'Lees ${target.reference}',
+                          ? tr('profile.bible_progress_screen.begin-opnieuw-bij', {'reference': restart.reference})
+                          : tr('profile.bible_progress_screen.lees', {'reference': target.reference}),
                       onTap: () => _openChapter(target),
                     ),
                     const SizedBox(height: StudyBannerSurface.edge),
@@ -311,7 +311,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                       Semantics(
                         liveRegion: true,
                         child: Text(
-                          'Nieuw uit: ${joinBookNames(_fresh)}',
+                          tr('profile.bible_progress_screen.nieuw-uit', {'fresh': joinBookNames(_fresh)}),
                           style: AppTheme.bodyStrong.copyWith(color: AppTheme.tealStrong),
                         ),
                       ),
@@ -335,7 +335,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                       ),
                       const SizedBox(height: 6),
                       BookSegments(
-                        labels: const ['Alle', 'Oude Testament', 'Nieuwe Testament'],
+                        labels: [tr('profile.bible_progress_screen.alle'), tr('profile.bible_progress_screen.oude-testament'), tr('profile.bible_progress_screen.nieuwe-testament')],
                         selected: _testament,
                         onChanged: (i) => setState(() => _testament = i),
                       ),
@@ -348,7 +348,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                   padding: EdgeInsets.fromLTRB(side, 8, side, 0),
                   sliver: SliverList.list(
                     children: [
-                      Text('Mee bezig', style: AppTheme.h2),
+                      Text(tr('profile.bible_progress_screen.mee-bezig'), style: AppTheme.h2),
                       const SizedBox(height: 10),
                       BookPairs(
                         gap: 10,
@@ -365,15 +365,15 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
                   padding: EdgeInsets.fromLTRB(side, 32, side, 32),
                   sliver: SliverToBoxAdapter(
                     child: Text(
-                      'Niets gevonden. Probeer de naam van een bijbelboek.',
+                      tr('profile.bible_progress_screen.niets-gevonden-probeer-de-naam-van'),
                       textAlign: TextAlign.center,
                       style: AppTheme.body,
                     ),
                   ),
                 ),
-              for (final (name, isNew) in const [
-                ('Oude Testament', false),
-                ('Nieuwe Testament', true),
+              for (final (name, isNew) in [
+                (tr('profile.bible_progress_screen.oude-testament'), false),
+                (tr('profile.bible_progress_screen.nieuwe-testament'), true),
               ])
                 if (hits.any((b) => b.isNewTestament == isNew))
                   SliverPadding(
@@ -435,12 +435,11 @@ class _ProgressBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = progress;
-    final read = '${formatShelfCount(p.chaptersRead)} van '
-        '${formatShelfCount(p.chaptersTotal)} hoofdstukken';
-    final books = '${p.booksCompleted} van ${p.booksTotal} boeken';
+    final read = tr('profile.bible_progress_screen.van-hoofdstukken', {'chaptersRead': formatShelfCount(p.chaptersRead), 'chaptersTotal': formatShelfCount(p.chaptersTotal)});
+    final books = tr('profile.bible_progress_screen.van-boeken', {'booksCompleted': p.booksCompleted, 'booksTotal': p.booksTotal});
     return Semantics(
       button: true,
-      label: '${formatBiblePercent(p.percent)} van de Bijbel gelezen, $read, $books uit. $action',
+      label: tr('profile.bible_progress_screen.van-de-bijbel-gelezen-uit', {'percent': formatBiblePercent(p.percent), 'read': read, 'books': books, 'action': action}),
       excludeSemantics: true,
       child: StudyBannerSurface(
         image: image,
@@ -554,7 +553,7 @@ class BibleProgressSkeleton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Semantics(
-      label: 'Leesvoortgang laden',
+      label: tr('profile.bible_progress_screen.leesvoortgang-laden'),
       child: ListView(
         padding: const EdgeInsets.fromLTRB(16, 14, 16, 40),
         children: const [

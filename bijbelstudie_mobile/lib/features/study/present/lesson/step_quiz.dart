@@ -8,6 +8,7 @@ import '../../../feedback/data/review_prompt.dart';
 import '../../../learn/present/learn_ui.dart';
 import '../../../learn/present/round_screen.dart';
 import 'lesson_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The quiz step of a lesson: the same exercises and the same feel as the
 /// practice rounds and the part test on the path. The lesson's foot can always
@@ -58,21 +59,21 @@ class _LessonQuizStepState extends ConsumerState<LessonQuizStep> {
       return LearnCentered(
         foot: [
           LearnButton(
-            label: 'Nog een keer',
+            label: tr('study.lesson.step_quiz.nog-een-keer'),
             kind: LearnBtnKind.secondary,
             onPressed: () => setState(() => _done = false),
           ),
         ],
         children: [
           Text(
-            'Quiz gemaakt',
+            tr('study.lesson.step_quiz.quiz-gemaakt'),
             textAlign: TextAlign.center,
             style: AppTheme.screenTitle.copyWith(fontSize: 26),
           ),
           LearnTiles([
             LearnTile(
               value: '${widget.score}/${widget.total}',
-              label: 'goed',
+              label: tr('study.lesson.step_quiz.goed'),
               accent: true,
             ),
           ]),

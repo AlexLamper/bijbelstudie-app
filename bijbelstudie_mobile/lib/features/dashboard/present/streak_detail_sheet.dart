@@ -10,6 +10,7 @@ import '../../studies/present/studies_providers.dart';
 import '../data/dashboard_models.dart';
 import 'dashboard_providers.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// The detail panel behind the header streak/week-goal ring
 /// (`HomeStreakIndicator`). Says, in plain Dutch and as briefly as it can,
@@ -84,8 +85,8 @@ final _kWeekdayLabels = weekdayInitials;
 /// The header mark is 48; the sheet shows the same icon, plain, at this size.
 const double _kMarkSize = 40;
 
-String _dayWord(int n) => n == 1 ? 'dag' : 'dagen';
-String _lessonWord(int n) => n == 1 ? 'les' : 'lessen';
+String _dayWord(int n) => n == 1 ? tr('dashboard.streak_detail_sheet.dag') : tr('dashboard.streak_detail_sheet.dagen');
+String _lessonWord(int n) => n == 1 ? tr('dashboard.streak_detail_sheet.les') : tr('dashboard.streak_detail_sheet.lessen');
 
 class _StreakDetailSheet extends ConsumerWidget {
   const _StreakDetailSheet({
@@ -123,42 +124,39 @@ class _StreakDetailSheet extends ConsumerWidget {
 
   /// "Elke dag", "3x per week (ma, wo, vr)", …
   String get _cadenceLabel {
-    if (!_isWeekGoal) return 'elke dag';
+    if (!_isWeekGoal) return tr('dashboard.streak_detail_sheet.elke-dag');
     if (cadence.fixedWeekdays.isEmpty) {
-      return '${cadence.weekGoalTarget}x per week';
+      return tr('dashboard.streak_detail_sheet.x-per-week', {'weekGoalTarget': cadence.weekGoalTarget});
     }
     final days = cadence.fixedWeekdays.toList()..sort();
     final labels = days.map((d) => _kWeekdayLabels[d - 1]).join(', ');
-    return '${cadence.weekGoalTarget}x per week ($labels)';
+    return tr('dashboard.streak_detail_sheet.x-per-week-2', {'weekGoalTarget': cadence.weekGoalTarget, 'labels': labels});
   }
 
   /// The count under the title. Singular and plural are both real cases here:
   /// a streak of 1 is the most common streak there is.
   String get _countLine {
     if (_isWeekGoal) {
-      return '$completionsThisWeek van de ${cadence.weekGoalTarget} keer deze week';
+      return tr('dashboard.streak_detail_sheet.van-de-keer-deze-week', {'completionsThisWeek': completionsThisWeek, 'weekGoalTarget': cadence.weekGoalTarget});
     }
-    if (streak > 0) return '$streak ${_dayWord(streak)} op rij';
+    if (streak > 0) return tr('dashboard.streak_detail_sheet.op-rij', {'streak': streak, 'streak2': _dayWord(streak)});
     // The popup opens on its own, a brand-new account included: an invitation
     // reads better there than a bare "nothing yet".
-    return dismissLabel != null ? 'Lees vandaag een hoofdstuk en je reeks begint' : 'Nog geen reeks';
+    return dismissLabel != null ? tr('dashboard.streak_detail_sheet.lees-vandaag-een-hoofdstuk-en-je') : tr('dashboard.streak_detail_sheet.nog-geen-reeks');
   }
 
   /// What the vriesdag line says. Three states, because all three are worth
   /// saying: one is holding the reeks up right now, there are some in the bank,
   /// or there are none yet and the reader should know how to get one.
   String get _freezeLine {
-    final word = freezes == 1 ? 'vriesdag' : 'vriesdagen';
+    final word = freezes == 1 ? tr('dashboard.streak_detail_sheet.vriesdag') : tr('dashboard.streak_detail_sheet.vriesdagen');
     if (freezeHolding) {
-      return 'Een vriesdag houdt je reeks heel voor de dag die je oversloeg. '
-          'Je hebt er nog $freezes over. Lees je vandaag, dan loopt je reeks gewoon door.';
+      return tr('dashboard.streak_detail_sheet.een-vriesdag-houdt-je-reeks-heel', {'freezes': freezes});
     }
     if (freezes > 0) {
-      return 'Je hebt $freezes $word gespaard: mis je een dag, dan blijft je reeks staan. '
-          'Je krijgt er een bij elke zevende dag op rij.';
+      return tr('dashboard.streak_detail_sheet.je-hebt-gespaard-mis-je-een', {'freezes': freezes, 'word': word});
     }
-    return 'Nog geen vriesdagen. Lees zeven dagen op rij, dan krijg je er een: '
-        'die vangt een dag op die je mist.';
+    return tr('dashboard.streak_detail_sheet.nog-geen-vriesdagen-lees-zeven-dagen');
   }
 
   /// The very mark the reader just tapped in the header, drawn plain: the
@@ -167,10 +165,10 @@ class _StreakDetailSheet extends ConsumerWidget {
     final target = cadence.weekGoalTarget;
     return Semantics(
       label: _isWeekGoal
-          ? '$completionsThisWeek van $target ${_lessonWord(target)} deze week'
+          ? tr('dashboard.streak_detail_sheet.van-deze-week', {'completionsThisWeek': completionsThisWeek, 'target': target, 'target2': _lessonWord(target)})
           : (freezeHolding
-                ? 'Reeks van $streak ${_dayWord(streak)}, bevroren met een vriesdag'
-                : 'Reeks van $streak ${_dayWord(streak)}'),
+                ? tr('dashboard.streak_detail_sheet.reeks-van-bevroren-met-een-vriesdag', {'streak': streak, 'streak2': _dayWord(streak)})
+                : tr('dashboard.streak_detail_sheet.reeks-van', {'streak': streak, 'streak2': _dayWord(streak)})),
       child: Icon(
         _isWeekGoal
             ? Icons.check_circle_outline
@@ -217,7 +215,7 @@ class _StreakDetailSheet extends ConsumerWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        _isWeekGoal ? 'Je weekdoel' : 'Je leesreeks',
+                        _isWeekGoal ? tr('dashboard.streak_detail_sheet.je-weekdoel') : tr('dashboard.streak_detail_sheet.je-leesreeks'),
                         style: AppTheme.displayTitle.copyWith(color: scheme.onSurface),
                       ),
                       const SizedBox(height: 2),
@@ -232,8 +230,8 @@ class _StreakDetailSheet extends ConsumerWidget {
                         const SizedBox(height: 2),
                         Text(
                           streak >= best
-                              ? 'Je beste reeks tot nu toe'
-                              : 'Beste reeks: $best ${_dayWord(best)}',
+                              ? tr('dashboard.streak_detail_sheet.je-beste-reeks-tot-nu-toe')
+                              : tr('dashboard.streak_detail_sheet.beste-reeks', {'best': best, 'best2': _dayWord(best)}),
                           style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
                         ),
                       ],
@@ -247,8 +245,8 @@ class _StreakDetailSheet extends ConsumerWidget {
             const SizedBox(height: 20),
             Text(
               _isWeekGoal
-                  ? 'Je doel: $_cadenceLabel een hoofdstuk lezen of een les afronden.'
-                  : 'Elke dag een hoofdstuk lezen of een les afronden houdt je reeks lopend.',
+                  ? tr('dashboard.streak_detail_sheet.je-doel-een-hoofdstuk-lezen-of', {'cadenceLabel': _cadenceLabel})
+                  : tr('dashboard.streak_detail_sheet.elke-dag-een-hoofdstuk-lezen-of'),
               style: AppTheme.bodyMuted,
             ),
             // Always said, also at nul vriesdagen: a reader who does not know
@@ -279,7 +277,7 @@ class _StreakDetailSheet extends ConsumerWidget {
               )
             else
             SiteButton(
-              label: pick != null ? 'Verder met ${pick.study.title}' : 'Bekijk bijbelstudies',
+              label: pick != null ? tr('dashboard.streak_detail_sheet.verder-met', {'title': pick.study.title}) : tr('dashboard.streak_detail_sheet.bekijk-bijbelstudies'),
               trailingIcon: Icons.arrow_forward,
               onPressed: () {
                 Navigator.of(context).pop();
@@ -299,9 +297,9 @@ class _StreakDetailSheet extends ConsumerWidget {
 
 /// What the screen reader says about one day of the strip.
 String _dayStatus(WeekDay day) {
-  if (day.count > 0) return '${day.label}: gelezen';
-  if (day.frozen) return '${day.label}: vriesdag gebruikt, je reeks bleef staan';
-  return '${day.label}: niets gelezen';
+  if (day.count > 0) return tr('dashboard.streak_detail_sheet.gelezen', {'label': day.label});
+  if (day.frozen) return tr('dashboard.streak_detail_sheet.vriesdag-gebruikt-je-reeks-bleef-staan', {'label': day.label});
+  return tr('dashboard.streak_detail_sheet.niets-gelezen', {'label': day.label});
 }
 
 /// A compact Ma-Zo strip: a filled dot for a day with activity, an outline for

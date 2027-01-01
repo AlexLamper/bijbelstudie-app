@@ -17,6 +17,7 @@ import 'ai_conversation_store.dart';
 import 'ai_disclaimer.dart';
 import 'ai_report_sheet.dart';
 import 'ai_suggested_question.dart';
+import '../../../i18n/i18n.dart';
 
 /// The AI-assistent tab of the study page.
 ///
@@ -51,10 +52,10 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
   // with it. Only the composer and the scroll position are view state and may
   // be rebuilt.
 
-  static const _suggestions = [
-    'Wat is de kern van dit hoofdstuk?',
-    'Welke historische context helpt hier?',
-    'Hoe pas ik dit toe in mijn leven?',
+  static final _suggestions = [
+    tr('ai.ai_assistant_pane.wat-is-de-kern-van-dit'),
+    tr('ai.ai_assistant_pane.welke-historische-context-helpt-hier'),
+    tr('ai.ai_assistant_pane.hoe-pas-ik-dit-toe-in'),
   ];
 
   @override
@@ -218,8 +219,8 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
               // `cap` is the server's: 1 when the AI is this reader's
               // personal limit after the reverse trial, else the free 3.
               quota.cap == 1
-                  ? 'Nog ${quota.remaining} van 1 gratis vraag vandaag'
-                  : 'Nog ${quota.remaining} van ${quota.cap} gratis vragen vandaag',
+                  ? tr('ai.ai_assistant_pane.nog-van-1-gratis-vraag-vandaag', {'remaining': quota.remaining})
+                  : tr('ai.ai_assistant_pane.nog-van-gratis-vragen-vandaag', {'remaining': quota.remaining, 'cap': quota.cap}),
               textAlign: TextAlign.center,
               style: AppTheme.small.copyWith(
                 fontWeight: FontWeight.w600,
@@ -278,7 +279,7 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
                   Padding(
                     padding: const EdgeInsets.only(left: 10),
                     child: AppButton(
-                      label: 'Pro',
+                      label: tr('ai.ai_assistant_pane.pro'),
                       size: AppButtonSize.small,
                       expand: false,
                       onPressed: () {
@@ -294,7 +295,7 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
                   Padding(
                     padding: const EdgeInsets.only(left: 10),
                     child: AppButton(
-                      label: 'Inloggen',
+                      label: tr('ai.ai_assistant_pane.inloggen'),
                       size: AppButtonSize.small,
                       expand: false,
                       onPressed: () => context.push('/login'),
@@ -306,7 +307,7 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 6),
           child: Text(
-            'AI kan fouten maken. Controleer met de Bijbel.',
+            tr('ai.ai_assistant_pane.ai-kan-fouten-maken-controleer-met'),
             textAlign: TextAlign.center,
             style: AppTheme.small,
           ),
@@ -329,8 +330,8 @@ class _AiAssistantPaneState extends ConsumerState<AiAssistantPane> {
                     onSubmitted: _send,
                     decoration: InputDecoration(
                       hintText: blocked == null
-                          ? 'Stel een vraag over dit hoofdstuk…'
-                          : 'Niet beschikbaar',
+                          ? tr('ai.ai_assistant_pane.stel-een-vraag-over-dit-hoofdstuk')
+                          : tr('ai.ai_assistant_pane.niet-beschikbaar'),
                       isDense: true,
                     ),
                   ),
@@ -364,7 +365,7 @@ class _SendButton extends StatelessWidget {
     return Semantics(
       button: true,
       enabled: enabled,
-      label: 'Versturen',
+      label: tr('ai.ai_assistant_pane.versturen'),
       excludeSemantics: true,
       child: PressDown(
         enabled: enabled,
@@ -426,11 +427,10 @@ class _EmptyPrompt extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 14),
-        Text('AI-assistent', textAlign: TextAlign.center, style: AppTheme.h2),
+        Text(tr('ai.ai_assistant_pane.ai-assistent'), textAlign: TextAlign.center, style: AppTheme.h2),
         const SizedBox(height: 6),
         Text(
-          'Stel een vraag over het hoofdstuk dat je leest. '
-          'De assistent kent de tekst die nu open staat.',
+          tr('ai.ai_assistant_pane.stel-een-vraag-over-het-hoofdstuk'),
           textAlign: TextAlign.center,
           style: AppTheme.body,
         ),
@@ -518,8 +518,8 @@ class _TurnBubble extends StatelessWidget {
             onPressed: report,
             icon: LucideIcon(LucideIcons.flag, size: 14, color: AppTheme.inkMuted),
             label: Text(
-              'Melden',
-              semanticsLabel: 'AI-antwoord melden',
+              tr('ai.ai_assistant_pane.melden'),
+              semanticsLabel: tr('ai.ai_assistant_pane.ai-antwoord-melden'),
               style: AppTheme.small,
             ),
             style: TextButton.styleFrom(

@@ -14,6 +14,7 @@ import '../../study/present/study_pane_controller.dart';
 import 'guide_cues.dart';
 import 'guide_hand.dart';
 import 'tour_controller.dart';
+import '../../../i18n/i18n.dart';
 
 /// Wraps the whole app so the guide can paint over every route, the bottom
 /// nav and the open sheets included. Installed once, from
@@ -776,7 +777,7 @@ class _GuideTipLayerState extends ConsumerState<_GuideTipLayer>
                     child: TextButton(
                       onPressed: () =>
                           ref.read(guideTipsProvider.notifier).dismiss(),
-                      child: const Text('Begrepen'),
+                      child: Text(tr('onboarding.tour_overlay.begrepen')),
                     ),
                   ),
                 ],

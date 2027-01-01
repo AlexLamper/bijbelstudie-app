@@ -9,6 +9,7 @@ import 'package:path_provider/path_provider.dart';
 import '../../../../core/theme/app_theme.dart';
 import 'daily_verse_photo.dart';
 import 'daily_verse_scrim.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The share image's size in logical pixels; captured at [_pixelRatio] this
 /// is 1440 x 2560, the 9:16 of a WhatsApp or Instagram status. Above the
@@ -187,7 +188,7 @@ class DailyVerseShareCanvas extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'TEKST VAN DE DAG',
+                tr('dashboard.widgets.daily_verse_share_image.tekst-van-de-dag'),
                 style: AppTheme.overline.copyWith(
                   color: Colors.white.withValues(alpha: 0.72),
                   fontSize: 10.5,

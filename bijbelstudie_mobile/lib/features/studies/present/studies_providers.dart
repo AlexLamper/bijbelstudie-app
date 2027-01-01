@@ -8,6 +8,7 @@ import '../data/studies_repository.dart';
 import '../data/study_models.dart';
 import '../data/study_plan_store.dart';
 import '../data/study_progress_repository.dart';
+import '../../../i18n/i18n.dart';
 
 final _rawCuratedStudiesProvider =
     FutureProvider.autoDispose<List<CuratedStudy>>((ref) {
@@ -136,12 +137,12 @@ final studyEnrollmentProvider = Provider.autoDispose
 /// they are the ones that fit on a 390px screen without scrolling; the two
 /// chips about this reader follow, so nothing that worked before is gone.
 enum StudiesFilter {
-  forYou('Voor jou'),
-  books('Bijbelboeken'),
-  people('Personen'),
-  themes("Thema's"),
-  mine('Mijn studies'),
-  completed('Voltooid');
+  forYou('studies.studies_providers.voor-jou'),
+  books('studies.studies_providers.bijbelboeken'),
+  people('studies.studies_providers.personen'),
+  themes('studies.studies_providers.thema-s'),
+  mine('studies.studies_providers.mijn-studies'),
+  completed('studies.studies_providers.voltooid');
 
   const StudiesFilter(this.labelKey);
 

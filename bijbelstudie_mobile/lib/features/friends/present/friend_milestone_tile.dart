@@ -4,6 +4,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../profile/domain/profile_stats.dart';
 import '../data/friend_models.dart';
 import 'friends_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// What a friend achieved, as quietly as it can be said: a flat icon in the
 /// tone of the achievement, what it is called and what it took.
@@ -70,24 +71,24 @@ class FriendMilestoneTile extends StatelessWidget {
 }
 
 /// Badges only the server awards, with the copy of its `lib/badgeCatalog.ts`.
-const _serverOnly = <String, (String, String, IconData, BadgeTone)>{
-  'streak60': ('60-dagenreeks', '60 dagen op rij gelezen', Icons.local_fire_department, BadgeTone.flame),
-  'streak90': ('90-dagenreeks', '90 dagen op rij gelezen', Icons.local_fire_department, BadgeTone.flame),
-  'streak120': ('120-dagenreeks', '120 dagen op rij gelezen', Icons.local_fire_department, BadgeTone.flame),
-  'verified': ('Geverifieerd', 'Geverifieerd account', Icons.verified_outlined, BadgeTone.teal),
-  'contributor': ('Bijdrager', 'Schreef mee aan een studie', Icons.volunteer_activism_outlined, BadgeTone.teal),
-  'completed5': ('Vijf studies af', '5 studies voltooid', Icons.school_outlined, BadgeTone.ai),
-  'completed10': ('Tien studies af', '10 studies voltooid', Icons.school_outlined, BadgeTone.ai),
-  'bibleyear': ('Hele Bijbel gelezen', 'In een jaar de Bijbel door', Icons.menu_book_outlined, BadgeTone.teal),
-  'points100': ('100 XP', '100 XP verdiend', Icons.bolt_outlined, BadgeTone.positive),
-  'points500': ('500 XP', '500 XP verdiend', Icons.bolt_outlined, BadgeTone.positive),
-  'points1000': ('1000 XP', '1000 XP verdiend', Icons.bolt_outlined, BadgeTone.positive),
-  'premium': ('BijbelStudie Pro', 'Leest en studeert nu met Pro', Icons.workspace_premium_outlined, BadgeTone.teal),
-  'invite': ('Uitnodiger', 'Nodigde een vriend uit', Icons.person_add_alt_outlined, BadgeTone.teal),
-  'commenter': ('Deelnemer', 'Plaatste een bericht', Icons.chat_bubble_outline, BadgeTone.ai),
-  'profilepic': ('Profielfoto', 'Stelde een profielfoto in', Icons.photo_camera_outlined, BadgeTone.teal),
-  'tester': ('Bètatester', 'Test BijbelStudie mee', Icons.science_outlined, BadgeTone.ai),
-  'anniversary': ('Eén jaar lid', 'Al een jaar bij BijbelStudie', Icons.celebration_outlined, BadgeTone.positive),
+final _serverOnly = <String, (String, String, IconData, BadgeTone)>{
+  'streak60': ('60-dagenreeks', tr('friends.friend_milestone_tile.60-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
+  'streak90': ('90-dagenreeks', tr('friends.friend_milestone_tile.90-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
+  'streak120': ('120-dagenreeks', tr('friends.friend_milestone_tile.120-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
+  'verified': (tr('friends.friend_milestone_tile.geverifieerd'), tr('friends.friend_milestone_tile.geverifieerd-account'), Icons.verified_outlined, BadgeTone.teal),
+  'contributor': (tr('friends.friend_milestone_tile.bijdrager'), tr('friends.friend_milestone_tile.schreef-mee-aan-een-studie'), Icons.volunteer_activism_outlined, BadgeTone.teal),
+  'completed5': (tr('friends.friend_milestone_tile.vijf-studies-af'), tr('friends.friend_milestone_tile.5-studies-voltooid'), Icons.school_outlined, BadgeTone.ai),
+  'completed10': (tr('friends.friend_milestone_tile.tien-studies-af'), tr('friends.friend_milestone_tile.10-studies-voltooid'), Icons.school_outlined, BadgeTone.ai),
+  'bibleyear': (tr('friends.friend_milestone_tile.hele-bijbel-gelezen'), tr('friends.friend_milestone_tile.in-een-jaar-de-bijbel-door'), Icons.menu_book_outlined, BadgeTone.teal),
+  'points100': ('100 XP', tr('friends.friend_milestone_tile.100-xp-verdiend'), Icons.bolt_outlined, BadgeTone.positive),
+  'points500': ('500 XP', tr('friends.friend_milestone_tile.500-xp-verdiend'), Icons.bolt_outlined, BadgeTone.positive),
+  'points1000': ('1000 XP', tr('friends.friend_milestone_tile.1000-xp-verdiend'), Icons.bolt_outlined, BadgeTone.positive),
+  'premium': (tr('friends.friend_milestone_tile.bijbelstudie-pro'), tr('friends.friend_milestone_tile.leest-en-studeert-nu-met-pro'), Icons.workspace_premium_outlined, BadgeTone.teal),
+  'invite': (tr('friends.friend_milestone_tile.uitnodiger'), tr('friends.friend_milestone_tile.nodigde-een-vriend-uit'), Icons.person_add_alt_outlined, BadgeTone.teal),
+  'commenter': (tr('friends.friend_milestone_tile.deelnemer'), tr('friends.friend_milestone_tile.plaatste-een-bericht'), Icons.chat_bubble_outline, BadgeTone.ai),
+  'profilepic': (tr('friends.friend_milestone_tile.profielfoto'), tr('friends.friend_milestone_tile.stelde-een-profielfoto-in'), Icons.photo_camera_outlined, BadgeTone.teal),
+  'tester': (tr('friends.friend_milestone_tile.betatester'), tr('friends.friend_milestone_tile.test-bijbelstudie-mee'), Icons.science_outlined, BadgeTone.ai),
+  'anniversary': (tr('friends.friend_milestone_tile.een-jaar-lid'), tr('friends.friend_milestone_tile.al-een-jaar-bij-bijbelstudie'), Icons.celebration_outlined, BadgeTone.positive),
 };
 
 /// The badge a milestone post is about. Never shows an id: an award this build
@@ -115,7 +116,7 @@ BadgeDefinition friendMilestoneBadge(FriendPost post) {
         BadgeCatalog.milestones.where((b) => b.id == id).firstOrNull;
     if (known != null) return known;
     return make(
-      reference.isNotEmpty ? reference : 'Nieuwe badge',
+      reference.isNotEmpty ? reference : tr('friends.friend_milestone_tile.nieuwe-badge'),
       '',
       Icons.military_tech_outlined,
       BadgeTone.ai,
@@ -125,17 +126,17 @@ BadgeDefinition friendMilestoneBadge(FriendPost post) {
       ? int.tryParse(source.substring('streak:'.length))
       : int.tryParse(RegExp(r'^(\d+) dagen op rij').firstMatch(body)?.group(1) ?? '');
   if (days != null) {
-    return make('$days dagen op rij', 'Elke dag in de Bijbel gelezen',
+    return make(tr('friends.friend_milestone_tile.dagen-op-rij', {'days': days}), tr('friends.friend_milestone_tile.elke-dag-in-de-bijbel-gelezen'),
         Icons.local_fire_department, BadgeTone.flame);
   }
   if (source.startsWith('study:')) {
     return make(
-      reference.isNotEmpty ? reference : 'Studie afgerond',
-      reference.isNotEmpty ? 'Studie afgerond' : '',
+      reference.isNotEmpty ? reference : tr('friends.friend_milestone_tile.studie-afgerond'),
+      reference.isNotEmpty ? tr('friends.friend_milestone_tile.studie-afgerond') : '',
       Icons.school_outlined,
       BadgeTone.ai,
     );
   }
-  return make(body.isEmpty ? 'Een mijlpaal' : body, '', Icons.emoji_events_outlined,
+  return make(body.isEmpty ? tr('friends.friend_milestone_tile.een-mijlpaal') : body, '', Icons.emoji_events_outlined,
       BadgeTone.teal);
 }

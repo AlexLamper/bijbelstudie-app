@@ -16,6 +16,7 @@ import '../data/profile_model.dart';
 import '../domain/profile_activity.dart';
 import '../domain/profile_stats.dart';
 import 'profile_activity_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// The filter bar plus the stack of activity cards.
 class ProfileActivityFeed extends ConsumerWidget {
@@ -182,7 +183,7 @@ class _MetaRow extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final name = displayFirstName(profile.name, profile.email) == null
-        ? 'Jij'
+        ? tr('profile.profile_activity_feed.jij')
         : profile.name.trim();
     final at = entry.at;
 
@@ -233,7 +234,7 @@ class _MetaRow extends StatelessWidget {
                   // Nothing in this app is published anywhere, so the privacy
                   // mark is a statement of fact, not a setting.
                   Text(
-                    'Alleen jij',
+                    tr('profile.profile_activity_feed.alleen-jij'),
                     style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
                   ),
                 ],
@@ -373,8 +374,8 @@ class _StudyBody extends StatelessWidget {
         const SizedBox(height: 6),
         Text(
           entry.lessonsTotal == 0
-              ? 'Nog geen lessen'
-              : '${entry.lessonsDone} van ${entry.lessonsTotal} lessen afgerond',
+              ? tr('profile.profile_activity_feed.nog-geen-lessen')
+              : tr('profile.profile_activity_feed.van-lessen-afgerond', {'lessonsDone': entry.lessonsDone, 'lessonsTotal': entry.lessonsTotal}),
           style: AppTheme.caption.copyWith(color: AppTheme.inkFaint),
         ),
       ],
@@ -441,7 +442,7 @@ class _InteractionRow extends StatelessWidget {
         const Spacer(),
         if (entry.kind == ProfileActivityKind.badge)
           Text(
-            'Behaald',
+            tr('profile.profile_activity_feed.behaald'),
             style: AppTheme.caption.copyWith(color: AppTheme.positive),
           ),
         const SizedBox(width: 8),
@@ -467,7 +468,7 @@ class _OverflowMenu extends ConsumerWidget {
 
     return PopupMenuButton<String>(
       icon: Icon(Icons.more_horiz, size: 20, color: AppTheme.inkMuted),
-      tooltip: 'Meer',
+      tooltip: tr('profile.profile_activity_feed.meer'),
       position: PopupMenuPosition.under,
       onSelected: (value) {
         switch (value) {
@@ -494,13 +495,13 @@ class _OverflowMenu extends ConsumerWidget {
       },
       itemBuilder: (context) => [
         if (note != null) ...[
-          const PopupMenuItem(value: 'read', child: Text('Openen in de lezer')),
-          const PopupMenuItem(value: 'share', child: Text('Delen')),
+          PopupMenuItem(value: 'read', child: Text(tr('profile.profile_activity_feed.openen-in-de-lezer'))),
+          PopupMenuItem(value: 'share', child: Text(tr('profile.profile_activity_feed.delen'))),
         ],
         if (study != null)
-          const PopupMenuItem(
+          PopupMenuItem(
             value: 'study',
-            child: Text('Bijbelstudie openen'),
+            child: Text(tr('profile.profile_activity_feed.bijbelstudie-openen')),
           ),
       ],
     );

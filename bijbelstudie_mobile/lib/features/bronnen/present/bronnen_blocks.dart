@@ -6,6 +6,7 @@ import '../../../core/ui/pressable.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../domain/bronnen_models.dart';
 import 'bronnen_parts.dart';
+import '../../../i18n/i18n.dart';
 
 /// Opens the app's Bible reader at a resolved reference.
 typedef OpenBronRef = void Function(BronRef ref);
@@ -474,7 +475,7 @@ class _RefText extends StatelessWidget {
               child: Container(
                 constraints: const BoxConstraints(minHeight: 36),
                 alignment: Alignment.centerLeft,
-                child: Text('${ref.chapterLabel} lezen', style: AppTheme.link),
+                child: Text(tr('bronnen.bronnen_blocks.lezen', {'chapterLabel': ref.chapterLabel}), style: AppTheme.link),
               ),
             ),
           ),

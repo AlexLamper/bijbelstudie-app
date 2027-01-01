@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:dio/dio.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../../i18n/i18n.dart';
 
 /// One day's reminder text, already personalised by the server.
 class ReminderVariant {
@@ -74,29 +75,29 @@ class ReminderCopySource {
   /// talking to an older server. Deliberately token-free: with no reading
   /// history there is no book to name, and a reminder that says "{boek}" is
   /// worse than a plain one.
-  static const List<ReminderVariant> bundledFallback = [
+  static final List<ReminderVariant> bundledFallback = [
     ReminderVariant(
       variantId: 'd03',
-      title: 'Even stil bij het Woord',
-      body: 'Je vaste moment. Eén hoofdstuk, meer hoeft niet.',
+      title: tr('core.notifications.reminder_copy.even-stil-bij-het-woord'),
+      body: tr('core.notifications.reminder_copy.je-vaste-moment-een-hoofdstuk-meer'),
       deepLink: '/dashboard',
     ),
     ReminderVariant(
       variantId: 'd07',
-      title: 'Tijd voor een hoofdstuk',
-      body: 'Kort lezen telt ook. Begin waar je gebleven was.',
+      title: tr('core.notifications.reminder_copy.tijd-voor-een-hoofdstuk'),
+      body: tr('core.notifications.reminder_copy.kort-lezen-telt-ook-begin-waar'),
       deepLink: '/dashboard',
     ),
     ReminderVariant(
       variantId: 'd10',
-      title: 'Je Bijbel ligt klaar',
-      body: 'Geen haast. Lees zo ver als je komt.',
+      title: tr('core.notifications.reminder_copy.je-bijbel-ligt-klaar'),
+      body: tr('core.notifications.reminder_copy.geen-haast-lees-zo-ver-als'),
       deepLink: '/dashboard',
     ),
     ReminderVariant(
       variantId: 'd16',
-      title: 'Eén hoofdstuk',
-      body: 'Meer vraagt vandaag niemand van je.',
+      title: tr('core.notifications.reminder_copy.een-hoofdstuk'),
+      body: tr('core.notifications.reminder_copy.meer-vraagt-vandaag-niemand-van-je'),
       deepLink: '/dashboard',
     ),
   ];

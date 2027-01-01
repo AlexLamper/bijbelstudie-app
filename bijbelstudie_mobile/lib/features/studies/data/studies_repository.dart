@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
 import 'study_models.dart';
+import '../../../i18n/i18n.dart';
 
 final studiesRepositoryProvider = Provider((ref) {
   return StudiesRepository(ref.watch(apiClientProvider));
@@ -30,10 +31,10 @@ class StudiesRepository {
         try {
           return await _fetch('/studies');
         } on DioException catch (inner) {
-          throw Exception('Fout bij ophalen studies: ${inner.message}');
+          throw Exception(tr('studies.studies_repository.fout-bij-ophalen-studies', {'message': inner.message}));
         }
       }
-      throw Exception('Fout bij ophalen studies: ${e.message}');
+      throw Exception(tr('studies.studies_repository.fout-bij-ophalen-studies', {'message': e.message}));
     }
   }
 

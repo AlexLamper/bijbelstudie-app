@@ -9,6 +9,7 @@ import 'address_book.dart';
 import 'contact_discovery_providers.dart';
 import 'contact_hashing.dart';
 import 'contacts_source.dart' show contactsSourceProvider;
+import '../../../../i18n/i18n.dart';
 
 /// "Nodig uit": people from the reader's own address book who do not use
 /// BijbelStudie yet, and the one tap that asks them to.
@@ -183,7 +184,7 @@ List<InviteCandidate> searchInvitees(
 /// line with their personal link (the server's `shareText`, so the reward it
 /// promises is the one the server will actually give).
 String inviteMessage({String? firstName, String? shareText}) {
-  final greeting = firstName == null ? 'Hoi,' : 'Hoi $firstName,';
+  final greeting = firstName == null ? tr('friends.contacts.contact_invites.hoi') : tr('friends.contacts.contact_invites.hoi-2', {'firstName': firstName});
   return '$greeting\n\n${inviteLine(shareText)}';
 }
 
@@ -191,7 +192,7 @@ String inviteMessage({String? firstName, String? shareText}) {
 /// fetched (offline, an older deployment): the invite still goes out, just
 /// without the personal link.
 String inviteLine(String? shareText) => (shareText == null || shareText.trim().isEmpty)
-    ? 'Ik gebruik BijbelStudie voor mijn bijbelstudie. Doe je mee? https://www.bijbelstudie.io'
+    ? tr('friends.contacts.contact_invites.ik-gebruik-bijbelstudie-voor-mijn-bijbelstudie')
     : shareText.trim();
 
 /// How an invite went out.

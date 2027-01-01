@@ -9,6 +9,8 @@
 /// work.
 library;
 
+import '../../../i18n/i18n.dart';
+
 String _str(Object? value, [String fallback = '']) =>
     value is String ? value : fallback;
 
@@ -25,14 +27,14 @@ List<Map<String, dynamic>> _maps(Object? value) {
   ];
 }
 
-const _plurals = {
-  'zondag': 'zondagen',
-  'artikel': 'artikelen',
-  'hoofdstuk': 'hoofdstukken',
-  'formulier': 'formulieren',
-  'gebed': 'gebeden',
-  'belijdenis': 'belijdenissen',
-  'deel': 'delen',
+final _plurals = {
+  'zondag': tr('bronnen.bronnen_models.zondagen'),
+  'artikel': tr('bronnen.bronnen_models.artikelen'),
+  'hoofdstuk': tr('bronnen.bronnen_models.hoofdstukken'),
+  'formulier': tr('bronnen.bronnen_models.formulieren'),
+  'gebed': tr('bronnen.bronnen_models.gebeden'),
+  'belijdenis': tr('bronnen.bronnen_models.belijdenissen'),
+  'deel': tr('bronnen.bronnen_models.delen'),
 };
 
 /// "52 zondagen", "1 artikel". Unknown nouns are used as they are.
@@ -46,10 +48,10 @@ String workCountLabel(String noun, int sectionCount, int questionCount) {
   final sections = sectionCountLabel(noun, sectionCount);
   // One undivided section ("Vragen en antwoorden"): only the questions count.
   if (sectionCount == 1 && questionCount > 0) {
-    return '$questionCount ${questionCount == 1 ? 'vraag' : 'vragen'}';
+    return '$questionCount ${questionCount == 1 ? tr('bronnen.bronnen_models.vraag') : tr('bronnen.bronnen_models.vragen')}';
   }
   return questionCount > 0
-      ? '$sections · $questionCount ${questionCount == 1 ? 'vraag' : 'vragen'}'
+      ? '$sections · $questionCount ${questionCount == 1 ? tr('bronnen.bronnen_models.vraag') : tr('bronnen.bronnen_models.vragen')}'
       : sections;
 }
 
@@ -178,7 +180,7 @@ class BronnenIndex {
     ];
     final rest = works.where((w) => !known.contains(w.group)).toList(growable: false);
     if (rest.isNotEmpty) {
-      result.add((const BronGroup(id: '', label: 'Overig'), rest));
+      result.add((BronGroup(id: '', label: tr('bronnen.bronnen_models.overig')), rest));
     }
     return result.where((entry) => entry.$2.isNotEmpty).toList(growable: false);
   }

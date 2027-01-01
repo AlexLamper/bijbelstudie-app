@@ -19,6 +19,7 @@ import '../domain/bible_models.dart';
 import '../domain/copy_policy.dart';
 import 'bible_providers.dart';
 import 'reader_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the sheet was dismissed with: only what opens something of its own.
 /// Everything else the sheet offers is done before it closes.
@@ -135,13 +136,13 @@ class _VerseSheet extends ConsumerWidget {
           id: TourAnchorIds.sheetCommentary,
           child: ReaderSheetRow(
             icon: LucideIcons.bookOpen,
-            label: 'Commentaar bij vers ${verse.number}',
+            label: tr('bible.verse_sheet.commentaar-bij-vers', {'number': verse.number}),
             onTap: () => _openCommentary(context, ref),
           ),
         ),
         ReaderSheetRow(
           icon: LucideIcons.languages,
-          label: 'Grondtekst bij vers ${verse.number}',
+          label: tr('bible.verse_sheet.grondtekst-bij-vers', {'number': verse.number}),
           onTap: () {
             ref.read(tourControllerProvider.notifier).signal(GuideSignal.originalOpened);
             Navigator.of(context).pop(_VerseSheetResult.original);
@@ -151,18 +152,18 @@ class _VerseSheet extends ConsumerWidget {
           id: TourAnchorIds.sheetNote,
           child: ReaderSheetRow(
             icon: LucideIcons.notebookPen,
-            label: 'Notitie toevoegen',
+            label: tr('bible.verse_sheet.notitie-toevoegen'),
             onTap: () => Navigator.of(context).pop(_VerseSheetResult.note),
           ),
         ),
         ReaderSheetRow(
           icon: LucideIcons.bookmarkPlus,
-          label: 'Bladwijzer plaatsen',
+          label: tr('bible.verse_sheet.bladwijzer-plaatsen'),
           onTap: () => _addBookmark(context, ref),
         ),
         ReaderSheetRow(
           icon: LucideIcons.link,
-          label: 'Kruisverwijzingen',
+          label: tr('bible.verse_sheet.kruisverwijzingen'),
           trailing: crossRefCount == 0 ? null : ReaderTag('$crossRefCount'),
           onTap: () {
             ref.read(tourControllerProvider.notifier).signal(GuideSignal.crossRefsOpened);
@@ -171,7 +172,7 @@ class _VerseSheet extends ConsumerWidget {
         ),
         ReaderSheetRow(
           icon: LucideIcons.copy,
-          label: 'Kopiëren',
+          label: tr('bible.verse_sheet.kopieren'),
           ruled: false,
           onTap: () => _copy(context, reference),
         ),
@@ -286,7 +287,7 @@ class _VerseSheet extends ConsumerWidget {
     if (!context.mounted) return;
     final messenger = ScaffoldMessenger.of(context);
     Navigator.of(context).pop();
-    messenger.showSnackBar(const SnackBar(content: Text('Gekopieerd')));
+    messenger.showSnackBar(SnackBar(content: Text(tr('bible.verse_sheet.gekopieerd'))));
   }
 }
 
@@ -306,7 +307,7 @@ class _Colours extends StatelessWidget {
       children: [
         for (final color in HighlightColor.values)
           Semantics(
-            label: 'Markeer ${color.label}',
+            label: tr('bible.verse_sheet.markeer', {'label': color.label}),
             selected: selected == color,
             button: true,
             child: GestureDetector(

@@ -8,6 +8,7 @@ import '../../daily_goal/present/daily_goal_ring.dart';
 import '../data/learn_models.dart';
 import 'path_art/path_art_view.dart';
 import 'streak_flame.dart';
+import '../../../i18n/i18n.dart';
 
 /// The white bar over Studie: today's minutes, the reading streak and the energy
 /// that is left, each a button to what is behind it.
@@ -57,12 +58,12 @@ class LearnStatBar extends StatelessWidget {
           Expanded(
             child: _Stat(
               label: goal.reached
-                  ? 'Dagdoel van ${goal.minutes} minuten gehaald'
-                  : 'Dagdoel: ${goal.minutesShown} van ${goal.minutes} minuten',
+                  ? tr('learn.learn_stat_bar.dagdoel-van-minuten-gehaald', {'minutes': goal.minutes})
+                  : tr('learn.learn_stat_bar.dagdoel-van-minuten', {'minutesShown': goal.minutesShown, 'minutes': goal.minutes}),
               onTap: onGoal,
-              number: goal.reached ? 'Gehaald' : 'Vandaag',
+              number: goal.reached ? tr('learn.learn_stat_bar.gehaald') : tr('learn.learn_stat_bar.vandaag'),
               numberSize: 14,
-              unit: 'doel ${goal.minutes} min',
+              unit: tr('learn.learn_stat_bar.doel-min', {'minutes': goal.minutes}),
               iconWidth: 40,
               icon: Stack(
                 clipBehavior: Clip.none,
@@ -111,10 +112,10 @@ class LearnStatBar extends StatelessWidget {
           Expanded(
             child: _Stat(
               label:
-                  'Reeks van ${state.streak} ${state.streak == 1 ? 'dag' : 'dagen'}',
+                  tr('learn.learn_stat_bar.reeks-van', {'streak': state.streak, 'dagen': state.streak == 1 ? tr('learn.learn_stat_bar.dag') : tr('learn.learn_stat_bar.dagen')}),
               onTap: onStreak,
               number: '${state.streak}',
-              unit: state.streak == 1 ? 'dag' : 'dagen',
+              unit: state.streak == 1 ? tr('learn.learn_stat_bar.dag') : tr('learn.learn_stat_bar.dagen'),
               icon: StreakFlame(size: 28, lit: state.streak > 0),
             ),
           ),
@@ -122,8 +123,8 @@ class LearnStatBar extends StatelessWidget {
           Expanded(
             child: _Stat(
               label: energy.unlimited
-                  ? 'Onbeperkte energie'
-                  : 'Energie: ${energy.left} van ${energy.max}',
+                  ? tr('learn.learn_stat_bar.onbeperkte-energie')
+                  : tr('learn.learn_stat_bar.energie-van', {'left': energy.left, 'energy': energy.max}),
               onTap: energy.unlimited ? null : onEnergy,
               number: energy.unlimited ? '∞' : '${energy.left}',
               unit: 'energie',

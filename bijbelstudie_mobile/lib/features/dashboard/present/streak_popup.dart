@@ -10,6 +10,7 @@ import '../../auth/present/auth_controller.dart';
 import 'dashboard_providers.dart';
 import 'streak_detail_sheet.dart';
 import 'widgets/streak_ring.dart';
+import '../../../i18n/i18n.dart';
 
 /// The streak popup ("Je leesreeks") for a NEW account: shown once, ever, per
 /// account, right after setup and before the guide starts - the guide only
@@ -100,5 +101,5 @@ Future<void> _maybeShow(
 /// Right after setup, before the guide: shows the popup (once per account) and
 /// completes when the reader closes it, so the caller starts the guide after.
 Future<void> showStreakPopupBeforeTour(BuildContext context, WidgetRef ref) {
-  return _maybeShow(context, ref, dismissLabel: 'Start de rondleiding');
+  return _maybeShow(context, ref, dismissLabel: tr('dashboard.streak_popup.start-de-rondleiding'));
 }

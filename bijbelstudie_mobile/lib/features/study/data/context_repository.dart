@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 final contextRepositoryProvider = Provider((ref) {
   return ContextRepository(ref.watch(apiClientProvider));
@@ -77,9 +78,8 @@ class GeoImage {
 
 /// Wikimedia refuses a request with no User-Agent outright (403) and asks for a
 /// descriptive one by policy, so every image request from this app sends these.
-const Map<String, String> wikimediaImageHeaders = {
-  'User-Agent': 'BijbelStudie/1.0 (https://www.bijbelstudie.io; '
-      'info@bijbelstudie.io)',
+final Map<String, String> wikimediaImageHeaders = {
+  'User-Agent': tr('study.context_repository.bijbelstudie-1-0-https-www-bijbelstudie'),
 };
 
 /// The "Algemene info" tab: a public-domain introduction to the book plus

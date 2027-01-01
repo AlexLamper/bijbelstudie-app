@@ -13,6 +13,7 @@ import '../../../bible/present/bible_providers.dart';
 import '../../../settings/data/reading_settings.dart';
 import '../../data/lesson_repository.dart';
 import '../../domain/lesson_models.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The Inleiding step - the written introduction.
 ///
@@ -56,7 +57,7 @@ class LessonIntroStep extends StatelessWidget {
                       color: AppTheme.inkMuted,
                     ),
                     const SizedBox(width: 8),
-                    Text('Let hier op', style: AppTheme.bodyStrong),
+                    Text(tr('study.lesson.lesson_steps.let-hier-op'), style: AppTheme.bodyStrong),
                   ],
                 ),
                 const SizedBox(height: 8),
@@ -104,7 +105,7 @@ class LessonWordStep extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
       children: [
-        const Eyebrow('Lees eerst het bijbelgedeelte'),
+        Eyebrow(tr('study.lesson.lesson_steps.lees-eerst-het-bijbelgedeelte')),
         const SizedBox(height: 8),
         Text(passage.reference, style: AppTheme.displaySmall),
         if (lesson.content.readingCue != null) ...[
@@ -122,10 +123,10 @@ class LessonWordStep extends ConsumerWidget {
           loading: () => const SkeletonText(lines: 8, lineHeight: 14, gap: 12),
           error: (_, _) => AppEmptyState(
             icon: Icons.wifi_off_outlined,
-            title: 'Tekst niet geladen',
-            description: 'Controleer je verbinding en probeer het opnieuw.',
+            title: tr('study.lesson.lesson_steps.tekst-niet-geladen'),
+            description: tr('study.lesson.lesson_steps.controleer-je-verbinding-en-probeer-het'),
             action: SiteButton(
-              label: 'Opnieuw proberen',
+              label: tr('study.lesson.lesson_steps.opnieuw-proberen'),
               expand: false,
               onPressed: () => ref.invalidate(
                 chapterContentProvider(
@@ -140,11 +141,11 @@ class LessonWordStep extends ConsumerWidget {
                 .toList(growable: false);
 
             if (verses.isEmpty) {
-              return const AppEmptyState(
+              return AppEmptyState(
                 icon: Icons.menu_book_outlined,
-                title: 'Geen tekst',
+                title: tr('study.lesson.lesson_steps.geen-tekst'),
                 description:
-                    'Dit gedeelte is niet beschikbaar in deze vertaling.',
+                    tr('study.lesson.lesson_steps.dit-gedeelte-is-niet-beschikbaar-in'),
               );
             }
 
@@ -382,7 +383,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
     return ListView(
       padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
       children: [
-        const Eyebrow('Toepassing'),
+        Eyebrow(tr('study.lesson.lesson_steps.toepassing')),
         const SizedBox(height: 10),
         Text(reflection.question, style: AppTheme.displaySmall),
         if (reflection.prompts.isNotEmpty) ...[
@@ -412,7 +413,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
           textCapitalization: TextCapitalization.sentences,
           keyboardType: TextInputType.multiline,
           decoration: InputDecoration(
-            hintText: reflection.placeholder ?? 'Schrijf je antwoord op...',
+            hintText: reflection.placeholder ?? tr('study.lesson.lesson_steps.schrijf-je-antwoord-op'),
             alignLabelWithHint: true,
           ),
           onChanged: _onChanged,
@@ -420,7 +421,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
         Row(
           children: [
             if (_saving)
-              Text('Opslaan...', style: AppTheme.metaLabel)
+              Text(tr('study.lesson.lesson_steps.opslaan'), style: AppTheme.metaLabel)
             else if (_saved)
               Row(
                 children: [
@@ -432,7 +433,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
                   ),
                   const SizedBox(width: 4),
                   Text(
-                    'Bewaard',
+                    tr('study.lesson.lesson_steps.bewaard'),
                     style: AppTheme.metaLabel.copyWith(
                       color: AppTheme.positiveInk,
                     ),
@@ -443,8 +444,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
         ),
         const SizedBox(height: 12),
         Text(
-          'Schrijf je iets op, dan wordt het bij het afronden bewaard als '
-          'notitie, terug te vinden bij Notities.',
+          tr('study.lesson.lesson_steps.schrijf-je-iets-op-dan-wordt'),
           style: AppTheme.caption,
         ),
 
@@ -452,10 +452,10 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
         // and the practices are what to do with it afterwards.
         if (reflection.practices.isNotEmpty) ...[
           const SizedBox(height: 24),
-          const SectionHeader(
-            eyebrow: 'Deze week',
-            title: 'Doe er iets mee',
-            description: 'Vink af wat je oppakt. Je keuze wordt bewaard.',
+          SectionHeader(
+            eyebrow: tr('study.lesson.lesson_steps.deze-week'),
+            title: tr('study.lesson.lesson_steps.doe-er-iets-mee'),
+            description: tr('study.lesson.lesson_steps.vink-af-wat-je-oppakt-je'),
           ),
           const SizedBox(height: 10),
           for (final practice in reflection.practices)
@@ -477,7 +477,7 @@ class _LessonReflectionStepState extends ConsumerState<LessonReflectionStep> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Neem mee deze week',
+                  tr('study.lesson.lesson_steps.neem-mee-deze-week'),
                   style: AppTheme.metaLabel.copyWith(
                     color: AppTheme.tealStrong,
                   ),

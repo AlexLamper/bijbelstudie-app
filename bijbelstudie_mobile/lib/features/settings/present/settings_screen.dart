@@ -38,6 +38,7 @@ import 'theme_mode_provider.dart';
 import 'vriendenkring_copy.dart' as kring;
 import 'vriendenkring_settings_provider.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// Settings, as one ruled list: titled groups divided by full-bleed rules, each
 /// a run of [SettingsRow]s - label left, control / switch / chevron right.
@@ -83,8 +84,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     await _refreshCacheSize();
     if (!mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
-        content: Text('Cache geleegd. Gedownloade boeken zijn bewaard.'),
+      SnackBar(
+        content: Text(tr('settings.settings_screen.cache-geleegd-gedownloade-boeken-zijn-bewaard')),
       ),
     );
   }
@@ -108,7 +109,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             PageHeader(
-              title: 'Instellingen',
+              title: tr('settings.settings_screen.instellingen'),
               hairline: true,
               onBack: () => Navigator.of(context).maybePop(),
             ),
@@ -131,7 +132,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
         ),
         children: [
           _SettingsGroup(
-            title: 'Weergave',
+            title: tr('settings.settings_screen.weergave'),
             first: true,
             children: [
               // Applies on the spot: main.dart watches the same stored value
@@ -147,7 +148,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           // The same settings the reader's Weergave sheet writes, through the
           // same controller, so the two places cannot drift apart.
           _SettingsGroup(
-            title: 'Leesweergave',
+            title: tr('settings.settings_screen.leesweergave'),
             children: [
               _ReadingPreview(settings: settings),
               ...readingDisplayRows(settings: settings, controller: controller),
@@ -164,16 +165,14 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           const _VriendenkringSection(),
 
           _SettingsGroup(
-            title: 'Opgeslagen tekst',
+            title: tr('settings.settings_screen.opgeslagen-tekst'),
             // Below the card rather than in it: the books list is a card of
             // its own.
             footer: [
               Padding(
                 padding: const EdgeInsets.fromLTRB(26, 10, 26, 0),
                 child: Text(
-                  'Hoofdstukken die je leest worden opgeslagen zodat je ze offline kunt '
-                  'teruglezen. Boeken die je expliciet downloadt blijven bewaard; de rest '
-                  'wordt automatisch opgeruimd bij ${_formatBytes(ContentCache.defaultMaxBytes)}.',
+                  tr('settings.settings_screen.hoofdstukken-die-je-leest-worden-opgeslagen', {'defaultMaxBytes': _formatBytes(ContentCache.defaultMaxBytes)}),
                   style: AppTheme.small,
                 ),
               ),
@@ -187,20 +186,19 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             ],
             children: [
               SettingsRow(
-                label: 'Cache',
+                label: tr('settings.settings_screen.cache'),
                 subtitle: _cacheBytes == null
-                    ? 'Berekenen…'
-                    : '${_formatBytes(_cacheBytes!)} opgeslagen',
-                trailing: _RowButton(label: 'Cache legen', onPressed: _clearCache),
+                    ? tr('settings.settings_screen.berekenen')
+                    : tr('settings.settings_screen.opgeslagen', {'cacheBytes': _formatBytes(_cacheBytes!)}),
+                trailing: _RowButton(label: tr('settings.settings_screen.cache-legen'), onPressed: _clearCache),
               ),
               if (_pendingChanges > 0)
                 SettingsRow(
-                  label: 'Synchronisatie',
+                  label: tr('settings.settings_screen.synchronisatie'),
                   subtitle:
-                      '$_pendingChanges wijziging${_pendingChanges == 1 ? '' : 'en'} wacht'
-                      '${_pendingChanges == 1 ? '' : 'en'} op synchronisatie',
+                      tr('settings.settings_screen.wijziging-wacht-op-synchronisatie', {'pendingChanges': _pendingChanges, 'en': _pendingChanges == 1 ? '' : tr('settings.settings_screen.en'), 'en2': _pendingChanges == 1 ? '' : tr('settings.settings_screen.en')}),
                   trailing: _RowButton(
-                    label: 'Nu synchroniseren',
+                    label: tr('settings.settings_screen.nu-synchroniseren'),
                     onPressed: _syncPending,
                   ),
                 ),
@@ -234,15 +232,15 @@ class _SocialLink {
 /// The accounts that exist. Facebook and YouTube are coming and are one entry
 /// each when they do - [_SocialsSection] draws whatever is in this list, so no
 /// widget has to be touched for a third or fourth network.
-const List<_SocialLink> _socialLinks = [
+final List<_SocialLink> _socialLinks = [
   _SocialLink(
-    name: 'Instagram',
+    name: tr('settings.settings_screen.instagram'),
     handle: '@bijbelstudie.io',
     url: 'https://www.instagram.com/bijbelstudie.io',
     icon: LucideIcons.camera,
   ),
   _SocialLink(
-    name: 'TikTok',
+    name: tr('settings.settings_screen.tiktok'),
     handle: '@bijbelstudie.io',
     url: 'https://www.tiktok.com/@bijbelstudie.io',
     icon: LucideIcons.music2,
@@ -261,7 +259,7 @@ class _SocialsSection extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return _SettingsGroup(
-      title: 'Volg ons',
+      title: tr('settings.settings_screen.volg-ons'),
       children: [
         for (final link in _socialLinks)
           SettingsRow(
@@ -297,14 +295,12 @@ class _MusicCreditsSection extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return _SettingsGroup(
-      title: 'Muziek',
+      title: tr('settings.settings_screen.muziek'),
       footer: [
         Padding(
           padding: const EdgeInsets.fromLTRB(26, 10, 26, 0),
           child: Text(
-            'De achtergrondmuziek komt van Wikimedia Commons, het Internet Archive '
-            'en het Free Music Archive, en is vrij te gebruiken. Met dank aan de '
-            'musici en opnemers.',
+            tr('settings.settings_screen.de-achtergrondmuziek-komt-van-wikimedia-commons'),
             style: AppTheme.small,
           ),
         ),
@@ -366,13 +362,13 @@ class _NotificationsSection extends ConsumerWidget {
             .requestReschedule(contentChanged: false);
 
         return _SettingsGroup(
-          title: 'Meldingen',
+          title: tr('settings.settings_screen.meldingen'),
           children: [
             SettingsRow(
-              label: 'Herinneringen',
+              label: tr('settings.settings_screen.herinneringen'),
               subtitle: status.permitted
-                  ? 'De tekst van de dag, en \'s avonds hooguit één herinnering.'
-                  : 'Zet meldingen aan in de systeeminstellingen.',
+                  ? tr('settings.settings_screen.de-tekst-van-de-dag-en')
+                  : tr('settings.settings_screen.zet-meldingen-aan-in-de-systeeminstellingen'),
               switchValue: master,
               onSwitchChanged: (on) async {
                 if (on) {
@@ -384,9 +380,9 @@ class _NotificationsSection extends ConsumerWidget {
                   // should just start the reminders.
                   if (granted) await prefsCtl.setMasterEnabled(true);
                   if (!granted && context.mounted) {
-                    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
                       content: Text(
-                          'Meldingen staan uit. Zet ze aan in de systeeminstellingen.'),
+                          tr('settings.settings_screen.meldingen-staan-uit-zet-ze-aan')),
                     ));
                   }
                 } else {
@@ -401,8 +397,8 @@ class _NotificationsSection extends ConsumerWidget {
             ),
             if (master) ...[
               _NotifTimeRow(
-                title: 'Tekst van de dag',
-                subtitle: 'Eén keer per dag, op de tijd die jij kiest',
+                title: tr('settings.settings_screen.tekst-van-de-dag'),
+                subtitle: tr('settings.settings_screen.een-keer-per-dag-op-de'),
                 enabled: prefs.verseEnabled,
                 minutes: prefs.morningMinutes,
                 onToggle: (v) async {
@@ -415,9 +411,9 @@ class _NotificationsSection extends ConsumerWidget {
                 },
               ),
               _NotifTimeRow(
-                title: 'Dagdoel en reeks',
+                title: tr('settings.settings_screen.dagdoel-en-reeks'),
                 subtitle:
-                    'Alleen als je doel nog niet gehaald is of je reeks afloopt',
+                    tr('settings.settings_screen.alleen-als-je-doel-nog-niet'),
                 enabled: prefs.eveningEnabled,
                 minutes: prefs.eveningMinutes,
                 onToggle: (v) async {
@@ -430,15 +426,15 @@ class _NotificationsSection extends ConsumerWidget {
                 },
               ),
               SettingsRow(
-                label: 'Mijlpalen',
-                subtitle: 'Als je bijvoorbeeld 30 dagen op rij leest',
+                label: tr('settings.settings_screen.mijlpalen'),
+                subtitle: tr('settings.settings_screen.als-je-bijvoorbeeld-30-dagen-op'),
                 switchValue: prefs.milestonesEnabled,
                 onSwitchChanged: (v) async {
                   await prefsCtl.setMilestones(v);
                   bump();
                 },
               ),
-              const _SubHeading('Rust'),
+              _SubHeading(tr('settings.settings_screen.rust')),
               _QuietHoursRow(
                 startMinutes: prefs.quietStartMinutes,
                 endMinutes: prefs.quietEndMinutes,
@@ -449,11 +445,11 @@ class _NotificationsSection extends ConsumerWidget {
               ),
               SettingsRow(
                 label: prefs.snoozedNow
-                    ? 'Meldingen weer aanzetten voor vandaag'
-                    : 'Sla vandaag over',
+                    ? tr('settings.settings_screen.meldingen-weer-aanzetten-voor-vandaag')
+                    : tr('settings.settings_screen.sla-vandaag-over'),
                 subtitle: prefs.snoozedNow
-                    ? 'Vandaag blijft het stil.'
-                    : 'Eén dag geen meldingen; morgen gaat het gewoon door.',
+                    ? tr('settings.settings_screen.vandaag-blijft-het-stil')
+                    : tr('settings.settings_screen.een-dag-geen-meldingen-morgen-gaat'),
                 trailing: LucideIcon(
                   prefs.snoozedNow ? LucideIcons.bellRing : LucideIcons.alarmClock,
                   size: 20,
@@ -511,11 +507,11 @@ class _ProgressSection extends ConsumerWidget {
     final isPublic = progress != null && progress.publicProfile && !progress.disabled;
 
     return _SettingsGroup(
-      title: 'Voortgang',
+      title: tr('settings.settings_screen.voortgang'),
       children: [
         SettingsRow(
-          label: 'Minder beweging',
-          subtitle: 'Geen animaties bij je reeks en je lessen',
+          label: tr('settings.settings_screen.minder-beweging'),
+          subtitle: tr('settings.settings_screen.geen-animaties-bij-je-reeks-en'),
           switchValue: progress?.reducedMotion ?? false,
           onSwitchChanged: progress == null
               ? null
@@ -525,10 +521,9 @@ class _ProgressSection extends ConsumerWidget {
         if (ref.watch(rankingProvider(RankingPeriod.all)).value != null)
           const RankingSwitchRow(),
         SettingsRow(
-          label: 'Openbaar profiel',
+          label: tr('settings.settings_screen.openbaar-profiel'),
           subtitle:
-              'Een pagina op de website met je voornaam, je niveau en je '
-              'beloningen. Nooit je e-mail, reeks of leesgeschiedenis.',
+              tr('settings.settings_screen.een-pagina-op-de-website-met'),
           switchValue: isPublic,
           onSwitchChanged: progress == null
               ? null
@@ -541,7 +536,7 @@ class _ProgressSection extends ConsumerWidget {
         ),
         if (isPublic) ...[
           SettingsRow(
-            label: 'Kopieer link',
+            label: tr('settings.settings_screen.kopieer-link'),
             trailing: LucideIcon(LucideIcons.link, size: 19, color: AppTheme.tealStrong),
             onTap: () async {
               await Clipboard.setData(
@@ -549,8 +544,8 @@ class _ProgressSection extends ConsumerWidget {
               );
               if (context.mounted) {
                 ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(
-                    content: Text('Link gekopieerd.'),
+                  SnackBar(
+                    content: Text(tr('settings.settings_screen.link-gekopieerd')),
                     behavior: SnackBarBehavior.floating,
                   ),
                 );
@@ -558,7 +553,7 @@ class _ProgressSection extends ConsumerWidget {
             },
           ),
           SettingsRow(
-            label: 'Bekijken op de website',
+            label: tr('settings.settings_screen.bekijken-op-de-website'),
             trailing: const _ExternalIcon(),
             // The page lives on the website; it opens in the browser, like
             // every other external link in the app.
@@ -750,7 +745,7 @@ class _VriendenkringSection extends ConsumerWidget {
     messenger.showSnackBar(
       SnackBar(
         content: Text(
-          ok ? kring.forgetContactsDone : 'Dat is niet gelukt. Probeer het later nog eens.',
+          ok ? kring.forgetContactsDone : tr('settings.settings_screen.dat-is-niet-gelukt-probeer-het'),
         ),
         behavior: SnackBarBehavior.floating,
       ),
@@ -812,7 +807,7 @@ class _NotifTimeRow extends StatelessWidget implements SettingsRowLike {
   Widget build(BuildContext context) {
     return SettingsRow(
       label: title,
-      subtitle: subtitle ?? (enabled ? 'Elke keer om ${_fmtMinutes(minutes)}' : 'Uit'),
+      subtitle: subtitle ?? (enabled ? tr('settings.settings_screen.elke-keer-om', {'minutes': _fmtMinutes(minutes)}) : tr('settings.settings_screen.uit')),
       trailing: enabled ? _TimeButton(minutes: minutes, onPicked: onPickTime) : null,
       switchValue: enabled,
       onSwitchChanged: onToggle,
@@ -835,8 +830,8 @@ class _QuietHoursRow extends StatelessWidget implements SettingsRowLike {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return SettingsRow(
-      label: 'Stille uren',
-      subtitle: 'Geen meldingen tussen deze tijden',
+      label: tr('settings.settings_screen.stille-uren'),
+      subtitle: tr('settings.settings_screen.geen-meldingen-tussen-deze-tijden'),
       trailing: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -951,7 +946,7 @@ class _SettingsDialog extends StatelessWidget {
               children: [
                 Expanded(
                   child: AppButton(
-                    label: 'Annuleren',
+                    label: tr('settings.settings_screen.annuleren'),
                     kind: AppButtonKind.secondary,
                     onPressed: cancel,
                   ),
@@ -1001,7 +996,7 @@ class _TimeDialogState extends State<_TimeDialog> {
     return Column(
       children: [
         IconButton(
-          tooltip: '$name later',
+          tooltip: tr('settings.settings_screen.later', {'name': name}),
           onPressed: () => turn(step),
           icon: LucideIcon(LucideIcons.chevronUp, size: 22, color: AppTheme.inkMuted),
         ),
@@ -1026,7 +1021,7 @@ class _TimeDialogState extends State<_TimeDialog> {
           ),
         ),
         IconButton(
-          tooltip: '$name eerder',
+          tooltip: tr('settings.settings_screen.eerder', {'name': name}),
           onPressed: () => turn(-step),
           icon: LucideIcon(LucideIcons.chevronDown, size: 22, color: AppTheme.inkMuted),
         ),
@@ -1038,10 +1033,10 @@ class _TimeDialogState extends State<_TimeDialog> {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return _SettingsDialog(
-      title: 'Kies een tijd',
+      title: tr('settings.settings_screen.kies-een-tijd'),
       cancel: () => Navigator.of(context).pop(),
       confirm: AppButton(
-        label: 'OK',
+        label: tr('settings.settings_screen.ok'),
         onPressed: () {
           final h = (int.tryParse(_hour.text) ?? 0).clamp(0, 23);
           final m = (int.tryParse(_minute.text) ?? 0).clamp(0, 59);
@@ -1051,11 +1046,11 @@ class _TimeDialogState extends State<_TimeDialog> {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          _column(_hour, 'Uur', 1, 24),
+          _column(_hour, tr('settings.settings_screen.uur'), 1, 24),
           const SizedBox(width: 10),
           Text(':', style: AppTheme.h1),
           const SizedBox(width: 10),
-          _column(_minute, 'Minuten', 5, 60),
+          _column(_minute, tr('settings.settings_screen.minuten'), 5, 60),
         ],
       ),
     );
@@ -1084,8 +1079,8 @@ class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
   bool? _mail;
 
   void _failed() {
-    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-      content: Text('Opslaan is niet gelukt. Probeer het later opnieuw.'),
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text(tr('settings.settings_screen.opslaan-is-niet-gelukt-probeer-het')),
     ));
   }
 
@@ -1111,7 +1106,7 @@ class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
     final p = state.progress;
     final mail = kIsWeb ? null : _mail ?? ref.watch(winbackMailPrefProvider).value;
     return _SettingsGroup(
-      title: 'Dagdoel',
+      title: tr('settings.settings_screen.dagdoel'),
       children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 13),
@@ -1120,8 +1115,8 @@ class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
             children: [
               Text(
                 p.reached
-                    ? 'Vandaag gehaald: ${p.minutes} minuten.'
-                    : 'Vandaag ${p.minutesRead} van ${p.minutes} minuten gelezen.',
+                    ? tr('settings.settings_screen.vandaag-gehaald-minuten', {'minutes': p.minutes})
+                    : tr('settings.settings_screen.vandaag-van-minuten-gelezen', {'minutesRead': p.minutesRead, 'minutes': p.minutes}),
                 style: AppTheme.meta,
               ),
               const SizedBox(height: 10),
@@ -1143,8 +1138,8 @@ class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
         ),
         if (!kIsWeb)
           SettingsRow(
-            label: 'Mail als ik een tijdje weg ben',
-            subtitle: 'Na 3, 7 en 14 dagen zonder lezen, hooguit drie keer.',
+            label: tr('settings.settings_screen.mail-als-ik-een-tijdje-weg'),
+            subtitle: tr('settings.settings_screen.na-3-7-en-14-dagen'),
             switchValue: mail ?? true,
             onSwitchChanged: mail == null ? null : _setMail,
           ),
@@ -1155,7 +1150,7 @@ class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
   Widget _goal(int minutes, bool selected) {
     final color = selected ? AppTheme.tealStrong : AppTheme.inkSoft;
     return Semantics(
-      label: '$minutes minuten per dag',
+      label: tr('settings.settings_screen.minuten-per-dag', {'minutes': minutes}),
       child: Padding(
         padding: const EdgeInsets.only(bottom: 3),
         child: AppTile(
@@ -1170,7 +1165,7 @@ class _DailyGoalSectionState extends ConsumerState<_DailyGoalSection> {
           child: Column(
             children: [
               Text('$minutes', style: AppTheme.h2.copyWith(height: 1.2, color: color)),
-              Text('min', style: AppTheme.small.copyWith(color: color)),
+              Text(tr('settings.settings_screen.min'), style: AppTheme.small.copyWith(color: color)),
             ],
           ),
         ),
@@ -1185,10 +1180,10 @@ class _ReadingPreview extends StatelessWidget {
 
   final ReadingSettings settings;
 
-  static const _verses = [
-    'In den beginne schiep God den hemel en de aarde.',
-    'De aarde nu was woest en ledig, en duisternis was op den afgrond; en de Geest Gods zweefde op de wateren.',
-    'En God zeide: Daar zij licht! en daar werd licht.',
+  static final _verses = [
+    tr('settings.settings_screen.in-den-beginne-schiep-god-den'),
+    tr('settings.settings_screen.de-aarde-nu-was-woest-en'),
+    tr('settings.settings_screen.en-god-zeide-daar-zij-licht'),
   ];
 
   @override
@@ -1215,7 +1210,7 @@ class _ReadingPreview extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Voorbeeld - Genesis 1',
+                      tr('settings.settings_screen.voorbeeld-genesis-1'),
                       style: AppTheme.small.copyWith(fontWeight: FontWeight.w700),
                     ),
                     const SizedBox(height: 5),
@@ -1325,7 +1320,7 @@ class _ThemePicker extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('Thema', style: settingsLabelStyle),
+          Text(tr('settings.settings_screen.thema'), style: settingsLabelStyle),
           const SizedBox(height: 11),
           Row(
             children: [

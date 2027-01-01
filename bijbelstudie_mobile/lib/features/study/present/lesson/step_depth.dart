@@ -8,6 +8,7 @@ import '../../../bible/present/bible_providers.dart';
 import '../../../commentary/present/commentary_pane.dart';
 import '../../../settings/data/reading_settings.dart';
 import '../../domain/lesson_models.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The Verdieping step - the uitleg, and the words behind it.
 ///
@@ -75,10 +76,10 @@ class LessonDepthStep extends ConsumerWidget {
             children: [
               // The eyebrow sits above the title rather than beside it. On one
               // line it read as a third control in a row that already had four.
-              const Eyebrow('Verdieping'),
+              Eyebrow(tr('study.lesson.step_depth.verdieping')),
               const SizedBox(height: 4),
               Text(
-                'Uitleg bij ${passage.reference}',
+                tr('study.lesson.step_depth.uitleg-bij', {'reference': passage.reference}),
                 style: AppTheme.displaySmall.copyWith(fontSize: 19),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
@@ -127,9 +128,9 @@ class _PaneTabs extends ConsumerWidget {
   final String active;
   final ValueChanged<String> onChanged;
 
-  static const _panes = <(String, String)>[
-    (LessonDepthStep._commentary, 'Uitleg'),
-    (LessonDepthStep._original, 'Grondtekst'),
+  static final _panes = <(String, String)>[
+    (LessonDepthStep._commentary, tr('study.lesson.step_depth.uitleg')),
+    (LessonDepthStep._original, tr('study.lesson.step_depth.grondtekst')),
   ];
 
   @override
@@ -192,7 +193,7 @@ class _PaneTabs extends ConsumerWidget {
                     ),
                         if (!pro && pane.$1 == LessonDepthStep._original) ...[
                           const SizedBox(width: 6),
-                          SiteBadge.teal('PRO'),
+                          SiteBadge.teal(tr('study.lesson.step_depth.pro')),
                         ],
                       ],
                     ),

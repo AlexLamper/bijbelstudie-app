@@ -6,6 +6,7 @@ import '../../../core/ui/app_button.dart';
 import '../../../core/ui/app_widgets.dart';
 import '../../bible/present/reader_kit.dart';
 import '../data/ai_report_repository.dart';
+import '../../../i18n/i18n.dart';
 
 /// "AI-antwoord melden": flag one assistant answer as wrong, offensive or
 /// harmful without leaving the app (Google Play's AI-Generated Content policy).
@@ -37,7 +38,7 @@ Future<void> showAiReportSheet(
   );
   if (sent == true) {
     messenger?.showSnackBar(
-      const SnackBar(content: Text('Bedankt, we bekijken dit.')),
+      SnackBar(content: Text(tr('ai.ai_report_sheet.bedankt-we-bekijken-dit'))),
     );
   }
 }
@@ -101,7 +102,7 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
         _sending = false;
         _error = e is AiReportFailed
             ? e.message
-            : 'Melden mislukt. Probeer het opnieuw.';
+            : tr('ai.ai_report_sheet.melden-mislukt-probeer-het-opnieuw');
       });
     }
   }
@@ -118,11 +119,10 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const ReaderSheetGrab(),
-            Text('AI-antwoord melden', style: AppTheme.h2),
+            Text(tr('ai.ai_report_sheet.ai-antwoord-melden'), style: AppTheme.h2),
             const SizedBox(height: 4),
             Text(
-              'Wat is er mis met dit antwoord? '
-              'We gebruiken meldingen om de assistent te verbeteren.',
+              tr('ai.ai_report_sheet.wat-is-er-mis-met-dit'),
               style: AppTheme.body,
             ),
             const SizedBox(height: 16),
@@ -152,8 +152,8 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
               maxLines: 5,
               maxLength: AiReport.maxComment,
               textCapitalization: TextCapitalization.sentences,
-              decoration: const InputDecoration(
-                hintText: 'Toelichting (optioneel)',
+              decoration: InputDecoration(
+                hintText: tr('ai.ai_report_sheet.toelichting-optioneel'),
               ),
             ),
             if (_error != null) ...[
@@ -165,7 +165,7 @@ class _AiReportFormState extends ConsumerState<AiReportForm> {
             ],
             const SizedBox(height: 12),
             AppButton(
-              label: 'Versturen',
+              label: tr('ai.ai_report_sheet.versturen'),
               loading: _sending,
               kind: _reason == null ? AppButtonKind.off : AppButtonKind.primary,
               onPressed: _sending || _reason == null ? null : _send,

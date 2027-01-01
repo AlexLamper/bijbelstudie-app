@@ -8,6 +8,7 @@ import 'auth_controller.dart';
 import 'widgets/auth_providers.dart';
 import 'widgets/auth_ui.dart';
 import 'widgets/user_data_info_link.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Account aanmaken": name, e-mail and password, or Google or Apple. A whole
 /// screen, opened from Inloggen (and at `/register`).
@@ -92,37 +93,36 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
     void back() => Navigator.of(context).maybePop();
 
     return AuthPage(
-      title: 'Account aanmaken',
+      title: tr('auth.register_screen.account-aanmaken'),
       sub:
-          'Maak een account aan om je leesvoortgang, notities en '
-          'markeringen op te slaan en te synchroniseren met de website.',
+          tr('auth.register_screen.maak-een-account-aan-om-je'),
       onBack: back,
       footer: [
         AuthSwitch(
-          question: 'Heb je al een account?',
-          action: 'Inloggen',
+          question: tr('auth.register_screen.heb-je-al-een-account'),
+          action: tr('auth.register_screen.inloggen'),
           onTap: widget.onLogin ?? back,
         ),
         buildUserDataInfoLink(context),
       ],
       children: [
         AuthField(
-          label: 'Naam',
-          hint: 'Je naam',
+          label: tr('auth.register_screen.naam'),
+          hint: tr('auth.register_screen.je-naam'),
           controller: _nameController,
           autofill: AutofillHints.name,
         ),
         const SizedBox(height: 14),
         AuthField(
-          label: 'E-mail',
-          hint: 'jij@voorbeeld.nl',
+          label: tr('auth.register_screen.e-mail'),
+          hint: tr('auth.register_screen.jij-voorbeeld-nl'),
           controller: _emailController,
           keyboardType: TextInputType.emailAddress,
           autofill: AutofillHints.email,
         ),
         const SizedBox(height: 14),
         AuthField(
-          label: 'Wachtwoord',
+          label: tr('auth.register_screen.wachtwoord'),
           hint: '••••••••',
           controller: _passwordController,
           password: true,
@@ -135,7 +135,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
         ],
         const SizedBox(height: 18),
         AppButton(
-          label: 'Registreren',
+          label: tr('auth.register_screen.registreren'),
           size: AppButtonSize.large,
           loading: isLoading,
           onPressed: isLoading ? null : _register,

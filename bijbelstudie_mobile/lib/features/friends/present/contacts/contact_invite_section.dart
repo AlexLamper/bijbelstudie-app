@@ -10,6 +10,7 @@ import '../friend_post_card.dart' show FriendAvatar;
 import '../friend_suggestions_section.dart' show FriendSuggestionRow;
 import '../friends_providers.dart';
 import 'contact_invites.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Nodig uit": about ten people from the reader's address book who do not use
 /// BijbelStudie yet, a search field for anyone else in it, and per row an
@@ -66,14 +67,14 @@ class _ContactInviteSectionState extends ConsumerState<ContactInviteSection> {
     final rows = _query.trim().isEmpty ? suggestedInvitees(all) : searchInvitees(all, _query);
 
     final description = overview?.youEarn == true
-        ? 'Zij hebben BijbelStudie nog niet. Maakt iemand via jouw link een account, dan krijgen jullie allebei een week Pro.'
-        : 'Zij hebben BijbelStudie nog niet. Wie via jouw link een account maakt, krijgt een week Pro.';
+        ? tr('friends.contacts.contact_invite_section.zij-hebben-bijbelstudie-nog-niet-maakt')
+        : tr('friends.contacts.contact_invite_section.zij-hebben-bijbelstudie-nog-niet-wie');
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (widget.showHeader) ...[
-          SectionHeader(title: 'Nodig uit', description: description),
+          SectionHeader(title: tr('friends.contacts.contact_invite_section.nodig-uit'), description: description),
           const SizedBox(height: 12),
         ],
         if (all.isNotEmpty) ...[
@@ -82,12 +83,12 @@ class _ContactInviteSectionState extends ConsumerState<ContactInviteSection> {
             textInputAction: TextInputAction.search,
             onChanged: (value) => setState(() => _query = value),
             decoration: InputDecoration(
-              hintText: 'Zoek in je contacten',
+              hintText: tr('friends.contacts.contact_invite_section.zoek-in-je-contacten'),
               prefixIcon: const Icon(Icons.search, size: 20),
               suffixIcon: _query.isEmpty
                   ? null
                   : IconButton(
-                      tooltip: 'Wissen',
+                      tooltip: tr('friends.contacts.contact_invite_section.wissen'),
                       icon: const Icon(Icons.close, size: 18),
                       onPressed: () {
                         _search.clear();
@@ -117,14 +118,13 @@ class _ContactInviteSectionState extends ConsumerState<ContactInviteSection> {
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 6),
             child: Text(
-              'Niemand gevonden met "${_query.trim()}".',
+              tr('friends.contacts.contact_invite_section.niemand-gevonden-met', {'query': _query.trim()}),
               style: AppTheme.caption.copyWith(fontSize: 13),
             ),
           )
         else
           Text(
-            'We vonden geen contacten met een mobiel nummer om uit te nodigen. Je kunt je link '
-            'ook zelf delen.',
+            tr('friends.contacts.contact_invite_section.we-vonden-geen-contacten-met-een'),
             style: AppTheme.caption.copyWith(fontSize: 13),
           ),
         const SizedBox(height: 10),
@@ -133,7 +133,7 @@ class _ContactInviteSectionState extends ConsumerState<ContactInviteSection> {
           child: TextButton.icon(
             onPressed: _shareLink,
             icon: const Icon(Icons.ios_share, size: 18),
-            label: const Text('Je link delen'),
+            label: Text(tr('friends.contacts.contact_invite_section.je-link-delen')),
           ),
         ),
       ],
@@ -169,7 +169,7 @@ class _ContactInviteRowState extends ConsumerState<ContactInviteRow> {
     setState(() => _busy = false);
     if (channel == InviteChannel.none) {
       messenger.showSnackBar(
-        const SnackBar(content: Text('Dat lukte niet. Deel je link met de knop hieronder.')),
+        SnackBar(content: Text(tr('friends.contacts.contact_invite_section.dat-lukte-niet-deel-je-link'))),
       );
     }
   }
@@ -204,7 +204,7 @@ class _ContactInviteRowState extends ConsumerState<ContactInviteRow> {
                   Icon(Icons.check, size: 16, color: AppTheme.teal),
                   const SizedBox(width: 4),
                   Text(
-                    'Uitgenodigd',
+                    tr('friends.contacts.contact_invite_section.uitgenodigd'),
                     style: AppTheme.caption.copyWith(fontSize: 12.5, color: AppTheme.teal),
                   ),
                 ],
@@ -212,7 +212,7 @@ class _ContactInviteRowState extends ConsumerState<ContactInviteRow> {
             )
           else
             SiteOutlineButton(
-              label: 'Uitnodigen',
+              label: tr('friends.contacts.contact_invite_section.uitnodigen'),
               expand: false,
               height: 38,
               onPressed: _busy ? null : _invite,
@@ -250,9 +250,9 @@ class SecondCircleSection extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const SectionHeader(
-            title: 'Mensen die je misschien kent',
-            description: 'Via de mensen in je kring.',
+          SectionHeader(
+            title: tr('friends.contacts.contact_invite_section.mensen-die-je-misschien-kent'),
+            description: tr('friends.contacts.contact_invite_section.via-de-mensen-in-je-kring'),
           ),
           const SizedBox(height: 10),
           AppCard(

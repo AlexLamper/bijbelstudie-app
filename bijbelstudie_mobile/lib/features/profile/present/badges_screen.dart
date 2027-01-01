@@ -13,6 +13,7 @@ import 'profile_stats_provider.dart';
 import 'profile_ui.dart';
 import 'reward_art.dart';
 import 'reward_celebration.dart';
+import '../../../i18n/i18n.dart';
 
 /// Every reward: the ones the reader has, as gold coins, and under them what is
 /// still to be earned, grey with a padlock. A coin plays its celebration again;
@@ -32,20 +33,20 @@ class BadgesScreen extends ConsumerWidget {
       body: Column(
         children: [
           PageHeader(
-            title: 'Beloningen',
+            title: tr('profile.badges_screen.beloningen'),
             surface: true,
             hairline: true,
             topInset: MediaQuery.paddingOf(context).top,
             onBack: () => Navigator.of(context).maybePop(),
             trailing: badges.isEmpty
                 ? null
-                : Text('$earned van ${badges.length} verdiend', style: AppTheme.meta),
+                : Text(tr('profile.badges_screen.van-verdiend', {'earned': earned, 'badges': badges.length}), style: AppTheme.meta),
           ),
           Expanded(
             child: stats.when(
               loading: () => const _BadgesSkeleton(),
               error: (_, _) => ProfileLoadError(
-                title: 'Beloningen niet geladen',
+                title: tr('profile.badges_screen.beloningen-niet-geladen'),
                 // The badges are measured against `/dashboard`; that is the
                 // request to repeat.
                 onRetry: () => ref.invalidate(dashboardProvider),
@@ -92,11 +93,10 @@ class _BadgeList extends StatelessWidget {
               height: 12,
             ),
             const SizedBox(height: 20),
-            _Heading('Verdiend', earned.length),
+            _Heading(tr('profile.badges_screen.verdiend'), earned.length),
             if (earned.isEmpty)
               Text(
-                'Nog geen beloning verdiend. Elke dag die je leest en elke '
-                'studie die je afrondt telt mee.',
+                tr('profile.badges_screen.nog-geen-beloning-verdiend-elke-dag'),
                 style: AppTheme.body,
               ),
             ..._rows(earned, columns),
@@ -104,9 +104,9 @@ class _BadgeList extends StatelessWidget {
               padding: const EdgeInsets.only(top: 22, bottom: 18),
               child: Divider(height: 1, thickness: 1, color: AppTheme.rule),
             ),
-            _Heading('Nog te verdienen', rest.length),
+            _Heading(tr('profile.badges_screen.nog-te-verdienen'), rest.length),
             if (rest.isEmpty)
-              Text('Je hebt ze allemaal. Nieuwe volgen.', style: AppTheme.body),
+              Text(tr('profile.badges_screen.je-hebt-ze-allemaal-nieuwe-volgen'), style: AppTheme.body),
             ..._rows(rest, columns),
           ],
         );
@@ -151,7 +151,7 @@ class _Heading extends StatelessWidget {
         style: AppTheme.h3,
         children: [
           TextSpan(
-            text: count == 1 ? '1 beloning' : '$count beloningen',
+            text: count == 1 ? tr('profile.badges_screen.1-beloning') : tr('profile.badges_screen.beloningen-2', {'count': count}),
             style: AppTheme.meta,
           ),
         ],
@@ -174,8 +174,8 @@ class _BadgeTile extends StatelessWidget {
     return Semantics(
       button: true,
       label: earned
-          ? '${definition.label}, bekijk opnieuw'
-          : '${definition.label}, nog te verdienen. ${definition.description}',
+          ? tr('profile.badges_screen.bekijk-opnieuw', {'label': definition.label})
+          : tr('profile.badges_screen.nog-te-verdienen-2', {'label': definition.label, 'description': definition.description}),
       excludeSemantics: true,
       child: Pressable(
         child: GestureDetector(
@@ -253,7 +253,7 @@ Future<void> showBadgeDetailSheet(BuildContext context, BadgeProgress badge) =>
               Row(
                 children: [
                   Text(
-                    '${badge.value} van ${definition.target}',
+                    tr('profile.badges_screen.van', {'badge': badge.value, 'target': definition.target}),
                     style: AppTheme.meta.copyWith(
                       fontWeight: FontWeight.w700,
                       color: AppTheme.ink,

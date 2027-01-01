@@ -19,6 +19,7 @@ import 'friend_tap_target.dart';
 import 'friends_kit.dart';
 import 'friends_providers.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 // ---------------------------------------------------------------- the copy
 //
@@ -35,40 +36,40 @@ import '../../../i18n/format.dart';
 // apart.
 
 /// The meta line under a friend's name. Same as a kring row.
-const String kProfileReadsAlong = 'Leest mee';
-const String kProfileBefriend = 'Vrienden worden';
-const String kProfileBefriending = 'Versturen...';
-const String kProfileRequestSent =
-    'Verzoek verstuurd. Zodra het geaccepteerd is, zien jullie elkaars voortgang.';
-const String kProfileRemove = 'Uit je kring halen';
-const String kProfileBlock = 'Blokkeren';
-const String kProfileRemoveBody =
-    'Jullie zien elkaars berichten niet meer. Je kunt elkaar later opnieuw uitnodigen.';
-const String kProfileRemoveAction = 'Verwijderen';
-const String kProfileMutualsHint = 'Vrienden die jullie delen.';
+final String kProfileReadsAlong = tr('friends.friend_profile_screen.leest-mee');
+final String kProfileBefriend = tr('friends.friend_profile_screen.vrienden-worden');
+final String kProfileBefriending = tr('friends.friend_profile_screen.versturen');
+final String kProfileRequestSent =
+    tr('friends.friend_profile_screen.verzoek-verstuurd-zodra-het-geaccepteerd-is');
+final String kProfileRemove = tr('friends.friend_profile_screen.uit-je-kring-halen');
+final String kProfileBlock = tr('friends.friend_profile_screen.blokkeren');
+final String kProfileRemoveBody =
+    tr('friends.friend_profile_screen.jullie-zien-elkaars-berichten-niet-meer');
+final String kProfileRemoveAction = tr('friends.friend_profile_screen.verwijderen');
+final String kProfileMutualsHint = tr('friends.friend_profile_screen.vrienden-die-jullie-delen');
 
 /// Any failure that is not a 404. The feature degrades quietly everywhere.
-const String kProfileUnavailable = 'Dit profiel kan nu niet geladen worden.';
+final String kProfileUnavailable = tr('friends.friend_profile_screen.dit-profiel-kan-nu-niet-geladen');
 
 /// The 404, which is deliberately one sentence for four different causes.
 /// It names none of them, and it must stay that way.
-const String kProfileMissingTitle = 'Dit profiel is niet beschikbaar';
-const String kProfileMissingBody = 'Je kunt deze pagina nu niet bekijken.';
+final String kProfileMissingTitle = tr('friends.friend_profile_screen.dit-profiel-is-niet-beschikbaar');
+final String kProfileMissingBody = tr('friends.friend_profile_screen.je-kunt-deze-pagina-nu-niet');
 
 /// "12 vrienden". A count is public; the list is not.
-String friendCountLabel(int count) => count == 1 ? '1 vriend' : '$count vrienden';
+String friendCountLabel(int count) => count == 1 ? tr('friends.friend_profile_screen.1-vriend') : tr('friends.friend_profile_screen.vrienden', {'count': count});
 
 /// "Vrienden sinds maart 2026", or null when there is no usable date.
 String? friendsSinceLabel(DateTime? when) {
   if (when == null) return null;
-  return 'Vrienden sinds ${monthName(when.month)} ${when.year}';
+  return tr('friends.friend_profile_screen.vrienden-sinds', {'month': monthName(when.month), 'year': when.year});
 }
 
 /// The tail under a capped mutuals list - the server names twelve and
 /// `mutualCount` carries the real total, so the rest get a line.
 String? moreMutualsLabel(int hidden) {
   if (hidden < 1) return null;
-  return hidden == 1 ? 'En nog 1 ander.' : 'En nog $hidden anderen.';
+  return hidden == 1 ? tr('friends.friend_profile_screen.en-nog-1-ander') : tr('friends.friend_profile_screen.en-nog-anderen', {'hidden': hidden});
 }
 
 /// "3 gezamenlijke vrienden" for a profile, whose count lives on the view and
@@ -83,17 +84,17 @@ String? profileMutualLabel(FriendProfileView view) => FriendSummary(
 ).mutualLabel;
 
 /// The heading over their own kring, which only a friend is shown.
-String theirKringTitle(String name) => 'Vrienden van $name';
+String theirKringTitle(String name) => tr('friends.friend_profile_screen.vrienden-van', {'name': name});
 
 /// Their kring is empty, which is only ever said when the reader IS a friend
 /// and so may see the list. See [theirKringState].
-String noOtherFriendsLabel(String name) => 'Buiten jou heeft $name nog geen vrienden.';
+String noOtherFriendsLabel(String name) => tr('friends.friend_profile_screen.buiten-jou-heeft-nog-geen-vrienden', {'name': name});
 
 /// The way on to `/gebruiker/<id>`, shown only when that page exists.
-String publicProfileLabel(String name) => 'Bekijk het profiel van $name';
+String publicProfileLabel(String name) => tr('friends.friend_profile_screen.bekijk-het-profiel-van', {'name': name});
 
 /// The confirm title, the same sentence a kring row asks.
-String removeConfirmTitle(String name) => '$name uit je kring halen?';
+String removeConfirmTitle(String name) => tr('friends.friend_profile_screen.uit-je-kring-halen-2', {'name': name});
 
 // ------------------------------------------------- the null / empty verdict
 
@@ -199,7 +200,7 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
     setState(() => _busy = false);
     if (!ok) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Dat lukte niet. Probeer het zo nog eens.')),
+        SnackBar(content: Text(tr('friends.friend_profile_screen.dat-lukte-niet-probeer-het-zo'))),
       );
       return;
     }
@@ -244,7 +245,7 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
       final missing =
           failure is FriendsException && failure.kind == FriendsFailure.notFound;
       body = _ProfileNotice(
-        title: missing ? kProfileMissingTitle : 'Even niet beschikbaar',
+        title: missing ? kProfileMissingTitle : tr('friends.friend_profile_screen.even-niet-beschikbaar'),
         body: missing ? kProfileMissingBody : kProfileUnavailable,
         onRetry: missing ? null : _reload,
       );
@@ -264,7 +265,7 @@ class _FriendProfileScreenState extends ConsumerState<FriendProfileScreen> {
 
     final title = view?.user.name.trim() ?? '';
     return Scaffold(
-      appBar: FriendsHeader(title: title.isEmpty ? 'Vriendenkring' : title),
+      appBar: FriendsHeader(title: title.isEmpty ? tr('friends.friend_profile_screen.vriendenkring') : title),
       body: RefreshIndicator(
         color: AppTheme.teal,
         onRefresh: _reload,
@@ -302,7 +303,7 @@ class _ProfileNotice extends StatelessWidget {
           if (onRetry != null) ...[
             const SizedBox(height: 14),
             AppButton(
-              label: 'Opnieuw proberen',
+              label: tr('friends.friend_profile_screen.opnieuw-proberen'),
               kind: AppButtonKind.secondary,
               leadingWidget: LucideIcon(LucideIcons.refreshCw, size: 18, color: AppTheme.ink),
               onPressed: onRetry,
@@ -337,7 +338,7 @@ class _ProfileBody extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     final person = view.user;
-    final name = person.name.trim().isEmpty ? 'Een lezer' : person.name.trim();
+    final name = person.name.trim().isEmpty ? tr('friends.friend_profile_screen.een-lezer') : person.name.trim();
     final since = view.isFriend ? friendsSinceLabel(person.friendsSince) : null;
     final mutual = profileMutualLabel(view);
     final hiddenMutuals = moreMutualsLabel(view.hiddenMutualCount);
@@ -399,7 +400,7 @@ class _ProfileBody extends StatelessWidget {
                           side: BorderSide(color: AppTheme.rule),
                         ),
                         icon: LucideIcon(LucideIcons.ellipsis, size: 20, color: AppTheme.inkMuted),
-                        tooltip: 'Meer',
+                        tooltip: tr('friends.friend_profile_screen.meer'),
                         onSelected: (value) {
                           if (value == 'remove') onRemove(name);
                           if (value == 'block') onBlock(name);
@@ -535,7 +536,7 @@ class _PersonList extends StatelessWidget {
                   const SizedBox(width: 12),
                   Expanded(
                     child: Text(
-                      person.name.trim().isEmpty ? 'Een lezer' : person.name,
+                      person.name.trim().isEmpty ? tr('friends.friend_profile_screen.een-lezer') : person.name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: friendNameStyle,

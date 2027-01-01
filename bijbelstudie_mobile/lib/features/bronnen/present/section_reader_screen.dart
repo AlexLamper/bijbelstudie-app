@@ -20,6 +20,7 @@ import '../domain/bronnen_models.dart';
 import 'bronnen_blocks.dart';
 import 'bronnen_providers.dart';
 import 'bronnen_toc.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/bronnen/:slug/:sectionId` - the reader. One page per section, swiped
 /// sideways; the section the reader is on is remembered per work so the work
@@ -40,10 +41,10 @@ class BronSectionReaderScreen extends ConsumerWidget {
         slug: slug,
         child: AppEmptyState(
           icon: Icons.wifi_off_outlined,
-          title: 'Tekst niet geladen',
+          title: tr('bronnen.section_reader_screen.tekst-niet-geladen'),
           description: '$error'.replaceFirst('Exception: ', ''),
           action: AppButton(
-            label: 'Opnieuw proberen',
+            label: tr('bronnen.section_reader_screen.opnieuw-proberen'),
             expand: false,
             onPressed: () => ref.invalidate(bronWorkProvider(slug)),
           ),
@@ -196,7 +197,7 @@ class _BronSectionPagerState extends ConsumerState<BronSectionPager> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 const ReaderSheetGrab(),
-                Text('Leesopties', style: AppTheme.h2),
+                Text(tr('bronnen.section_reader_screen.leesopties'), style: AppTheme.h2),
                 Semantics(
                   toggled: expandAll,
                   child: GestureDetector(
@@ -211,7 +212,7 @@ class _BronSectionPagerState extends ConsumerState<BronSectionPager> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  'Schriftteksten voluit',
+                                  tr('bronnen.section_reader_screen.schriftteksten-voluit'),
                                   style: AppTheme.body.copyWith(
                                     fontWeight: FontWeight.w600,
                                     height: 1.5,
@@ -220,7 +221,7 @@ class _BronSectionPagerState extends ConsumerState<BronSectionPager> {
                                 ),
                                 const SizedBox(height: 1),
                                 Text(
-                                  'Toon de bijbelverzen direct onder de tekst',
+                                  tr('bronnen.section_reader_screen.toon-de-bijbelverzen-direct-onder-de'),
                                   style: AppTheme.small,
                                 ),
                               ],
@@ -326,7 +327,7 @@ class _ReaderHeader extends StatelessWidget {
           ReaderIconButton(
             icon: LucideIcons.chevronLeft,
             size: 25,
-            tooltip: 'Terug',
+            tooltip: tr('bronnen.section_reader_screen.terug'),
             onTap: onBack,
           ),
           const SizedBox(width: 2),
@@ -348,11 +349,11 @@ class _ReaderHeader extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 2),
-          ReaderIconButton(icon: LucideIcons.list, size: 22, tooltip: 'Inhoud', onTap: onContents),
+          ReaderIconButton(icon: LucideIcons.list, size: 22, tooltip: tr('bronnen.section_reader_screen.inhoud'), onTap: onContents),
           const SizedBox(width: 2),
           ReaderIconButton(
             icon: LucideIcons.slidersHorizontal,
-            tooltip: 'Leesopties',
+            tooltip: tr('bronnen.section_reader_screen.leesopties'),
             onTap: onOptions,
           ),
         ],

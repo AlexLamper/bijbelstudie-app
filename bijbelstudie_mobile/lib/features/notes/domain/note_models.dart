@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../i18n/i18n.dart';
 
 /// Records that sync with `/api/v1/{notes,highlights,bookmarks,reading-history}`.
 ///
@@ -42,12 +43,12 @@ extension HighlightColorX on HighlightColor {
       brightness == Brightness.dark ? _darkFill : swatch;
 
   String get label => switch (this) {
-    HighlightColor.yellow => 'Geel',
-    HighlightColor.blue => 'Blauw',
-    HighlightColor.green => 'Groen',
-    HighlightColor.pink => 'Roze',
-    HighlightColor.purple => 'Paars',
-    HighlightColor.orange => 'Oranje',
+    HighlightColor.yellow => tr('notes.note_models.geel'),
+    HighlightColor.blue => tr('notes.note_models.blauw'),
+    HighlightColor.green => tr('notes.note_models.groen'),
+    HighlightColor.pink => tr('notes.note_models.roze'),
+    HighlightColor.purple => tr('notes.note_models.paars'),
+    HighlightColor.orange => tr('notes.note_models.oranje'),
   };
 
   static HighlightColor fromId(String? id) => HighlightColor.values.firstWhere(

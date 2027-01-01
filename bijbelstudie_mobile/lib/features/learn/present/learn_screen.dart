@@ -26,9 +26,10 @@ import 'lesson_guide.dart';
 import 'path_art/path_art_view.dart';
 import 'path_view.dart';
 import 'study_banner_surface.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the button of a lesson already begun starts with.
-String get _continueWord => 'Verder';
+String get _continueWord => tr('learn.learn_screen.verder');
 
 /// The Studies tab: "Mijn pad" for the chosen study, or the choice of one.
 class LearnScreen extends ConsumerStatefulWidget {
@@ -274,7 +275,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
                 alignment: Alignment.centerLeft,
                 child: LearnIconButton(
                   icon: LucideIcons.x,
-                  label: 'Sluiten, terug naar je pad',
+                  label: tr('learn.learn_screen.sluiten-terug-naar-je-pad'),
                   onTap: () => setState(() => _showPath = true),
                 ),
               ),
@@ -299,7 +300,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
                         ),
                         const SizedBox(height: 22),
                         Text(
-                          '${study.title} afgerond',
+                          tr('learn.learn_screen.afgerond', {'title': study.title}),
                           textAlign: TextAlign.center,
                           style: AppTheme.h1.copyWith(
                             fontSize: 28,
@@ -312,8 +313,8 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
                           constraints: const BoxConstraints(maxWidth: 270),
                           child: Text(
                             count == 1
-                                ? 'Je hebt de les gedaan. Mooi volgehouden!'
-                                : 'Je hebt alle $count lessen gedaan. Mooi volgehouden!',
+                                ? tr('learn.learn_screen.je-hebt-de-les-gedaan-mooi')
+                                : tr('learn.learn_screen.je-hebt-alle-lessen-gedaan-mooi', {'count': count}),
                             textAlign: TextAlign.center,
                             style: AppTheme.body.copyWith(
                               fontSize: 16,
@@ -324,7 +325,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
                         if (state.percentCorrect != null) ...[
                           const SizedBox(height: 6),
                           Text(
-                            '${state.percentCorrect}% van de vragen goed',
+                            tr('learn.learn_screen.van-de-vragen-goed', {'percentCorrect': state.percentCorrect}),
                             textAlign: TextAlign.center,
                             style: AppTheme.meta,
                           ),
@@ -338,11 +339,11 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
             LearnFoot([
               if (next != null)
                 LearnButton(
-                  label: 'Verder met ${next.shortName}',
+                  label: tr('learn.learn_screen.verder-met', {'shortName': next.shortName}),
                   onPressed: _busy ? null : () => _choose(next.id),
                 ),
               LearnButton(
-                label: 'Kies een ander boek',
+                label: tr('learn.learn_screen.kies-een-ander-boek'),
                 kind: next == null ? LearnBtnKind.primary : LearnBtnKind.text,
                 size: next == null ? AppButtonSize.large : AppButtonSize.medium,
                 onPressed: () => setState(() => _choosing = true),
@@ -371,16 +372,16 @@ class _PathError extends StatelessWidget {
           children: [
             const ArtPicture('lamp', size: 124, awake: false),
             const SizedBox(height: 14),
-            Text('Je pad laadt niet', style: AppTheme.h2),
+            Text(tr('learn.learn_screen.je-pad-laadt-niet'), style: AppTheme.h2),
             const SizedBox(height: 6),
             Text(
-              'Geen verbinding. Controleer je internet en probeer het opnieuw.',
+              tr('learn.learn_screen.geen-verbinding-controleer-je-internet-en'),
               textAlign: TextAlign.center,
               style: AppTheme.body,
             ),
             const SizedBox(height: 20),
             LearnButton(
-              label: 'Opnieuw proberen',
+              label: tr('learn.learn_screen.opnieuw-proberen'),
               size: AppButtonSize.medium,
               expand: false,
               onPressed: onRetry,
@@ -429,7 +430,7 @@ class _TopCard extends StatelessWidget {
                     id: TourAnchorIds.learnBanner,
                     child: Semantics(
                       button: true,
-                      label: '$study, $title. Ander bijbelboek kiezen',
+                      label: tr('learn.learn_screen.ander-bijbelboek-kiezen', {'study': study, 'title': title}),
                       excludeSemantics: true,
                       child: InkWell(
                         onTap: AppHaptics.tap(onChoose),
@@ -493,7 +494,7 @@ class _TopCard extends StatelessWidget {
                 Container(width: 2, color: const Color(0x80083F3A)),
                 Semantics(
                   button: true,
-                  label: 'Over deze les',
+                  label: tr('learn.learn_screen.over-deze-les'),
                   excludeSemantics: true,
                   child: InkWell(
                     onTap: AppHaptics.tap(onGuide),

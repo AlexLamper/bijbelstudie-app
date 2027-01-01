@@ -17,6 +17,7 @@ import '../../bible/present/reader_kit.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../domain/crossref_models.dart';
 import 'crossref_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// References shown before "Toon alle" is offered.
 const int crossRefVisibleCount = 8;
@@ -74,10 +75,10 @@ Future<void> showCrossRefSheet({
 
   messenger?.showSnackBar(
     SnackBar(
-      content: const Text('Kruisverwijzing geopend.'),
+      content: Text(tr('crossrefs.crossref_sheet.kruisverwijzing-geopend')),
       duration: const Duration(seconds: 6),
       action: SnackBarAction(
-        label: 'Terug naar $reference',
+        label: tr('crossrefs.crossref_sheet.terug-naar', {'reference': reference}),
         onPressed: () {
           container.read(pendingVerseAnchorProvider.notifier).set(verse.number);
           container.read(readerLocationProvider.notifier).openChapter(
@@ -129,7 +130,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
       maxChildSize: 0.95,
       builder: (context, controller) => Column(
         children: [
-          const ReaderSheetHeader(title: 'Kruisverwijzingen'),
+          ReaderSheetHeader(title: tr('crossrefs.crossref_sheet.kruisverwijzingen')),
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
             child: Row(
@@ -142,7 +143,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
                   ),
                 ),
                 const SizedBox(width: 10),
-                Text('Meest relevante eerst', style: AppTheme.small),
+                Text(tr('crossrefs.crossref_sheet.meest-relevante-eerst'), style: AppTheme.small),
               ],
             ),
           ),
@@ -180,7 +181,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
       return _Padded(
         controller: controller,
         children: [
-          Text('Geen kruisverwijzingen bij dit vers.', style: AppTheme.body),
+          Text(tr('crossrefs.crossref_sheet.geen-kruisverwijzingen-bij-dit-vers'), style: AppTheme.body),
           const SizedBox(height: 16),
           _Attribution(data.attribution),
         ],
@@ -195,7 +196,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
       children: [
         if (data.numberingMayDiffer) ...[
           Text(
-            'Versnummering kan in deze vertaling afwijken.',
+            tr('crossrefs.crossref_sheet.versnummering-kan-in-deze-vertaling-afwijken'),
             style: AppTheme.small,
           ),
           const SizedBox(height: 12),
@@ -213,7 +214,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
           const SizedBox(height: 4),
           AppButton(
             kind: AppButtonKind.text,
-            label: _showAll ? 'Minder tonen' : 'Toon alle ${refs.length}',
+            label: _showAll ? tr('crossrefs.crossref_sheet.minder-tonen') : tr('crossrefs.crossref_sheet.toon-alle', {'refs': refs.length}),
             onPressed: () => setState(() => _showAll = !_showAll),
           ),
         ],
@@ -246,8 +247,8 @@ class CrossRefLockedRow extends ConsumerStatefulWidget {
   static const surface = 'crossrefs';
 
   static String labelFor(int lockedCount) => lockedCount == 1
-      ? 'Nog 1 kruisverwijzing met Pro'
-      : 'Nog $lockedCount kruisverwijzingen met Pro';
+      ? tr('crossrefs.crossref_sheet.nog-1-kruisverwijzing-met-pro')
+      : tr('crossrefs.crossref_sheet.nog-kruisverwijzingen-met-pro', {'lockedCount': lockedCount});
 
   @override
   ConsumerState<CrossRefLockedRow> createState() => _CrossRefLockedRowState();
@@ -375,12 +376,12 @@ class _ErrorBlock extends StatelessWidget {
       children: [
         Text(
           _offline
-              ? 'Niet offline beschikbaar'
-              : 'Kruisverwijzingen konden niet worden geladen.',
+              ? tr('crossrefs.crossref_sheet.niet-offline-beschikbaar')
+              : tr('crossrefs.crossref_sheet.kruisverwijzingen-konden-niet-worden-geladen'),
           style: AppTheme.h3,
         ),
         const SizedBox(height: 14),
-        AppButton(label: 'Opnieuw proberen', onPressed: onRetry),
+        AppButton(label: tr('crossrefs.crossref_sheet.opnieuw-proberen'), onPressed: onRetry),
       ],
     );
   }
@@ -477,7 +478,7 @@ class _CrossRefRowState extends ConsumerState<_CrossRefRow> {
                 Align(
                   alignment: Alignment.centerRight,
                   child: AppButton(
-                    label: 'Ga naar tekst',
+                    label: tr('crossrefs.crossref_sheet.ga-naar-tekst'),
                     kind: AppButtonKind.secondary,
                     size: AppButtonSize.small,
                     expand: false,
@@ -532,7 +533,7 @@ class _VersePreview extends ConsumerWidget {
         final text = _previewText(content);
         if (text.isEmpty) {
           return Text(
-            'Dit vers ontbreekt in deze vertaling.',
+            tr('crossrefs.crossref_sheet.dit-vers-ontbreekt-in-deze-vertaling'),
             style: AppTheme.caption,
           );
         }

@@ -23,6 +23,7 @@ import 'premium_controller.dart';
 import 'pro_paywall_view.dart';
 import 'pro_access_provider.dart';
 import '../domain/store_copy.dart';
+import '../../../i18n/i18n.dart';
 
 enum _ProPlan { weekly, yearly }
 
@@ -56,7 +57,7 @@ class PremiumScreen extends ConsumerStatefulWidget {
   final bool onboarding;
 
   /// The onboarding headline (Alex, 29 Oct; reworded Dec 2026).
-  static const onboardingHeadline = 'Begin direct met Bijbelstudie';
+  static final onboardingHeadline = tr('premium.premium_screen.begin-direct-met-bijbelstudie');
 
   @override
   ConsumerState<PremiumScreen> createState() => _PremiumScreenState();
@@ -194,7 +195,7 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
                 : PaywallCopy.headline(gateId: widget.gate?.id, goal: goal, source: widget.source),
         // No skip link any more: everyone gets the X after 3 seconds.
         skipLabel: null,
-        ctaLabelNoTrial: widget.onboarding ? 'Begin direct' : 'Word Pro',
+        ctaLabelNoTrial: widget.onboarding ? tr('premium.premium_screen.begin-direct') : tr('premium.premium_screen.word-pro'),
         // Onboarding: three lines, so both plans - and the weekly prices side by
         // side - fit above the button with the two-line headline.
         benefits: (pitch != null
@@ -207,11 +208,11 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
         weeklyPrice: weeklyPrice,
         // The yearly plan framed per week, next to the weekly plan.
         yearlyPerWeek: yearlyProduct != null
-            ? '${PriceFraming.yearlyPerWeek(yearlyProduct)} per week'
+            ? tr('premium.premium_screen.per-week', {'yearlyProduct': PriceFraming.yearlyPerWeek(yearlyProduct)})
             : null,
         annualDeal: null,
         weeklyPerWeek: weeklyProduct != null
-            ? '${PriceFraming.perWeek(weeklyProduct, isAnnual: false)} per week'
+            ? tr('premium.premium_screen.per-week-2', {'isAnnual': PriceFraming.perWeek(weeklyProduct, isAnnual: false)})
             : null,
         discountPercent: discountPercent,
         yearlySelected: _selectedPlan == _ProPlan.yearly,
@@ -239,7 +240,7 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
         gateReason: _reasonFor(pitch: pitch, trial: trialPro ? trial : null),
         priceNotice: premiumState.priceStatus == PriceStatus.unavailable
             ? _PriceNotice(
-                message: premiumState.priceError ?? 'Prijzen konden niet worden geladen.',
+                message: premiumState.priceError ?? tr('premium.premium_screen.prijzen-konden-niet-worden-geladen'),
                 diagnostics: premiumState.priceDiagnostics,
                 onRetry: () => ref.read(premiumControllerProvider.notifier).loadPrices(),
               )
@@ -255,7 +256,7 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            PageHeader(title: 'BijbelStudie Pro', hairline: true, onBack: _close),
+            PageHeader(title: tr('premium.premium_screen.bijbelstudie-pro'), hairline: true, onBack: _close),
             Expanded(
               child: Material(
                 color: AppTheme.paper,
@@ -285,11 +286,11 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
                       children: [
                         TextButton(
                           onPressed: () => _open(AppConfig.termsOfUseUrl),
-                          child: Text('Voorwaarden', style: AppTheme.link),
+                          child: Text(tr('premium.premium_screen.voorwaarden'), style: AppTheme.link),
                         ),
                         TextButton(
                           onPressed: () => _open(AppConfig.privacyPolicyUrl),
-                          child: Text('Privacy', style: AppTheme.link),
+                          child: Text(tr('premium.premium_screen.privacy'), style: AppTheme.link),
                         ),
                       ],
                     ),
@@ -313,10 +314,10 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
       return PaywallReasonCard(
         text: atPersonalLimit
             ? PersonalPlanCopy.reason(pitch.feature)
-            : (gate?.reason ?? 'Je gebruikte ${pitch.feature.name} het meest.'),
+            : (gate?.reason ?? tr('premium.premium_screen.je-gebruikte-het-meest', {'name': pitch.feature.name})),
         detail: atPersonalLimit
             ? PersonalPlanCopy.proLine(pitch.feature)
-            : 'Gratis houd je daarvan ${pitch.limitLine}. ${PersonalPlanCopy.proLine(pitch.feature)}',
+            : tr('premium.premium_screen.gratis-houd-je-daarvan', {'limitLine': pitch.limitLine, 'feature': PersonalPlanCopy.proLine(pitch.feature)}),
       );
     }
     if (trial != null && trial.active) {
@@ -324,9 +325,9 @@ class _PremiumScreenState extends ConsumerState<PremiumScreen> {
       return PaywallReasonCard(
         icon: Icons.workspace_premium_outlined,
         text: left > 0
-            ? 'Je gebruikt nu je gratis Pro-dagen: nog ${left == 1 ? '1 dag' : '$left dagen'} waarop je BijbelStudie opent.'
-            : 'Vandaag is je laatste gratis Pro-dag.',
-        detail: 'Kies je nu een plan, dan loopt Pro daarna gewoon door.',
+            ? tr('premium.premium_screen.je-gebruikt-nu-je-gratis-pro', {'n1Dag': left == 1 ? tr('premium.premium_screen.1-dag') : tr('premium.premium_screen.dagen', {'left': left})})
+            : tr('premium.premium_screen.vandaag-is-je-laatste-gratis-pro'),
+        detail: tr('premium.premium_screen.kies-je-nu-een-plan-dan'),
       );
     }
     return gate == null ? null : PaywallReasonCard(text: gate.reason);
@@ -389,7 +390,7 @@ class _PriceNotice extends StatelessWidget {
       // i18n-on
     );
     messenger.showSnackBar(
-      const SnackBar(content: Text('Diagnose gekopieerd.')),
+      SnackBar(content: Text(tr('premium.premium_screen.diagnose-gekopieerd'))),
     );
   }
 
@@ -412,14 +413,14 @@ class _PriceNotice extends StatelessWidget {
               children: [
                 LucideIcon(LucideIcons.circleAlert, size: 18, color: AppTheme.flame),
                 const SizedBox(width: 8),
-                Expanded(child: Text('Prijzen niet beschikbaar', style: AppTheme.h3)),
+                Expanded(child: Text(tr('premium.premium_screen.prijzen-niet-beschikbaar'), style: AppTheme.h3)),
               ],
             ),
             const SizedBox(height: 6),
             Text(message, style: AppTheme.meta),
             const SizedBox(height: 12),
             AppButton(
-              label: 'Opnieuw proberen',
+              label: tr('premium.premium_screen.opnieuw-proberen'),
               kind: AppButtonKind.secondary,
               size: AppButtonSize.small,
               expand: false,
@@ -429,7 +430,7 @@ class _PriceNotice extends StatelessWidget {
               Theme(
                 data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
                 child: ExpansionTile(
-                  title: Text('Details', style: AppTheme.link),
+                  title: Text(tr('premium.premium_screen.details'), style: AppTheme.link),
                   tilePadding: EdgeInsets.zero,
                   childrenPadding: EdgeInsets.zero,
                   expandedCrossAxisAlignment: CrossAxisAlignment.start,
@@ -440,7 +441,7 @@ class _PriceNotice extends StatelessWidget {
                     // Connect or the RevenueCat dashboard; copying the block is
                     // how what the device saw gets back to whoever can act.
                     AppButton(
-                      label: 'Kopieer diagnose',
+                      label: tr('premium.premium_screen.kopieer-diagnose'),
                       kind: AppButtonKind.secondary,
                       size: AppButtonSize.small,
                       expand: false,
@@ -523,7 +524,7 @@ class _ActiveCard extends StatelessWidget {
               borderRadius: BorderRadius.circular(7),
             ),
             child: Text(
-              fromWeb ? 'Actief via web' : 'Actief',
+              fromWeb ? tr('premium.premium_screen.actief-via-web') : tr('premium.premium_screen.actief'),
               style: AppTheme.small.copyWith(
                 fontSize: 11.5,
                 fontWeight: FontWeight.w700,
@@ -532,19 +533,17 @@ class _ActiveCard extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 10),
-          Text('BijbelStudie Pro actief', style: AppTheme.h2),
+          Text(tr('premium.premium_screen.bijbelstudie-pro-actief'), style: AppTheme.h2),
           const SizedBox(height: 6),
           Text(
             fromWeb
                 // No link, no instructions to go somewhere and pay: stating
                 // that access already applies here is what the multiplatform
                 // exception allows.
-                ? 'Je abonnement loopt buiten ${StoreCopy.storeInSentence} om en geldt ook in deze app.'
+                ? tr('premium.premium_screen.je-abonnement-loopt-buiten-om-en', {'storeInSentence': StoreCopy.storeInSentence})
                 : serverConfirmed
-                    ? 'Alle Pro-functies zijn ontgrendeld. Beheer of stop je abonnement '
-                        'in de abonnementsinstellingen van je account.'
-                    : 'Je aankoop is gelukt en wordt nog verwerkt. Staat Pro er over '
-                        'een minuut nog niet, tik dan op "Aankopen herstellen".',
+                    ? tr('premium.premium_screen.alle-pro-functies-zijn-ontgrendeld-beheer')
+                    : tr('premium.premium_screen.je-aankoop-is-gelukt-en-wordt'),
             style: AppTheme.body,
           ),
           const SizedBox(height: 14),
@@ -567,7 +566,7 @@ class _ActiveCard extends StatelessWidget {
           if (!fromWeb) ...[
             const SizedBox(height: 8),
             AppButton(
-              label: 'Abonnement beheren',
+              label: tr('premium.premium_screen.abonnement-beheren'),
               kind: AppButtonKind.secondary,
               leading: Icons.open_in_new,
               onPressed: _manage,
@@ -575,7 +574,7 @@ class _ActiveCard extends StatelessWidget {
             if (!serverConfirmed) ...[
               const SizedBox(height: 10),
               AppButton(
-                label: 'Aankopen herstellen',
+                label: tr('premium.premium_screen.aankopen-herstellen'),
                 kind: AppButtonKind.secondary,
                 onPressed: onRestore,
               ),

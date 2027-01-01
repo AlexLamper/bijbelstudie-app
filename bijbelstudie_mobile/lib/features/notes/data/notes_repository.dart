@@ -10,6 +10,7 @@ import '../../progress_tree/domain/tree_state.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../domain/note_models.dart';
 import '../present/notes_providers.dart';
+import '../../../i18n/i18n.dart';
 
 final notesRepositoryProvider = Provider((ref) {
   return NotesRepository(
@@ -52,8 +53,8 @@ class SyncRejectedException implements Exception {
 /// the number, and that is preferred wherever it is present. `POST /sync`
 /// rejects per change with `{id, reason}` only - no message - so a limit
 /// rejection coming back from a flush has nothing else to show.
-const kNoteLimitMessage =
-    'Je hebt je gratis notities gebruikt. Met Pro schrijf je onbeperkt notities.';
+final kNoteLimitMessage =
+    tr('notes.notes_repository.je-hebt-je-gratis-notities-gebruikt');
 
 /// Where [NotesRepository] reports a refusal nobody is awaiting: the offline
 /// queue's flush runs fire-and-forget ([NotesRepository.unawaitedFlush]), so
@@ -127,9 +128,9 @@ SyncRejectedException? _limitRejection(Iterable<Map<String, dynamic>> rejected) 
 String _rejectionMessage(DioException e, String action) {
   final status = e.response?.statusCode;
   if (status == 401 || status == 403) {
-    return 'Je sessie is verlopen. Log opnieuw in.';
+    return tr('notes.notes_repository.je-sessie-is-verlopen-log-opnieuw');
   }
-  return 'Kon niet worden $action. Probeer het opnieuw.';
+  return tr('notes.notes_repository.kon-niet-worden-probeer-het-opnieuw', {'action': action});
 }
 
 /// Notes, highlights, bookmarks and reading positions.
@@ -205,7 +206,7 @@ class NotesRepository {
       unawaitedFlush();
       return StudyNote.fromSyncRecord(item);
     } on DioException catch (e) {
-      if (!_isRetryable(e)) throw _rejection(e, 'opgeslagen');
+      if (!_isRetryable(e)) throw _rejection(e, tr('notes.notes_repository.opgeslagen'));
       await _cache?.enqueueChange(
         kind: kind,
         clientId: note.id,
@@ -224,7 +225,7 @@ class NotesRepository {
       await _apiClient.dio.delete('$path/${note.id}');
       unawaitedFlush();
     } on DioException catch (e) {
-      if (!_isRetryable(e)) throw _rejection(e, 'verwijderd');
+      if (!_isRetryable(e)) throw _rejection(e, tr('notes.notes_repository.verwijderd'));
       await _cache?.enqueueChange(
         kind: kind,
         clientId: note.id,
@@ -257,7 +258,7 @@ class NotesRepository {
       unawaitedFlush();
       return Bookmark.fromSyncRecord(item);
     } on DioException catch (e) {
-      if (!_isRetryable(e)) throw _rejection(e, 'opgeslagen');
+      if (!_isRetryable(e)) throw _rejection(e, tr('notes.notes_repository.opgeslagen'));
       await _cache?.enqueueChange(
         kind: 'bookmark',
         clientId: bookmark.id,
@@ -273,7 +274,7 @@ class NotesRepository {
       await _apiClient.dio.delete('/bookmarks/$id');
       unawaitedFlush();
     } on DioException catch (e) {
-      if (!_isRetryable(e)) throw _rejection(e, 'verwijderd');
+      if (!_isRetryable(e)) throw _rejection(e, tr('notes.notes_repository.verwijderd'));
       await _cache?.enqueueChange(
         kind: 'bookmark',
         clientId: id,

@@ -4,6 +4,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
+import '../../../i18n/i18n.dart';
 
 /// Per device, not per account: what matters is that whoever is holding the
 /// phone has read it once. Bump the suffix when the wording changes enough that
@@ -43,15 +44,13 @@ Future<bool> _ask(BuildContext context) async {
       child: AlertDialog(
         icon: LucideIcon(LucideIcons.info, size: 24, color: AppTheme.teal),
         title: Text(
-          'Let op: AI kan fouten maken',
+          tr('ai.ai_disclaimer.let-op-ai-kan-fouten-maken'),
           textAlign: TextAlign.center,
           style: AppTheme.h2,
         ),
         content: SingleChildScrollView(
           child: Text(
-            'Gebruik de AI-assistent nooit als bron van theologische '
-            'informatie. Ga daarvoor altijd naar de Bijbel zelf en toets elk '
-            'antwoord daaraan.',
+            tr('ai.ai_disclaimer.gebruik-de-ai-assistent-nooit-als'),
             textAlign: TextAlign.center,
             style: AppTheme.body,
           ),
@@ -59,7 +58,7 @@ Future<bool> _ask(BuildContext context) async {
         actionsPadding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
         actions: [
           AppButton(
-            label: 'Ik begrijp het',
+            label: tr('ai.ai_disclaimer.ik-begrijp-het'),
             onPressed: () => Navigator.of(dialogContext).pop(true),
           ),
         ],

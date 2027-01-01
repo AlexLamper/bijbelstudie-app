@@ -7,6 +7,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
+import '../../../i18n/i18n.dart';
 
 export '../../../core/ui/app_button.dart' show AppButtonSize;
 export '../../../core/ui/press_down.dart';
@@ -176,7 +177,7 @@ class LearnLayer extends StatelessWidget {
                     alignment: Alignment.centerLeft,
                     child: LearnIconButton(
                       icon: LucideIcons.x,
-                      label: 'Sluiten',
+                      label: tr('learn.learn_ui.sluiten'),
                       onTap: onClose ?? () => Navigator.of(context).pop(),
                     ),
                   ),
@@ -729,7 +730,7 @@ class _LearnQuestionSkeletonState extends State<LearnQuestionSkeleton>
   @override
   Widget build(BuildContext context) {
     return Semantics(
-      label: 'Vragen klaarzetten',
+      label: tr('learn.learn_ui.vragen-klaarzetten'),
       liveRegion: true,
       child: ExcludeSemantics(
         child: FadeTransition(

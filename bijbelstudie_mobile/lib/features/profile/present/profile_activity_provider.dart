@@ -7,6 +7,7 @@ import '../../studies/data/study_plan_store.dart';
 import '../../studies/present/studies_providers.dart';
 import '../domain/profile_activity.dart';
 import 'profile_stats_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// Which pill in the filter bar is selected.
 final profileActivityFilterProvider =
@@ -53,7 +54,7 @@ final profileActivityProvider = Provider.autoDispose<List<ProfileActivity>>((
       ProfileActivity(
         id: 'highlight-${highlight.id}',
         kind: ProfileActivityKind.highlight,
-        actionLabel: 'markeerde een vers',
+        actionLabel: tr('profile.profile_activity_provider.markeerde-een-vers'),
         at: highlight.updatedAt,
         note: highlight,
       ),
@@ -65,7 +66,7 @@ final profileActivityProvider = Provider.autoDispose<List<ProfileActivity>>((
       ProfileActivity(
         id: 'note-${note.id}',
         kind: ProfileActivityKind.note,
-        actionLabel: 'schreef een notitie',
+        actionLabel: tr('profile.profile_activity_provider.schreef-een-notitie'),
         at: note.updatedAt,
         note: note,
       ),
@@ -89,8 +90,8 @@ final profileActivityProvider = Provider.autoDispose<List<ProfileActivity>>((
         id: 'study-${study.id}',
         kind: ProfileActivityKind.study,
         actionLabel: total > 0 && done >= total
-            ? 'rondde een bijbelstudie af'
-            : 'volgt een bijbelstudie',
+            ? tr('profile.profile_activity_provider.rondde-een-bijbelstudie-af')
+            : tr('profile.profile_activity_provider.volgt-een-bijbelstudie'),
         // Only the device plan records a date; a study known solely from the
         // account's completed lessons has none.
         at: plans[study.id]?.startedAt,
@@ -107,7 +108,7 @@ final profileActivityProvider = Provider.autoDispose<List<ProfileActivity>>((
       ProfileActivity(
         id: 'badge-${badge.definition.id}',
         kind: ProfileActivityKind.badge,
-        actionLabel: 'behaalde een beloning',
+        actionLabel: tr('profile.profile_activity_provider.behaalde-een-beloning'),
         badge: badge,
       ),
     );

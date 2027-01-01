@@ -18,6 +18,7 @@ import '../data/lesson_place_store.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_widgets.dart';
 import 'lesson_notes.dart';
+import '../../../i18n/i18n.dart';
 
 /// Hands the insights of the running lesson to the verse cards inside it.
 class LessonInsightsScope extends InheritedWidget {
@@ -107,7 +108,7 @@ class InsightBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Semantics(
     button: true,
-    label: '${insight.source.name} bij ${insight.reference}',
+    label: tr('leerpad.lesson_insights.bij', {'name': insight.source.name, 'reference': insight.reference}),
     excludeSemantics: true,
     onTap: () => showInsightSheet(context, all, insight),
     child: GestureDetector(
@@ -218,7 +219,7 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
                 Semantics(
                   button: true,
                   selected: i == now,
-                  label: '${i.source.name} bij ${i.reference}',
+                  label: tr('leerpad.lesson_insights.bij', {'name': i.source.name, 'reference': i.reference}),
                   excludeSemantics: true,
                   child: GestureDetector(
                     behavior: HitTestBehavior.opaque,
@@ -260,8 +261,7 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
                   ),
                   Text(
                     now.isWord
-                        ? 'Het ${now.isHebrew ? 'Hebreeuwse' : 'Griekse'} '
-                              'woord achter de vertaling'
+                        ? tr('leerpad.lesson_insights.het-woord-achter-de-vertaling', {'griekse': now.isHebrew ? tr('leerpad.lesson_insights.hebreeuwse') : tr('leerpad.lesson_insights.griekse')})
                         : now.source.who,
                     style: AppTheme.meta,
                   ),
@@ -274,7 +274,7 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
         if (now.isWord) ..._word(now) else ..._commentary(now),
         const SizedBox(height: 18),
         LearnButton(
-          label: 'Verder met de les',
+          label: tr('leerpad.lesson_insights.verder-met-de-les'),
           onPressed: () => Navigator.of(context).pop(),
         ),
         if (notes != null) ...[
@@ -286,10 +286,10 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
               final off = saved || notes.full;
               return LearnButton(
                 label: saved
-                    ? 'Bewaard bij je notities'
+                    ? tr('leerpad.lesson_insights.bewaard-bij-je-notities')
                     : notes.full
-                    ? 'Je notities bij deze les zijn vol'
-                    : 'Bewaar bij mijn notities',
+                    ? tr('leerpad.lesson_insights.je-notities-bij-deze-les-zijn')
+                    : tr('leerpad.lesson_insights.bewaar-bij-mijn-notities'),
                 kind: off ? LearnBtnKind.off : LearnBtnKind.secondary,
                 leadingWidget: LucideIcon(
                   saved ? LucideIcons.check : LucideIcons.notebookPen,
@@ -304,10 +304,10 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
         const SizedBox(height: 4),
         LearnButton(
           label: switch (now.source) {
-            InsightSource.original => 'Bekijk het hele vers in de grondtekst',
+            InsightSource.original => tr('leerpad.lesson_insights.bekijk-het-hele-vers-in-de'),
             InsightSource.marginalNotes =>
-              'Alle kanttekeningen bij dit hoofdstuk',
-            _ => 'Lees de hele uitleg van ${now.source.name}',
+              tr('leerpad.lesson_insights.alle-kanttekeningen-bij-dit-hoofdstuk'),
+            _ => tr('leerpad.lesson_insights.lees-de-hele-uitleg-van', {'name': now.source.name}),
           },
           kind: LearnBtnKind.text,
           onPressed: _more,
@@ -380,8 +380,8 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
       child: Column(
         children: [
           for (final (i, (name, value)) in [
-            ('Betekent', now.literal),
-            ('Vertaald met', now.words.firstOrNull ?? ''),
+            (tr('leerpad.lesson_insights.betekent'), now.literal),
+            (tr('leerpad.lesson_insights.vertaald-met'), now.words.firstOrNull ?? ''),
           ].indexed) ...[
             if (i > 0) Divider(height: 1, thickness: 1, color: AppTheme.rule),
             Padding(
@@ -403,7 +403,7 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
     const SizedBox(height: 8),
     // CC BY 4.0: the name goes wherever the words are shown.
     Text(
-      '${now.reference} - grondtekst van STEPBible.org (CC BY 4.0)',
+      tr('leerpad.lesson_insights.grondtekst-van-stepbible-org-cc-by', {'reference': now.reference}),
       style: AppTheme.small,
     ),
   ];
@@ -456,7 +456,7 @@ class _FullCommentaryScreenState extends ConsumerState<_FullCommentaryScreen> {
                   LesIconButton(
                     icon: LucideIcons.chevronLeft,
                     size: 24,
-                    tooltip: 'Terug naar de les',
+                    tooltip: tr('leerpad.lesson_insights.terug-naar-de-les'),
                     onPressed: () => Navigator.of(context).pop(),
                   ),
                   const SizedBox(width: 6),

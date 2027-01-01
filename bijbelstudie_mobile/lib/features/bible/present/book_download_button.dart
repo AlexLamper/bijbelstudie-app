@@ -14,6 +14,7 @@ import '../data/bible_repository.dart';
 import '../domain/copy_policy.dart';
 import 'bible_providers.dart';
 import 'reader_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// The book downloads that are running right now, by book.
 ///
@@ -97,8 +98,7 @@ Future<void> runBookDownload(
   messenger?.showSnackBar(
     SnackBar(
       content: Text(
-        '$failed hoofdstuk${failed == 1 ? '' : 'ken'} kon niet worden opgehaald. '
-        'Probeer het later opnieuw.',
+        tr('bible.book_download_button.hoofdstuk-kon-niet-worden-opgehaald-probeer', {'failed': failed, 'ken': failed == 1 ? '' : tr('bible.book_download_button.ken')}),
       ),
     ),
   );
@@ -186,7 +186,7 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
     _refreshOfflineState();
     if (!mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(content: Text('${widget.book} is van dit apparaat verwijderd')),
+      SnackBar(content: Text(tr('bible.book_download_button.is-van-dit-apparaat-verwijderd', {'book': widget.book}))),
     );
   }
 
@@ -228,7 +228,7 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  '${progress.done} van ${progress.total} hoofdstukken',
+                  tr('bible.book_download_button.van-hoofdstukken', {'done': progress.done, 'total': progress.total}),
                   style: AppTheme.small,
                 ),
                 const SizedBox(height: 6),
@@ -238,7 +238,7 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
           ),
           const SizedBox(width: 12),
           AppButton(
-            label: 'Stoppen',
+            label: tr('bible.book_download_button.stoppen'),
             kind: AppButtonKind.secondary,
             size: AppButtonSize.small,
             expand: false,
@@ -270,8 +270,8 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
                 small: true,
                 expand: false,
                 label: isPro
-                    ? (stored.isEmpty ? 'Bewaar dit boek offline' : 'Rest opslaan')
-                    : 'Offline lezen met Pro',
+                    ? (stored.isEmpty ? tr('bible.book_download_button.bewaar-dit-boek-offline') : tr('bible.book_download_button.rest-opslaan'))
+                    : tr('bible.book_download_button.offline-lezen-met-pro'),
                 icon: isPro ? LucideIcons.cloudDownload : LucideIcons.lock,
                 kind: isPro ? AppButtonKind.secondary : AppButtonKind.primary,
                 onPressed: widget.chapters.isEmpty
@@ -282,7 +282,7 @@ class _BookDownloadButtonState extends ConsumerState<BookDownloadButton> {
               ReaderButton(
                 small: true,
                 expand: false,
-                label: 'Verwijderen',
+                label: tr('bible.book_download_button.verwijderen'),
                 kind: AppButtonKind.danger,
                 onPressed: _remove,
               ),
@@ -309,7 +309,7 @@ class BookOfflineStatusLine extends StatelessWidget {
     final status = this.status;
     if (status == null || status.isEmpty) {
       return Text(
-        'Nog niets van dit boek opgeslagen',
+        tr('bible.book_download_button.nog-niets-van-dit-boek-opgeslagen'),
         style: AppTheme.small,
       );
     }
@@ -317,10 +317,10 @@ class BookOfflineStatusLine extends StatelessWidget {
     final complete = status.isComplete;
     final total = status.total;
     final label = complete
-        ? 'Volledig offline beschikbaar'
+        ? tr('bible.book_download_button.volledig-offline-beschikbaar')
         : total == null
-            ? '${status.stored.length} hoofdstukken offline beschikbaar'
-            : '${status.stored.length} van $total hoofdstukken offline beschikbaar';
+            ? tr('bible.book_download_button.hoofdstukken-offline-beschikbaar', {'stored': status.stored.length})
+            : tr('bible.book_download_button.van-hoofdstukken-offline-beschikbaar', {'stored': status.stored.length, 'total': total});
 
     return Row(
       children: [

@@ -7,6 +7,7 @@ import '../../progress_tree/domain/tree_state.dart';
 import '../../progress_tree/present/progress_tree_providers.dart';
 import '../../studies/data/enrollment_models.dart';
 import '../domain/lesson_models.dart';
+import '../../../i18n/i18n.dart';
 
 final lessonRepositoryProvider = Provider((ref) {
   return LessonRepository(
@@ -51,7 +52,7 @@ LessonException? personalLimitRefusal(DioException e) {
   return LessonException(
     message is String && message.isNotEmpty
         ? message
-        : 'Je energie voor vandaag is op. Morgen is die weer vol.',
+        : tr('study.lesson_repository.je-energie-voor-vandaag-is-op'),
     personalLimit: true,
   );
 }
@@ -76,7 +77,7 @@ class LessonRepository {
       final response = await _apiClient.dio.get('/studies/$studyId/lessons/$day');
       return LessonPayload.fromJson(response.data as Map<String, dynamic>);
     } on DioException catch (e) {
-      throw _translate(e, 'Deze les kon niet worden geladen.');
+      throw _translate(e, tr('study.lesson_repository.deze-les-kon-niet-worden-geladen'));
     }
   }
 
@@ -94,7 +95,7 @@ class LessonRepository {
       return LessonState.fromJson(state);
     } on DioException catch (e) {
       if (e.response?.statusCode == 404) return const LessonState();
-      throw _translate(e, 'Je voortgang kon niet worden geladen.');
+      throw _translate(e, tr('study.lesson_repository.je-voortgang-kon-niet-worden-geladen'));
     }
   }
 
@@ -154,7 +155,7 @@ class LessonRepository {
             : null,
       );
     } on DioException catch (e) {
-      throw _translate(e, 'Je voortgang kon niet worden opgeslagen.');
+      throw _translate(e, tr('study.lesson_repository.je-voortgang-kon-niet-worden-opgeslagen'));
     }
   }
 
@@ -235,7 +236,7 @@ class LessonRepository {
       // The verification read failed too; fall through to the original error.
     }
 
-    throw failure ?? const LessonException('Je voortgang kon niet worden opgeslagen.');
+    throw failure ?? LessonException(tr('study.lesson_repository.je-voortgang-kon-niet-worden-opgeslagen'));
   }
 
   /// The five quiz questions for this lesson, or why there are none.
@@ -255,7 +256,7 @@ class LessonRepository {
           reason: QuizUnavailableReason.unavailable,
         );
       }
-      throw _translate(e, 'De quiz kon niet worden geladen.');
+      throw _translate(e, tr('study.lesson_repository.de-quiz-kon-niet-worden-geladen'));
     }
   }
 
@@ -307,7 +308,7 @@ class LessonRepository {
         fallbackTotal: answers.length,
       );
     } on DioException catch (e) {
-      throw _translate(e, 'De quiz kon niet worden nagekeken.');
+      throw _translate(e, tr('study.lesson_repository.de-quiz-kon-niet-worden-nagekeken'));
     }
   }
 
@@ -316,16 +317,16 @@ class LessonRepository {
     if (refusal != null) return refusal;
     final status = e.response?.statusCode;
     if (status == 401) {
-      return const LessonException(
-        'Meld je aan om deze les te openen.',
+      return LessonException(
+        tr('study.lesson_repository.meld-je-aan-om-deze-les'),
         isUnauthorized: true,
       );
     }
     // The lesson endpoint 404s both for an unknown lesson and for a study this
     // account never enrolled in; the detail screen can resolve either.
     if (status == 404) {
-      return const LessonException(
-        'Start deze studie om de les te openen.',
+      return LessonException(
+        tr('study.lesson_repository.start-deze-studie-om-de-les'),
         needsEnrollment: true,
       );
     }

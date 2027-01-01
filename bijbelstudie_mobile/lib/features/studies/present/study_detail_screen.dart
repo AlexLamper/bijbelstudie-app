@@ -15,6 +15,7 @@ import '../data/study_models.dart';
 import 'studies_providers.dart';
 import 'study_banner.dart';
 import 'study_settings_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 /// The public face of a study: what it is about, what you will read, and one
 /// button to begin or carry on.
@@ -46,7 +47,7 @@ class StudyDetailScreen extends ConsumerWidget {
           child: Column(
             children: [
               _AppBar(
-                title: study.value?.title ?? 'Studie',
+                title: study.value?.title ?? tr('studies.study_detail_screen.studie'),
                 onBack: () => _goBack(context),
                 onSettings: study.value == null
                     ? null
@@ -58,17 +59,17 @@ class StudyDetailScreen extends ConsumerWidget {
                     padding: EdgeInsets.all(16),
                     child: SkeletonCardColumn(count: 2),
                   ),
-                  error: (error, _) => const AppEmptyState(
+                  error: (error, _) => AppEmptyState(
                     icon: Icons.wifi_off_outlined,
-                    title: 'Studie niet geladen',
-                    description: 'Controleer je verbinding en probeer het opnieuw.',
+                    title: tr('studies.study_detail_screen.studie-niet-geladen'),
+                    description: tr('studies.study_detail_screen.controleer-je-verbinding-en-probeer-het'),
                   ),
                   data: (data) {
                     if (data == null) {
-                      return const AppEmptyState(
+                      return AppEmptyState(
                         icon: Icons.search_off,
-                        title: 'Studie niet gevonden',
-                        description: 'Deze studie bestaat niet meer.',
+                        title: tr('studies.study_detail_screen.studie-niet-gevonden'),
+                        description: tr('studies.study_detail_screen.deze-studie-bestaat-niet-meer'),
                       );
                     }
                     return _Body(study: data);
@@ -129,7 +130,7 @@ class _AppBar extends StatelessWidget {
         children: [
           Semantics(
             button: true,
-            label: 'Terug naar studies',
+            label: tr('studies.study_detail_screen.terug-naar-studies'),
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: onBack,
@@ -156,7 +157,7 @@ class _AppBar extends StatelessWidget {
             const SizedBox(width: 14),
             Semantics(
               button: true,
-              label: 'Studie-instellingen',
+              label: tr('studies.study_detail_screen.studie-instellingen'),
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,
                 onTap: onSettings,
@@ -212,7 +213,7 @@ class _BodyState extends ConsumerState<_Body> {
                     border: Border(bottom: BorderSide(color: AppTheme.rule)),
                   ),
                   child: AppUnderlineTabs(
-                    labels: const ['Lessen', 'Over', 'Notities'],
+                    labels: [tr('studies.study_detail_screen.lessen'), tr('studies.study_detail_screen.over'), tr('studies.study_detail_screen.notities')],
                     gap: 24,
                     selectedIndex: _DetailTab.values.indexOf(_tab),
                     activeColor: AppTheme.ink,
@@ -284,7 +285,7 @@ class _Banner extends StatelessWidget {
                 ),
                 const SizedBox(width: 8),
                 pill(
-                  '${study.lessonCount} lessen · ±${formatStudyMinutes(study.estimatedMinutes)}',
+                  tr('studies.study_detail_screen.lessen-2', {'lessonCount': study.lessonCount, 'estimatedMinutes': formatStudyMinutes(study.estimatedMinutes)}),
                   background: const Color(0x8C111827),
                   foreground: Colors.white,
                 ),
@@ -297,10 +298,10 @@ class _Banner extends StatelessWidget {
   }
 
   static String _typeLabel(String type) => switch (type) {
-    'Boek' => 'Bijbelboek',
-    'Persoon' => 'Persoon', // i18n-text
-    'Gedeelte' => 'Gedeelte', // i18n-text
-    _ => 'Onderwerp',
+    'Boek' => tr('studies.study_detail_screen.bijbelboek'),
+    'Persoon' => tr('studies.study_detail_screen.persoon'), // i18n-text
+    'Gedeelte' => tr('studies.study_detail_screen.gedeelte'), // i18n-text
+    _ => tr('studies.study_detail_screen.onderwerp'),
   };
 }
 
@@ -341,7 +342,7 @@ class _Intro extends StatelessWidget {
                       child: GestureDetector(
                         onTap: onReadMore,
                         child: Text(
-                          'Lees meer',
+                          tr('studies.study_detail_screen.lees-meer'),
                           style: AppTheme.bodyMuted.copyWith(
                             height: 1.6,
                             fontWeight: FontWeight.w600,
@@ -447,7 +448,7 @@ class _LessonRow extends StatelessWidget {
           );
 
     final meta = '${lesson.reference} · ${study.minutesPerLesson} min'
-        '${isCurrent ? ' · nu' : ''}';
+        '${isCurrent ? tr('studies.study_detail_screen.nu') : ''}';
     final metaStyle = AppTheme.caption.copyWith(
       fontSize: 12,
       fontWeight: isCurrent ? FontWeight.w600 : FontWeight.w400,
@@ -575,16 +576,16 @@ class _About extends StatelessWidget {
                 children: [
                   _Fact(
                     value: '${study.lessonCount}',
-                    label: study.lessonCount == 1 ? 'les' : 'lessen',
+                    label: study.lessonCount == 1 ? tr('studies.study_detail_screen.les') : tr('studies.study_detail_screen.lessen-3'),
                   ),
                   _Fact(
                     value: formatStudyMinutes(study.estimatedMinutes),
-                    label: 'totale leestijd',
+                    label: tr('studies.study_detail_screen.totale-leestijd'),
                     divided: true,
                   ),
                   _Fact(
                     value: '${study.minutesPerLesson}',
-                    label: 'min per les',
+                    label: tr('studies.study_detail_screen.min-per-les'),
                     divided: true,
                   ),
                 ],
@@ -596,7 +597,7 @@ class _About extends StatelessWidget {
               padding: const EdgeInsets.only(top: 22, bottom: 10),
               child: Row(
                 children: [
-                  Text('WAT JE LEEST', style: AppTheme.groupLabel),
+                  Text(tr('studies.study_detail_screen.wat-je-leest'), style: AppTheme.groupLabel),
                   const SizedBox(width: 9),
                   Expanded(child: Container(height: 1, color: AppTheme.rule)),
                 ],
@@ -727,13 +728,13 @@ class _Notes extends ConsumerWidget {
         .toList(growable: false);
 
     if (notes.isEmpty) {
-      return const Padding(
-        padding: EdgeInsets.fromLTRB(20, 24, 20, 0),
+      return Padding(
+        padding: const EdgeInsets.fromLTRB(20, 24, 20, 0),
         child: AppEmptyState(
           icon: Icons.edit_note_outlined,
-          title: 'Nog geen notities',
+          title: tr('studies.study_detail_screen.nog-geen-notities'),
           description:
-              'Wat je tijdens deze studie opschrijft, verzamelt zich hier.',
+              tr('studies.study_detail_screen.wat-je-tijdens-deze-studie-opschrijft'),
         ),
       );
     }
@@ -835,13 +836,13 @@ class _ActionBarState extends ConsumerState<_ActionBar> {
                   Expanded(
                     child: Text(
                       started
-                          ? 'Je bent bezig met deze studie'
-                          : 'Je bent nog niet begonnen',
+                          ? tr('studies.study_detail_screen.je-bent-bezig-met-deze-studie')
+                          : tr('studies.study_detail_screen.je-bent-nog-niet-begonnen'),
                       style: AppTheme.caption.copyWith(fontSize: 13),
                     ),
                   ),
                   Text(
-                    started ? '${status.progressPercent} %' : '${status.total} lessen',
+                    started ? '${status.progressPercent} %' : tr('studies.study_detail_screen.lessen-4', {'total': status.total}),
                     style: AppTheme.caption.copyWith(
                       fontSize: 13,
                       fontWeight: FontWeight.w600,
@@ -856,10 +857,10 @@ class _ActionBarState extends ConsumerState<_ActionBar> {
               ],
               SiteButton(
                 label: status.completed
-                    ? 'Studie opnieuw lezen'
+                    ? tr('studies.study_detail_screen.studie-opnieuw-lezen')
                     : started
-                    ? 'Verder met les ${status.resumeDay(study)}'
-                    : 'Start deze studie',
+                    ? tr('studies.study_detail_screen.verder-met-les', {'study': status.resumeDay(study)})
+                    : tr('studies.study_detail_screen.start-deze-studie'),
                 trailingIcon: Icons.arrow_forward,
                 height: 48,
                 loading: _busy,
@@ -884,7 +885,7 @@ class _ActionBarState extends ConsumerState<_ActionBar> {
                   child: Padding(
                     padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 16),
                     child: Text(
-                      'Terug naar overzicht',
+                      tr('studies.study_detail_screen.terug-naar-overzicht'),
                       style: AppTheme.caption,
                     ),
                   ),

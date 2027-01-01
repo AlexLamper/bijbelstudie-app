@@ -16,6 +16,7 @@ import 'friend_report_sheet.dart';
 import 'friend_tap_target.dart';
 import 'friends_providers.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Vandaag" / "Gisteren" / weekday, for the heading above one day's card.
 String friendFeedDayTitle(DateTime day, {DateTime? now}) {
@@ -23,8 +24,8 @@ String friendFeedDayTitle(DateTime day, {DateTime? now}) {
   final diff = DateTime(today.year, today.month, today.day)
       .difference(DateTime(day.year, day.month, day.day))
       .inDays;
-  if (diff == 0) return 'Vandaag';
-  if (diff == 1) return 'Gisteren';
+  if (diff == 0) return tr('friends.friend_feed_timeline.vandaag');
+  if (diff == 1) return tr('friends.friend_feed_timeline.gisteren');
   final name = weekdayName(day.weekday);
   return '${name[0].toUpperCase()}${name.substring(1)}';
 }
@@ -133,7 +134,7 @@ class _PostRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final name = post.authorName.trim().isEmpty ? 'Een vriend' : post.authorName.trim();
+    final name = post.authorName.trim().isEmpty ? tr('friends.friend_feed_timeline.een-vriend') : post.authorName.trim();
     final sentence = _sentence(post);
 
     return IntrinsicHeight(
@@ -217,7 +218,7 @@ class _PostRow extends StatelessWidget {
                         _Reaction(
                           icon: _Heart(liked: post.likedByMe),
                           count: post.likeCount,
-                          tooltip: post.likedByMe ? 'Hart weghalen' : 'Hart geven',
+                          tooltip: post.likedByMe ? tr('friends.friend_feed_timeline.hart-weghalen') : tr('friends.friend_feed_timeline.hart-geven'),
                           onPressed: onLike,
                         ),
                         _Reaction(
@@ -227,13 +228,13 @@ class _PostRow extends StatelessWidget {
                             color: AppTheme.inkMuted,
                           ),
                           count: post.commentCount,
-                          tooltip: 'Reageren',
+                          tooltip: tr('friends.friend_feed_timeline.reageren'),
                           onPressed: onComment,
                         ),
                         const Spacer(),
                         FriendsIconButton(
                           icon: LucideIcons.ellipsis,
-                          tooltip: 'Meer',
+                          tooltip: tr('friends.friend_feed_timeline.meer'),
                           onPressed: onMore,
                         ),
                       ],
@@ -252,18 +253,18 @@ class _PostRow extends StatelessWidget {
     final source = post.sourceId ?? '';
     switch (post.kind) {
       case FriendPostKind.verse:
-        return 'deelde een tekst';
+        return tr('friends.friend_feed_timeline.deelde-een-tekst');
       case FriendPostKind.note:
         final ref = post.reference;
-        return ref == null || ref.isEmpty ? 'deelde een notitie' : 'deelde een notitie bij $ref';
+        return ref == null || ref.isEmpty ? tr('friends.friend_feed_timeline.deelde-een-notitie') : tr('friends.friend_feed_timeline.deelde-een-notitie-bij', {'ref': ref});
       case FriendPostKind.milestone:
-        if (source == 'badge:premium') return 'is nu Pro-lid';
-        if (source.startsWith('badge:')) return 'verdiende een badge';
-        if (source.startsWith('streak:')) return 'houdt de leesreeks vol';
-        if (source.startsWith('study:')) return 'rondde een studie af';
-        return 'bereikte een mijlpaal';
+        if (source == 'badge:premium') return tr('friends.friend_feed_timeline.is-nu-pro-lid');
+        if (source.startsWith('badge:')) return tr('friends.friend_feed_timeline.verdiende-een-badge');
+        if (source.startsWith('streak:')) return tr('friends.friend_feed_timeline.houdt-de-leesreeks-vol');
+        if (source.startsWith('study:')) return tr('friends.friend_feed_timeline.rondde-een-studie-af');
+        return tr('friends.friend_feed_timeline.bereikte-een-mijlpaal');
       case FriendPostKind.other:
-        return 'deelde iets';
+        return tr('friends.friend_feed_timeline.deelde-iets');
     }
   }
 }

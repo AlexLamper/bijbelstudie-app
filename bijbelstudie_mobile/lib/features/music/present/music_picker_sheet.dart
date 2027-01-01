@@ -16,6 +16,7 @@ import '../data/music_tracks.dart';
 import '../domain/music_models.dart';
 import 'music_player_controller.dart';
 import 'music_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Kies muziek": every track, searchable and filtered by playlist. A track
 /// chosen here plays on into the rest of its playlist.
@@ -115,7 +116,7 @@ class _MusicPickerSheetState extends ConsumerState<_MusicPickerSheet> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const ReaderSheetHeader(title: 'Kies muziek', beside: MusicProBadge()),
+            ReaderSheetHeader(title: tr('music.music_picker_sheet.kies-muziek'), beside: const MusicProBadge()),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 0),
               child: Column(
@@ -123,12 +124,10 @@ class _MusicPickerSheetState extends ConsumerState<_MusicPickerSheet> {
                 children: [
                   Text(
                     hasPro
-                        ? 'Piano, lofi en orgel, zonder tekst. Speelt door als je verder leest.'
+                        ? tr('music.music_picker_sheet.piano-lofi-en-orgel-zonder-tekst')
                         : allowance > 0
-                            ? 'Piano, lofi en orgel, zonder tekst. Gratis kies je $allowance '
-                                  '${allowance == 1 ? 'nummer' : 'nummers'} per dag; met Pro speelt alles door.'
-                            : 'Piano, lofi en orgel, zonder tekst. Speelt door als je verder leest. '
-                                  'Achtergrondmuziek hoort bij Pro.',
+                            ? tr('music.music_picker_sheet.piano-lofi-en-orgel-zonder-tekst-2', {'allowance': allowance, 'nummers': allowance == 1 ? tr('music.music_picker_sheet.nummer') : tr('music.music_picker_sheet.nummers')})
+                            : tr('music.music_picker_sheet.piano-lofi-en-orgel-zonder-tekst-3'),
                     style: AppTheme.meta,
                   ),
                   const SizedBox(height: 12),
@@ -139,7 +138,7 @@ class _MusicPickerSheetState extends ConsumerState<_MusicPickerSheet> {
                     runSpacing: 6,
                     children: [
                       for (final (filter, label) in [
-                        (null, 'Alles'),
+                        (null, tr('music.music_picker_sheet.alles')),
                         for (final c in MusicCategory.values) (c, c.label),
                       ])
                         AppFilterPill(
@@ -161,7 +160,7 @@ class _MusicPickerSheetState extends ConsumerState<_MusicPickerSheet> {
                   ? Padding(
                       padding: const EdgeInsets.fromLTRB(20, 28, 20, 62),
                       child: Text(
-                        'Niets gevonden voor "$query"',
+                        tr('music.music_picker_sheet.niets-gevonden-voor', {'query': query}),
                         textAlign: TextAlign.center,
                         style: AppTheme.body,
                       ),
@@ -239,7 +238,7 @@ class _SearchField extends StatelessWidget {
                 border: InputBorder.none,
                 enabledBorder: InputBorder.none,
                 focusedBorder: InputBorder.none,
-                hintText: 'Zoek muziek',
+                hintText: tr('music.music_picker_sheet.zoek-muziek'),
                 hintStyle: style.copyWith(color: AppTheme.inkMuted),
               ),
             ),
@@ -288,8 +287,8 @@ class _TrackRow extends StatelessWidget {
     AppTheme.dependOn(context);
     return Semantics(
       button: true,
-      label: '${track.title}, ${track.subtitle}${isLast ? ', laatst gespeeld' : ''}. '
-          '${locked ? 'Hoort bij Pro' : 'Afspelen'}',
+      label: '${track.title}, ${track.subtitle}${isLast ? tr('music.music_picker_sheet.laatst-gespeeld') : ''}. '
+          '${locked ? tr('music.music_picker_sheet.hoort-bij-pro') : tr('music.music_picker_sheet.afspelen')}',
       excludeSemantics: true,
       child: InkWell(
         onTap: onTap,
@@ -337,7 +336,7 @@ class _TrackRow extends StatelessWidget {
                         ),
                         if (isLast) ...[
                           const SizedBox(width: 8),
-                          const ReaderTag('Laatst'),
+                          ReaderTag(tr('music.music_picker_sheet.laatst')),
                         ],
                       ],
                     ),

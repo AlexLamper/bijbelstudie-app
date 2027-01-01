@@ -25,6 +25,7 @@ import '../../widget/present/widget_setup.dart';
 import '../data/onboarding_storage.dart';
 import '../data/preferences_repository.dart';
 import 'onboarding_ui.dart';
+import '../../../i18n/i18n.dart';
 
 /// Draft text for the name step, kept above the screen so a remount mid-flow
 /// keeps what was typed.
@@ -153,9 +154,9 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
     } catch (_) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
+        SnackBar(
           content: Text(
-            'Naam opslaan mislukt. Je kunt dit later bij je profiel doen.',
+            tr('onboarding.setup_flow_screen.naam-opslaan-mislukt-je-kunt-dit'),
           ),
         ),
       );
@@ -222,26 +223,26 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
     final steps = <Widget>[
       _ChoiceStep(
         stepKey: 'reason',
-        heading: 'Wat brengt je hier vandaag?',
-        options: const [
-          'Ik wil de Bijbel beter begrijpen',
-          'Ik weet niet waar ik moet beginnen',
-          'Bijbellezen voelt als een plicht',
-          'Ik wil dichter bij God komen',
-          'Ik wil me verdiepen in de grondtekst',
-          'Ik wil vaker lezen',
+        heading: tr('onboarding.setup_flow_screen.wat-brengt-je-hier-vandaag'),
+        options: [
+          tr('onboarding.setup_flow_screen.ik-wil-de-bijbel-beter-begrijpen'),
+          tr('onboarding.setup_flow_screen.ik-weet-niet-waar-ik-moet'),
+          tr('onboarding.setup_flow_screen.bijbellezen-voelt-als-een-plicht'),
+          tr('onboarding.setup_flow_screen.ik-wil-dichter-bij-god-komen'),
+          tr('onboarding.setup_flow_screen.ik-wil-me-verdiepen-in-de'),
+          tr('onboarding.setup_flow_screen.ik-wil-vaker-lezen'),
         ],
         onPicked: (_) {},
       ),
       _ChoiceStep(
         stepKey: 'change',
-        heading: 'Als je één ding kon veranderen...',
-        sub: 'Kies wat het meest voor je telt.',
-        options: const [
-          'Begrijpen wat ik lees',
-          'Weten waar ik moet beginnen',
-          'Elke dag lezen, als vaste gewoonte',
-          'Dieper studeren met goede hulpmiddelen',
+        heading: tr('onboarding.setup_flow_screen.als-je-een-ding-kon-veranderen'),
+        sub: tr('onboarding.setup_flow_screen.kies-wat-het-meest-voor-je'),
+        options: [
+          tr('onboarding.setup_flow_screen.begrijpen-wat-ik-lees'),
+          tr('onboarding.setup_flow_screen.weten-waar-ik-moet-beginnen'),
+          tr('onboarding.setup_flow_screen.elke-dag-lezen-als-vaste-gewoonte'),
+          tr('onboarding.setup_flow_screen.dieper-studeren-met-goede-hulpmiddelen'),
         ],
         onPicked: (i) {
           const goals = [
@@ -262,9 +263,9 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
       _ChoiceStep(
         stepKey: 'experience',
         heading: name.isEmpty
-            ? 'Hoe goed ken je de Bijbel?'
-            : 'Fijn, $name. Hoe goed ken je de Bijbel?',
-        sub: 'Zo passen we de uitleg aan op waar je staat.',
+            ? tr('onboarding.setup_flow_screen.hoe-goed-ken-je-de-bijbel')
+            : tr('onboarding.setup_flow_screen.fijn-hoe-goed-ken-je-de', {'name': name}),
+        sub: tr('onboarding.setup_flow_screen.zo-passen-we-de-uitleg-aan'),
         options: _experience.map((e) => e.$2).toList(),
         onPicked: (i) async {
           try {
@@ -332,7 +333,7 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
                                       height: 32,
                                       child: IconButton(
                                         padding: EdgeInsets.zero,
-                                        tooltip: 'Vorige',
+                                        tooltip: tr('onboarding.setup_flow_screen.vorige'),
                                         onPressed: _finishing
                                             ? null
                                             : () => _goTo(_index - 1),
@@ -373,13 +374,13 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
                     children: [
                       if (isWidgetStep) ...[
                         OnboardingCta(
-                          label: 'Misschien later',
+                          label: tr('onboarding.setup_flow_screen.misschien-later'),
                           secondary: true,
                           onPressed: _next,
                         ),
                         const SizedBox(height: 8),
                         OnboardingCta(
-                          label: 'Stel mijn widget in',
+                          label: tr('onboarding.setup_flow_screen.stel-mijn-widget-in'),
                           onPressed: () async {
                             await showWidgetSetup(context, ref);
                             if (mounted) _next();
@@ -387,7 +388,7 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
                         ),
                       ] else
                         OnboardingCta(
-                          label: 'Doorgaan',
+                          label: tr('onboarding.setup_flow_screen.doorgaan'),
                           loading: _finishing,
                           onPressed: ready && !_finishing ? _next : null,
                         ),
@@ -403,11 +404,11 @@ class _SetupFlowScreenState extends ConsumerState<SetupFlowScreen> {
   }
 }
 
-const _experience = [
-  ('beginner', 'Ik begin net'),
-  ('stories', 'Ik ken de bekende verhalen'),
-  ('regular', 'Ik lees regelmatig'),
-  ('years', 'Ik studeer al jaren'),
+final _experience = [
+  ('beginner', tr('onboarding.setup_flow_screen.ik-begin-net')),
+  ('stories', tr('onboarding.setup_flow_screen.ik-ken-de-bekende-verhalen')),
+  ('regular', tr('onboarding.setup_flow_screen.ik-lees-regelmatig')),
+  ('years', tr('onboarding.setup_flow_screen.ik-studeer-al-jaren')),
 ];
 
 class _StepScroll extends StatelessWidget {
@@ -509,14 +510,14 @@ class _NameStepState extends ConsumerState<_NameStep> {
         );
     return _StepScroll(
       children: [
-        Text('Hoe mogen we je noemen?', style: onboardingHeading()),
+        Text(tr('onboarding.setup_flow_screen.hoe-mogen-we-je-noemen'), style: onboardingHeading()),
         const SizedBox(height: 6),
-        Text('Dan maken we je plan persoonlijk.', style: onboardingSub),
+        Text(tr('onboarding.setup_flow_screen.dan-maken-we-je-plan-persoonlijk'), style: onboardingSub),
         const SizedBox(height: 26),
         const Center(child: LivingDrawing('letter', size: 128)),
         const SizedBox(height: 18),
         Text(
-          'Voornaam',
+          tr('onboarding.setup_flow_screen.voornaam'),
           style: AppTheme.meta.copyWith(
             fontWeight: FontWeight.w600,
             color: AppTheme.inkSoft,
@@ -558,13 +559,13 @@ class _TranslationStep extends ConsumerWidget {
   /// the version list loads; once it is in, anything the server does not serve
   /// this client drops out and a Dutch translation added to the server later
   /// is appended after these.
-  static const _choices = [
-    ('statenvertaling', 'Statenvertaling'),
-    ('hsv', 'Herziene Statenvertaling'),
-    ('openvertaling', 'OpenVertaling'),
-    ('nbg51', 'NBG-vertaling 1951'),
-    ('canisiusbijbel', 'Canisiusbijbel 1939'),
-    ('heilige_schrift_1917', 'De Heilige Schrift 1917'),
+  static final _choices = [
+    ('statenvertaling', tr('onboarding.setup_flow_screen.statenvertaling')),
+    ('hsv', tr('onboarding.setup_flow_screen.herziene-statenvertaling')),
+    ('openvertaling', tr('onboarding.setup_flow_screen.openvertaling')),
+    ('nbg51', tr('onboarding.setup_flow_screen.nbg-vertaling-1951')),
+    ('canisiusbijbel', tr('onboarding.setup_flow_screen.canisiusbijbel-1939')),
+    ('heilige_schrift_1917', tr('onboarding.setup_flow_screen.de-heilige-schrift-1917')),
   ];
 
   /// Answer index for "Weet ik nog niet". Answers are stored as stable keys,
@@ -594,7 +595,7 @@ class _TranslationStep extends ConsumerWidget {
           (i, _choices[i].$1, _choices[i].$2),
       for (var i = 0; i < extras.length; i++)
         (_extraBase + i, extras[i].$1, extras[i].$2),
-      (_unsure, null, 'Weet ik nog niet'),
+      (_unsure, null, tr('onboarding.setup_flow_screen.weet-ik-nog-niet')),
     ];
     final picked = ref.watch(
       setupAnswersProvider.select((a) => a['translation']),
@@ -602,9 +603,9 @@ class _TranslationStep extends ConsumerWidget {
 
     return _StepScroll(
       children: [
-        Text('Welke vertaling lees je het liefst?', style: onboardingHeading()),
+        Text(tr('onboarding.setup_flow_screen.welke-vertaling-lees-je-het-liefst'), style: onboardingHeading()),
         const SizedBox(height: 6),
-        Text('Je kunt later altijd wisselen.', style: onboardingSub),
+        Text(tr('onboarding.setup_flow_screen.je-kunt-later-altijd-wisselen'), style: onboardingSub),
         const SizedBox(height: 20),
         for (final choice in choices) ...[
           OnboardingOption(
@@ -680,10 +681,10 @@ class _ReminderStepState extends ConsumerState<_ReminderStep> {
 
     return _StepScroll(
       children: [
-        Text('Wanneer wil je lezen?', style: onboardingHeading()),
+        Text(tr('onboarding.setup_flow_screen.wanneer-wil-je-lezen'), style: onboardingHeading()),
         const SizedBox(height: 6),
         Text(
-          'We sturen je dan een korte herinnering. Je kunt dit altijd wijzigen bij Instellingen.',
+          tr('onboarding.setup_flow_screen.we-sturen-je-dan-een-korte'),
           style: onboardingSub,
         ),
         const SizedBox(height: 20),
@@ -715,7 +716,7 @@ class _ReminderStepState extends ConsumerState<_ReminderStep> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     _Wheel(
-                      label: 'Uur',
+                      label: tr('onboarding.setup_flow_screen.uur'),
                       count: 24,
                       value: _wheelMinutes ~/ 60,
                       onChanged: (h) => set(h * 60 + _wheelMinutes % 60),
@@ -724,7 +725,7 @@ class _ReminderStepState extends ConsumerState<_ReminderStep> {
                     Text(':', style: onboardingHeading()),
                     const SizedBox(width: 6),
                     _Wheel(
-                      label: 'Minuten',
+                      label: tr('onboarding.setup_flow_screen.minuten'),
                       count: 60,
                       value: _wheelMinutes % 60,
                       onChanged: (m) => set(_wheelMinutes ~/ 60 * 60 + m),
@@ -737,7 +738,7 @@ class _ReminderStepState extends ConsumerState<_ReminderStep> {
         ),
         const SizedBox(height: 12),
         OnboardingOption(
-          label: 'Ik kies later',
+          label: tr('onboarding.setup_flow_screen.ik-kies-later'),
           selected: later,
           onTap: () => ref
               .read(setupReminderProvider.notifier)
@@ -831,7 +832,7 @@ class _WidgetStep extends StatelessWidget {
         children: [
           const SizedBox(height: 24),
           Text(
-            'Elke dag een vers op je beginscherm',
+            tr('onboarding.setup_flow_screen.elke-dag-een-vers-op-je'),
             textAlign: TextAlign.center,
             style: onboardingHeading(),
           ),
@@ -839,7 +840,7 @@ class _WidgetStep extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Text(
-              'Zie de tekst van de dag zonder de app te openen. Tik erop voor de uitleg.',
+              tr('onboarding.setup_flow_screen.zie-de-tekst-van-de-dag'),
               textAlign: TextAlign.center,
               style: onboardingSub,
             ),
@@ -899,7 +900,7 @@ class _TrialStep extends ConsumerWidget {
                         border: Border.all(color: AppTheme.paper, width: 2),
                       ),
                       child: Text(
-                        'PRO',
+                        tr('onboarding.setup_flow_screen.pro'),
                         style: AppTheme.meta.copyWith(
                           fontSize: 11.5,
                           height: 1.3,
@@ -916,15 +917,15 @@ class _TrialStep extends ConsumerWidget {
           const SizedBox(height: 26),
           Text.rich(
             trial == null
-                ? const TextSpan(text: 'Je plan is klaar. Ontgrendel alles met Pro.')
+                ? TextSpan(text: tr('onboarding.setup_flow_screen.je-plan-is-klaar-ontgrendel-alles'))
                 : TextSpan(
                     children: [
-                      const TextSpan(text: 'Je plan is klaar. Ontgrendel het '),
+                      TextSpan(text: tr('onboarding.setup_flow_screen.je-plan-is-klaar-ontgrendel-het')),
                       TextSpan(
-                        text: '${trial.label} gratis',
+                        text: tr('onboarding.setup_flow_screen.gratis', {'label': trial.label}),
                         style: TextStyle(color: AppTheme.logoGreen),
                       ),
-                      const TextSpan(text: ', omdat je eerst moet zien dat het werkt.'),
+                      TextSpan(text: tr('onboarding.setup_flow_screen.omdat-je-eerst-moet-zien-dat')),
                     ],
                   ),
             textAlign: TextAlign.center,
@@ -942,24 +943,24 @@ class _TrialStep extends ConsumerWidget {
               children: [
                 _TimelineRow(
                   icon: LucideIcons.lockOpen,
-                  title: 'Vandaag',
+                  title: tr('onboarding.setup_flow_screen.vandaag'),
                   text:
-                      'Alles van Pro open: alle commentaren, de grondtekst en meer vragen aan de assistent.',
+                      tr('onboarding.setup_flow_screen.alles-van-pro-open-alle-commentaren'),
                   last: trial == null,
                 ),
                 if (trial != null) ...[
                   _TimelineRow(
                     icon: LucideIcons.bell,
-                    title: 'Dag ${trial.reminderDay}',
+                    title: tr('onboarding.setup_flow_screen.dag', {'reminderDay': trial.reminderDay}),
                     text:
-                        'We sturen je een herinnering dat je proef bijna voorbij is.',
+                        tr('onboarding.setup_flow_screen.we-sturen-je-een-herinnering-dat'),
                   ),
                   _TimelineRow(
                     icon: LucideIcons.calendarCheck,
-                    title: 'Dag ${trial.days}',
+                    title: tr('onboarding.setup_flow_screen.dag-2', {'days': trial.days}),
                     text: price == null
-                        ? 'Pro start. Zeg je daarvoor op, dan betaal je niets.'
-                        : 'Pro start voor $price per week. Zeg je daarvoor op, dan betaal je niets.',
+                        ? tr('onboarding.setup_flow_screen.pro-start-zeg-je-daarvoor-op')
+                        : tr('onboarding.setup_flow_screen.pro-start-voor-per-week-zeg', {'price': price}),
                     last: true,
                   ),
                 ],

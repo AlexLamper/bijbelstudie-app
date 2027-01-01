@@ -1,3 +1,5 @@
+import '../../../i18n/i18n.dart';
+
 /// Pro that was given and not opened yet, from `/api/v1/me` `proGift` (website
 /// `lib/proGift.ts`): a week or month from the admin screen, or the week of an
 /// invite link, which names the other person.
@@ -17,10 +19,10 @@ class ProGift {
 
   /// "1 maand Pro", "2 weken Pro".
   String get title => switch ((span, count)) {
-    ('week', 1) => '1 week Pro',
-    ('week', _) => '$count weken Pro',
-    (_, 1) => '1 maand Pro',
-    _ => '$count maanden Pro',
+    ('week', 1) => tr('premium.pro_gift.1-week-pro'),
+    ('week', _) => tr('premium.pro_gift.weken-pro', {'count': count}),
+    (_, 1) => tr('premium.pro_gift.1-maand-pro'),
+    _ => tr('premium.pro_gift.maanden-pro', {'count': count}),
   };
 
   static ProGift? fromJson(Object? json) {
@@ -61,7 +63,7 @@ class ProGiftFrom {
     final role = json['role'];
     if (role != 'inviter' && role != 'friend') return null;
     return ProGiftFrom(
-      name: json['name'] as String? ?? 'Een vriend',
+      name: json['name'] as String? ?? tr('premium.pro_gift.een-vriend'),
       image: json['image'] as String?,
       invitedMe: role == 'inviter',
       both: json['both'] == true,

@@ -1,4 +1,5 @@
 import '../../../core/data/bible_books.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Bijbel gelezen": the 66 books with the reader's progress laid over them.
 ///
@@ -34,10 +35,10 @@ class BookProgress {
 }
 
 enum BookFilter {
-  all('Alles'),
-  started('Begonnen'),
-  completed('Voltooid'),
-  notStarted('Nog niet begonnen');
+  all('profile.bible_progress.alles'),
+  started('profile.bible_progress.begonnen'),
+  completed('profile.bible_progress.voltooid'),
+  notStarted('profile.bible_progress.nog-niet-begonnen');
 
   const BookFilter(this.labelKey);
   final String labelKey;

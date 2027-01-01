@@ -38,6 +38,8 @@
 /// only lists and serves a restricted translation to a request that carries it.
 library;
 
+import '../../../i18n/i18n.dart';
+
 /// How many verses a copy or share may put out at once.
 const int maxCopyVerses = 1;
 
@@ -79,17 +81,16 @@ bool isCopyRestricted(String? versionId) {
 
 /// Said once, where a reader runs into the limit. Names what is allowed first,
 /// because that is the part they came for.
-const String copyRestrictedNotice =
-    'Deze vertaling is auteursrechtelijk beschermd. Je kunt losse verzen '
-    'kopiëren; de hele tekst overnemen mag niet.';
+final String copyRestrictedNotice =
+    tr('bible.copy_policy.deze-vertaling-is-auteursrechtelijk-beschermd-je');
 
 /// Snackbar-length version of the same sentence.
-const String copyRestrictedNoticeShort =
-    'Van deze vertaling kun je losse verzen kopiëren, niet de hele tekst.';
+final String copyRestrictedNoticeShort =
+    tr('bible.copy_policy.van-deze-vertaling-kun-je-losse');
 
 /// Why the offline download is missing on a restricted translation.
-const String copyRestrictedOfflineNotice =
-    'Deze vertaling mag niet als heel boek op je toestel worden opgeslagen.';
+final String copyRestrictedOfflineNotice =
+    tr('bible.copy_policy.deze-vertaling-mag-niet-als-heel');
 
 /// What a copy puts on the clipboard: the words, then the reference and the
 /// attribution. The attribution travels with the text - for a licensed

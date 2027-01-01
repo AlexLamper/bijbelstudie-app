@@ -27,6 +27,7 @@ import 'commentary_note_target.dart';
 import 'verse_jump_sheet.dart';
 import '../../premium/domain/personal_plan.dart';
 import '../../premium/present/pro_access_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// The Commentaar tab of the study page, locked to whatever the reader shows.
 ///
@@ -223,11 +224,11 @@ class _CommentaryPaneState extends ConsumerState<CommentaryPane> {
             loading: () => const ReaderSkeleton(),
             error: (error, _) => ReaderEmptyState(
               title: error is ContentNotLicensedException
-                  ? 'Niet beschikbaar in de app'
-                  : 'Geen commentaar gevonden',
+                  ? tr('commentary.commentary_pane.niet-beschikbaar-in-de-app')
+                  : tr('commentary.commentary_pane.geen-commentaar-gevonden'),
               description: error is ContentNotLicensedException
-                  ? 'Dit commentaar mag alleen op de website worden aangeboden.'
-                  : 'Voor dit hoofdstuk is geen commentaar beschikbaar in deze bron.',
+                  ? tr('commentary.commentary_pane.dit-commentaar-mag-alleen-op-de')
+                  : tr('commentary.commentary_pane.voor-dit-hoofdstuk-is-geen-commentaar'),
             ),
             data: (chapter) => _buildList(chapter, _entriesFor(chapter)),
           ),
@@ -581,8 +582,8 @@ class _SourceBar extends StatelessWidget {
                         ? null
                         : () => _openSheet(context, current.id),
                     semanticLabel: sources.length > 1
-                        ? 'Commentaar: ${current.name}. Kies een andere bron'
-                        : 'Commentaar: ${current.name}',
+                        ? tr('commentary.commentary_pane.commentaar-kies-een-andere-bron', {'name': current.name})
+                        : tr('commentary.commentary_pane.commentaar', {'name': current.name}),
                   ),
                 ),
               if (current != null && entry != null) const SizedBox(width: 10),
@@ -590,7 +591,7 @@ class _SourceBar extends StatelessWidget {
                 ReaderPickerButton(
                   label: _entryLabel(entry),
                   onTap: onVerseChipTap,
-                  semanticLabel: '${_entryLabel(entry)}. Ga naar een ander vers',
+                  semanticLabel: tr('commentary.commentary_pane.ga-naar-een-ander-vers', {'entry': _entryLabel(entry)}),
                 ),
             ],
           ),
@@ -601,7 +602,7 @@ class _SourceBar extends StatelessWidget {
   }
 
   static String _entryLabel(int number) =>
-      number == 0 ? 'Inleiding' : 'Vers $number';
+      number == 0 ? tr('commentary.commentary_pane.inleiding') : tr('commentary.commentary_pane.vers', {'number': number});
 
   Future<void> _openSheet(BuildContext context, String currentId) async {
     final picked = await showReaderSheet<String>(
@@ -623,7 +624,7 @@ class _SourceSheet extends StatelessWidget {
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return ReaderSheetBody(
-      title: 'Commentaar',
+      title: tr('commentary.commentary_pane.commentaar-2'),
       children: [
         for (final (index, source) in sources.indexed)
           Semantics(
@@ -717,7 +718,7 @@ class _CommentaryEntry extends StatelessWidget {
   Widget build(BuildContext context) {
     // Matthew Henry keys the chapter introduction as verse 0 - confirmed
     // against the live API. Labelling it "Vers 0" would be nonsense.
-    final label = entry.number == 0 ? 'Inleiding' : 'Vers ${entry.number}';
+    final label = entry.number == 0 ? tr('commentary.commentary_pane.inleiding') : tr('commentary.commentary_pane.vers', {'number': entry.number});
     if (entry.text.trim().isEmpty) return const SizedBox.shrink();
 
     AppTheme.dependOn(context);
@@ -811,7 +812,7 @@ class _AddNoteButton extends StatelessWidget {
               LucideIcon(LucideIcons.notebookPen, size: 15, color: AppTheme.teal),
               const SizedBox(width: 6),
               Text(
-                'Aantekening',
+                tr('commentary.commentary_pane.aantekening'),
                 style: AppTheme.pillLabel.copyWith(color: AppTheme.inkSoft),
               ),
             ],
@@ -900,11 +901,11 @@ class OriginalTextPane extends ConsumerWidget {
 
     return originalAsync.when(
       loading: () => const ReaderSkeleton(),
-      error: (_, __) => const ReaderEmptyState(
+      error: (_, __) => ReaderEmptyState(
         drawing: 'letter',
-        title: 'Geen grondtekst',
+        title: tr('commentary.commentary_pane.geen-grondtekst'),
         description:
-            'De Hebreeuwse/Griekse tekst is voor dit hoofdstuk niet beschikbaar.',
+            tr('commentary.commentary_pane.de-hebreeuwse-griekse-tekst-is-voor'),
       ),
       data: (original) => ListView(
         padding: const EdgeInsets.fromLTRB(20, 18, 20, 40),
@@ -971,7 +972,7 @@ class OriginalVerseBlock extends StatelessWidget {
           if (heading) ...[
             Semantics(
               header: true,
-              child: Text('Vers ${verse.number}', style: AppTheme.h3),
+              child: Text(tr('commentary.commentary_pane.vers', {'number': verse.number}), style: AppTheme.h3),
             ),
             const SizedBox(height: 10),
           ],
@@ -1006,7 +1007,7 @@ class _OriginalWord extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Semantics(
-      label: '${word.transliteration}, ${word.gloss}, Strong ${word.strongs}',
+      label: tr('commentary.commentary_pane.strong', {'transliteration': word.transliteration, 'gloss': word.gloss, 'strongs': word.strongs}),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -1066,21 +1067,20 @@ class _CommentaryPaywall extends ConsumerWidget {
         padding: const EdgeInsets.only(top: 8),
         child: UpgradePrompt(
           surface: 'commentary',
-          title: 'Je studiehoofdstuk voor vandaag is gebruikt',
+          title: tr('commentary.commentary_pane.je-studiehoofdstuk-voor-vandaag-is-gebruikt'),
           body: PersonalPlanCopy.reason(ProFeature.study),
-          cta: 'Verder lezen met Pro',
+          cta: tr('commentary.commentary_pane.verder-lezen-met-pro'),
         ),
       );
     }
-    return const Padding(
-      padding: EdgeInsets.only(top: 8),
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
       child: UpgradePrompt(
         surface: 'commentary',
-        title: 'Lees het volledige commentaar',
+        title: tr('commentary.commentary_pane.lees-het-volledige-commentaar'),
         body:
-            'Je leest nu het begin. Met Pro lees je elk commentaar bij elk '
-            'hoofdstuk volledig.',
-        cta: 'Verder lezen met Pro',
+            tr('commentary.commentary_pane.je-leest-nu-het-begin-met'),
+        cta: tr('commentary.commentary_pane.verder-lezen-met-pro'),
       ),
     );
   }
@@ -1104,22 +1104,20 @@ class _OriginalTextPaywall extends ConsumerWidget {
         padding: const EdgeInsets.only(top: 8),
         child: UpgradePrompt(
           surface: 'original_text',
-          title: 'Je studiehoofdstuk voor vandaag is gebruikt',
+          title: tr('commentary.commentary_pane.je-studiehoofdstuk-voor-vandaag-is-gebruikt'),
           body: PersonalPlanCopy.reason(ProFeature.study),
-          cta: 'Verder lezen met Pro',
+          cta: tr('commentary.commentary_pane.verder-lezen-met-pro'),
         ),
       );
     }
-    return const Padding(
-      padding: EdgeInsets.only(top: 8),
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
       child: UpgradePrompt(
         surface: 'original_text',
-        title: 'Bekijk de volledige grondtekst',
+        title: tr('commentary.commentary_pane.bekijk-de-volledige-grondtekst'),
         body:
-            'Je ziet nu het begin van het hoofdstuk. Met Pro open je het hele '
-            'hoofdstuk woord voor woord in de originele grondtekst, in het '
-            'Hebreeuws en Grieks, met uitspraak en betekenis.',
-        cta: 'Verder lezen met Pro',
+            tr('commentary.commentary_pane.je-ziet-nu-het-begin-van'),
+        cta: tr('commentary.commentary_pane.verder-lezen-met-pro'),
       ),
     );
   }

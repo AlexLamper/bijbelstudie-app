@@ -11,6 +11,7 @@ import '../../../core/ui/page_header.dart';
 import '../../friends/present/friends_kit.dart';
 import '../data/groups_repository.dart';
 import '../../premium/present/paywall_route.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/groepen` - the study groups the reader is in, plus the public ones.
 class GroupsScreen extends ConsumerWidget {
@@ -31,25 +32,25 @@ class GroupsScreen extends ConsumerWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text('Nieuwe groep', style: AppTheme.h2),
+              Text(tr('groups.groups_screen.nieuwe-groep'), style: AppTheme.h2),
               const SizedBox(height: 14),
               TextField(
                 controller: nameController,
                 autofocus: true,
-                decoration: const InputDecoration(labelText: 'Naam'),
+                decoration: InputDecoration(labelText: tr('groups.groups_screen.naam')),
               ),
               const SizedBox(height: 12),
               TextField(
                 controller: descriptionController,
                 maxLines: 2,
-                decoration: const InputDecoration(labelText: 'Omschrijving'),
+                decoration: InputDecoration(labelText: tr('groups.groups_screen.omschrijving')),
               ),
               const SizedBox(height: 18),
               Row(
                 children: [
                   Expanded(
                     child: AppButton(
-                      label: 'Annuleren',
+                      label: tr('groups.groups_screen.annuleren'),
                       kind: AppButtonKind.secondary,
                       onPressed: () => Navigator.of(context).pop(false),
                     ),
@@ -57,7 +58,7 @@ class GroupsScreen extends ConsumerWidget {
                   const SizedBox(width: 8),
                   Expanded(
                     child: AppButton(
-                      label: 'Aanmaken',
+                      label: tr('groups.groups_screen.aanmaken'),
                       onPressed: () => Navigator.of(context).pop(true),
                     ),
                   ),
@@ -94,11 +95,11 @@ class GroupsScreen extends ConsumerWidget {
           content: Text(
             limit && message is String && message.isNotEmpty
                 ? message
-                : 'De groep kon niet worden aangemaakt. Probeer het opnieuw.',
+                : tr('groups.groups_screen.de-groep-kon-niet-worden-aangemaakt'),
           ),
           action: limit && router != null
               ? SnackBarAction(
-                  label: 'Bekijk Pro',
+                  label: tr('groups.groups_screen.bekijk-pro'),
                   onPressed: () =>
                       openPaywallWith(router, gate: PaywallGate.groups),
                 )
@@ -119,7 +120,7 @@ class GroupsScreen extends ConsumerWidget {
         backgroundColor: AppTheme.lightTeal,
         foregroundColor: Colors.white,
         elevation: 0,
-        tooltip: 'Nieuwe groep',
+        tooltip: tr('groups.groups_screen.nieuwe-groep'),
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.all(Radius.circular(16)),
           side: BorderSide(color: AppTheme.tealEdge, width: 2),
@@ -132,8 +133,8 @@ class GroupsScreen extends ConsumerWidget {
         child: Column(
           children: [
             PageHeader(
-              title: 'Groepen',
-              subtitle: 'Lees samen en deel wat je opvalt.',
+              title: tr('groups.groups_screen.groepen'),
+              subtitle: tr('groups.groups_screen.lees-samen-en-deel-wat-je'),
               onBack: Navigator.of(context).canPop()
                   ? () => Navigator.of(context).maybePop()
                   : null,
@@ -143,10 +144,10 @@ class GroupsScreen extends ConsumerWidget {
                 loading: () => const AppLoader(),
                 error: (error, _) => AppEmptyState(
                   icon: Icons.wifi_off_outlined,
-                  title: 'Groepen niet geladen',
+                  title: tr('groups.groups_screen.groepen-niet-geladen'),
                   description: '$error',
                   action: AppButton(
-                    label: 'Opnieuw proberen',
+                    label: tr('groups.groups_screen.opnieuw-proberen'),
                     expand: false,
                     onPressed: () => ref.invalidate(groupsProvider),
                   ),
@@ -162,11 +163,10 @@ class GroupsScreen extends ConsumerWidget {
                             children: [
                               const FriendsArt('house', size: 104),
                               const SizedBox(height: 8),
-                              Text('Nog geen groepen', style: AppTheme.h3),
+                              Text(tr('groups.groups_screen.nog-geen-groepen'), style: AppTheme.h3),
                               const SizedBox(height: 4),
                               Text(
-                                'Maak een groep aan en nodig anderen uit met de '
-                                'uitnodigingscode.',
+                                tr('groups.groups_screen.maak-een-groep-aan-en-nodig'),
                                 textAlign: TextAlign.center,
                                 style: AppTheme.meta,
                               ),
@@ -187,7 +187,7 @@ class GroupsScreen extends ConsumerWidget {
                       padding: const EdgeInsets.fromLTRB(20, 16, 20, 90),
                       children: [
                         if (mine.isNotEmpty) ...[
-                          const FriendsHeading('Mijn groepen'),
+                          FriendsHeading(tr('groups.groups_screen.mijn-groepen')),
                           const SizedBox(height: 10),
                           for (final group in mine) ...[
                             _GroupCard(group: group),
@@ -196,7 +196,7 @@ class GroupsScreen extends ConsumerWidget {
                           const SizedBox(height: 12),
                         ],
                         if (others.isNotEmpty) ...[
-                          const FriendsHeading('Openbare groepen'),
+                          FriendsHeading(tr('groups.groups_screen.openbare-groepen')),
                           const SizedBox(height: 10),
                           for (final group in others) ...[
                             _GroupCard(group: group),
@@ -258,17 +258,17 @@ class _GroupCard extends ConsumerWidget {
                     ),
                     Text(
                       '${group.memberCount} '
-                      '${group.memberCount == 1 ? 'lid' : 'leden'}'
-                      '${group.isPublic ? '' : ' · besloten'}',
+                      '${group.memberCount == 1 ? tr('groups.groups_screen.lid') : tr('groups.groups_screen.leden')}'
+                      '${group.isPublic ? '' : tr('groups.groups_screen.besloten')}',
                       style: AppTheme.meta,
                     ),
                   ],
                 ),
               ),
-              if (group.isLeader) SiteBadge.teal('Leider'),
+              if (group.isLeader) SiteBadge.teal(tr('groups.groups_screen.leider')),
               if (!group.isMember)
                 Text(
-                  'Deelnemen',
+                  tr('groups.groups_screen.deelnemen'),
                   style: AppTheme.link,
                 ),
             ],
@@ -284,7 +284,7 @@ class _GroupCard extends ConsumerWidget {
                 Icon(Icons.assignment_outlined, size: 14, color: AppTheme.inkMuted),
                 const SizedBox(width: 6),
                 Expanded(
-                  child: Text('Deze week: ${group.assignment}', style: AppTheme.meta),
+                  child: Text(tr('groups.groups_screen.deze-week', {'assignment': group.assignment}), style: AppTheme.meta),
                 ),
               ],
             ),

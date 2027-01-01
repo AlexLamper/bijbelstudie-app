@@ -12,6 +12,7 @@ import '../../premium/present/promo_moments.dart';
 import '../domain/chime.dart';
 import 'level_medal.dart';
 import 'progress_tree_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// The level-up moment: a medal with the new level, one line and a way on.
 /// Marks [level] seen once it is closed.
@@ -127,19 +128,19 @@ class _CelebrationDialog extends StatelessWidget {
             ),
             const SizedBox(height: 18),
             Text(
-              'Niveau $level',
+              tr('progress_tree.level_up_celebration.niveau', {'level': level}),
               textAlign: TextAlign.center,
               style: AppTheme.displayMedium.copyWith(color: AppTheme.ink),
             ),
             const SizedBox(height: 8),
             Text(
-              'Mooi zo. Je bent weer een niveau verder.',
+              tr('progress_tree.level_up_celebration.mooi-zo-je-bent-weer-een'),
               textAlign: TextAlign.center,
               style: AppTheme.bodyMuted,
             ),
             const SizedBox(height: 22),
             SiteButton(
-              label: 'Verder',
+              label: tr('progress_tree.level_up_celebration.verder'),
               onPressed: () => Navigator.of(context).pop(),
             ),
           ],

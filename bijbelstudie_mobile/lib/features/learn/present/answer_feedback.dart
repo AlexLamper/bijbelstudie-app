@@ -10,6 +10,7 @@ import '../../feedback/present/question_report.dart';
 import 'learn_ui.dart';
 import 'streak_flame.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// How an answer lands, the same in the interactive lessons, the practice
 /// rounds, the part tests and the herhaling: a sound, a vibration, and a panel
@@ -57,15 +58,15 @@ class CheckSlot extends InheritedWidget {
   bool updateShouldNotify(CheckSlot old) => old.action != action;
 }
 
-const _praise = [
-  'Goed zo!',
-  'Helemaal goed!',
-  'Mooi!',
-  'Precies!',
-  'Sterk!',
-  'Uitstekend!',
+final _praise = [
+  tr('learn.answer_feedback.goed-zo'),
+  tr('learn.answer_feedback.helemaal-goed'),
+  tr('learn.answer_feedback.mooi'),
+  tr('learn.answer_feedback.precies'),
+  tr('learn.answer_feedback.sterk'),
+  tr('learn.answer_feedback.uitstekend'),
 ];
-const _comfort = ['Net niet', 'Nog niet goed', 'Bijna', 'Helaas'];
+final _comfort = [tr('learn.answer_feedback.net-niet'), tr('learn.answer_feedback.nog-niet-goed'), tr('learn.answer_feedback.bijna'), tr('learn.answer_feedback.helaas')];
 
 /// The verdict, full width at the bottom of the screen, with "Doorgaan" in it.
 class AnswerPanel extends StatelessWidget {
@@ -177,7 +178,7 @@ class AnswerPanel extends StatelessWidget {
                   if (!correct && rightAnswer != null) ...[
                     const SizedBox(height: 10),
                     Text(
-                      'Goede antwoord',
+                      tr('learn.answer_feedback.goede-antwoord'),
                       style: AppTheme.small.copyWith(
                         fontWeight: FontWeight.w700,
                       ),
@@ -345,7 +346,7 @@ class _Combo extends StatelessWidget {
             const StreakFlame(size: 19),
             const SizedBox(width: 4),
             Text(
-              '$count op rij',
+              tr('learn.answer_feedback.op-rij', {'count': count}),
               style: AppTheme.body.copyWith(
                 fontSize: 14,
                 fontWeight: FontWeight.w700,

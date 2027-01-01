@@ -14,6 +14,7 @@ import 'friend_tap_target.dart';
 import 'friends_error_card.dart';
 import 'friends_people_tab.dart' show PeopleListSkeleton;
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Mensen die je misschien kent" - `GET /friends/suggestions`, under the
 /// kring in the Vrienden tab.
@@ -35,13 +36,13 @@ class FriendSuggestionsSection extends ConsumerWidget {
   /// A quiet line under the people, inside the same card.
   final Widget? footer;
 
-  static const _title = 'Mensen die je misschien kent';
+  static final _title = tr('friends.friend_suggestions_section.mensen-die-je-misschien-kent');
 
   /// Loading, error and empty are cards of their own, with the title above.
   Widget _stateBox(Widget child) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      const FriendsHeading(_title),
+      FriendsHeading(_title),
       const SizedBox(height: 10),
       child,
       ?footer,
@@ -79,15 +80,14 @@ class FriendSuggestionsSection extends ConsumerWidget {
             const FriendsArt('runner', size: 104),
             const SizedBox(height: 6),
             Text(
-              'Nog geen suggesties. Die komen er zodra je vrienden hebt of je contacten '
-              'verbindt.',
+              tr('friends.friend_suggestions_section.nog-geen-suggesties-die-komen-er'),
               textAlign: TextAlign.center,
               style: AppTheme.meta,
             ),
             if (onDiscover != null) ...[
               const SizedBox(height: 14),
               AppButton(
-                label: 'Ontdek mensen',
+                label: tr('friends.friend_suggestions_section.ontdek-mensen'),
                 kind: AppButtonKind.secondary,
                 leadingWidget: LucideIcon(LucideIcons.search, size: 18, color: AppTheme.ink),
                 onPressed: onDiscover,
@@ -123,7 +123,7 @@ class FriendSuggestionsSection extends ConsumerWidget {
                       foregroundColor: AppTheme.tealStrong,
                       textStyle: AppTheme.buttonLabel.copyWith(fontSize: 13.5),
                     ),
-                    child: const Text('Alles'),
+                    child: Text(tr('friends.friend_suggestions_section.alles')),
                   )
                 else
                   const SizedBox(height: 44),
@@ -138,14 +138,14 @@ class FriendSuggestionsSection extends ConsumerWidget {
                 children: [
                   Expanded(
                     child: Text(
-                      'Je bent helemaal bij.',
+                      tr('friends.friend_suggestions_section.je-bent-helemaal-bij'),
                       style: AppTheme.body,
                     ),
                   ),
                   TextButton(
                     onPressed: () =>
                         ref.read(dismissedSuggestionsProvider.notifier).reset(),
-                    child: const Text('Herstel'),
+                    child: Text(tr('friends.friend_suggestions_section.herstel')),
                   ),
                 ],
               ),
@@ -236,7 +236,7 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
     AppTheme.dependOn(context);
     final scheme = Theme.of(context).colorScheme;
     final person = widget.person;
-    final name = person.name.trim().isEmpty ? 'Een lezer' : person.name.trim();
+    final name = person.name.trim().isEmpty ? tr('friends.friend_suggestions_section.een-lezer') : person.name.trim();
     // Shorter than on a row: this column is narrow.
     final why = person.suggestionLabel
         ?.replaceFirst('gezamenlijke vrienden', 'vrienden samen')
@@ -264,7 +264,7 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
                 right: -9,
                 child: Semantics(
                   button: true,
-                  label: 'Verberg $name',
+                  label: tr('friends.friend_suggestions_section.verberg', {'name': name}),
                   excludeSemantics: true,
                   child: GestureDetector(
                     behavior: HitTestBehavior.opaque,
@@ -304,10 +304,10 @@ class _FriendSuggestionCardState extends ConsumerState<FriendSuggestionCard> {
           const Spacer(),
           FriendsSmallButton(
             label: _sent
-                ? 'Verstuurd'
+                ? tr('friends.friend_suggestions_section.verstuurd')
                 : _busy
-                ? 'Versturen...'
-                : 'Toevoegen',
+                ? tr('friends.friend_suggestions_section.versturen')
+                : tr('friends.friend_suggestions_section.toevoegen'),
             icon: _sent
                 ? LucideIcons.check
                 : _busy
@@ -384,7 +384,7 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    person.name.trim().isEmpty ? 'Een lezer' : person.name,
+                    person.name.trim().isEmpty ? tr('friends.friend_suggestions_section.een-lezer') : person.name,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: friendNameStyle,
@@ -401,12 +401,12 @@ class _FriendSuggestionRowState extends ConsumerState<FriendSuggestionRow> {
             ),
             const SizedBox(width: 8),
             if (_sent)
-              Text('Verzoek verstuurd', style: AppTheme.meta)
+              Text(tr('friends.friend_suggestions_section.verzoek-verstuurd'), style: AppTheme.meta)
             else
               // "Toevoegen", not "Uitnodigen": this person already uses the
               // app, and "Uitnodigen" is what the contacts without it get.
               FriendsSmallButton(
-                label: _busy ? 'Versturen...' : 'Toevoegen',
+                label: _busy ? tr('friends.friend_suggestions_section.versturen') : tr('friends.friend_suggestions_section.toevoegen'),
                 icon: _busy ? null : LucideIcons.plus,
                 onPressed: _busy ? null : _invite,
               ),

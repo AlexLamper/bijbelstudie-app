@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/api/api_client.dart';
 import '../../auth/present/auth_controller.dart';
 import 'profile_model.dart';
+import '../../../i18n/i18n.dart';
 
 final profileRepositoryProvider = Provider((ref) {
   return ProfileRepository(ref.watch(apiClientProvider));
@@ -21,7 +22,7 @@ class ProfileRepository {
       final data = response.data as Map<String, dynamic>;
       return ProfileModel.fromJson(data);
     } on DioException catch (e) {
-      throw Exception('Fout bij ophalen profiel: ${e.message}');
+      throw Exception(tr('profile.profile_repository.fout-bij-ophalen-profiel', {'message': e.message}));
     }
   }
 
@@ -69,7 +70,7 @@ class ProfileRepository {
       );
       return ProfileModel.fromJson(response.data as Map<String, dynamic>);
     } on DioException catch (e) {
-      throw AvatarException(_avatarMessage(e, 'Foto uploaden mislukt. Probeer het opnieuw.'));
+      throw AvatarException(_avatarMessage(e, tr('profile.profile_repository.foto-uploaden-mislukt-probeer-het-opnieuw')));
     }
   }
 
@@ -80,18 +81,18 @@ class ProfileRepository {
       final response = await _apiClient.dio.delete('/me/avatar');
       return ProfileModel.fromJson(response.data as Map<String, dynamic>);
     } on DioException catch (e) {
-      throw AvatarException(_avatarMessage(e, 'Foto verwijderen mislukt. Probeer het opnieuw.'));
+      throw AvatarException(_avatarMessage(e, tr('profile.profile_repository.foto-verwijderen-mislukt-probeer-het-opnieuw')));
     }
   }
 
   String _avatarMessage(DioException e, String fallback) {
     switch (e.response?.statusCode) {
       case 413:
-        return 'Deze foto is te groot (maximaal 2 MB).';
+        return tr('profile.profile_repository.deze-foto-is-te-groot-maximaal');
       case 400:
       case 415:
       case 422:
-        return 'Dit bestandstype wordt niet ondersteund. Kies een JPEG-, PNG- of WebP-foto.';
+        return tr('profile.profile_repository.dit-bestandstype-wordt-niet-ondersteund-kies');
     }
     return fallback;
   }

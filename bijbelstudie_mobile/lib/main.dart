@@ -185,7 +185,7 @@ class BijbelStudieApp extends ConsumerWidget {
     // `routerConfig`, so the current location survives.
     return MaterialApp.router(
       key: ValueKey(brightness),
-      title: 'BijbelStudie',
+      title: tr('main.bijbelstudie'),
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,

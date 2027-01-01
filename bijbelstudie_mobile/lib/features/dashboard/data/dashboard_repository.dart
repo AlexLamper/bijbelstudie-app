@@ -8,6 +8,7 @@ import '../../progress_tree/present/progress_tree_providers.dart';
 import '../present/dashboard_providers.dart';
 import 'daily_verse_store.dart';
 import 'dashboard_models.dart';
+import '../../../i18n/i18n.dart';
 
 final dashboardRepositoryProvider = Provider((ref) {
   return DashboardRepository(
@@ -57,7 +58,7 @@ class DashboardRepository {
       );
       return DashboardData.fromJson(response.data as Map<String, dynamic>);
     } on DioException catch (e) {
-      throw Exception('Fout bij ophalen dashboard: ${e.message}');
+      throw Exception(tr('dashboard.dashboard_repository.fout-bij-ophalen-dashboard', {'message': e.message}));
     }
   }
 

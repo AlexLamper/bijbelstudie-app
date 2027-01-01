@@ -13,6 +13,7 @@ import 'friend_post_card.dart';
 import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_tap_target.dart';
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// One person in the kring: name, their streak, and the plan day they are on -
 /// the three things that make reading together feel like company rather than a
@@ -34,12 +35,12 @@ class _FriendRowState extends ConsumerState<FriendRow> {
   bool _busy = false;
 
   Future<void> _remove() async {
-    final name = widget.friend.name.isEmpty ? 'deze vriend' : widget.friend.name;
+    final name = widget.friend.name.isEmpty ? tr('friends.friend_rows.deze-vriend') : widget.friend.name;
     final confirmed = await askFriendsConfirm(
       context,
-      title: 'Uit je kring halen?',
-      body: '$name ziet jouw berichten dan niet meer, en jij die van hen niet.',
-      action: 'Verwijderen',
+      title: tr('friends.friend_rows.uit-je-kring-halen'),
+      body: tr('friends.friend_rows.ziet-jouw-berichten-dan-niet-meer', {'name': name}),
+      action: tr('friends.friend_rows.verwijderen'),
     );
     if (!confirmed || !mounted) return;
 
@@ -52,7 +53,7 @@ class _FriendRowState extends ConsumerState<FriendRow> {
       ref.invalidate(friendsFeedProvider);
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Dat lukte niet. Probeer het zo nog eens.')),
+        SnackBar(content: Text(tr('friends.friend_rows.dat-lukte-niet-probeer-het-zo'))),
       );
     }
   }
@@ -93,7 +94,7 @@ class _FriendRowState extends ConsumerState<FriendRow> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          friend.name.isEmpty ? 'Een vriend' : friend.name,
+                          friend.name.isEmpty ? tr('friends.friend_rows.een-vriend') : friend.name,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: AppTheme.bodyStrong.copyWith(
@@ -106,7 +107,7 @@ class _FriendRowState extends ConsumerState<FriendRow> {
                           children: [
                             Flexible(
                               child: Text(
-                                'Leest mee',
+                                tr('friends.friend_rows.leest-mee'),
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
                                 style: AppTheme.caption.copyWith(fontSize: 12.5),
@@ -137,19 +138,19 @@ class _FriendRowState extends ConsumerState<FriendRow> {
           PopupMenuButton<String>(
             enabled: !_busy,
             icon: Icon(Icons.more_horiz, size: 20, color: AppTheme.inkMuted),
-            tooltip: 'Meer',
+            tooltip: tr('friends.friend_rows.meer'),
             onSelected: (value) {
               if (value == 'remove') _remove();
               if (value == 'block') _block();
             },
-            itemBuilder: (context) => const [
+            itemBuilder: (context) => [
               PopupMenuItem(
                 value: 'remove',
                 child: ListTile(
                   dense: true,
                   contentPadding: EdgeInsets.zero,
-                  leading: Icon(Icons.person_remove_outlined, size: 20),
-                  title: Text('Uit je kring halen'),
+                  leading: const Icon(Icons.person_remove_outlined, size: 20),
+                  title: Text(tr('friends.friend_rows.uit-je-kring-halen-2')),
                 ),
               ),
               PopupMenuItem(
@@ -157,8 +158,8 @@ class _FriendRowState extends ConsumerState<FriendRow> {
                 child: ListTile(
                   dense: true,
                   contentPadding: EdgeInsets.zero,
-                  leading: Icon(Icons.block_outlined, size: 20),
-                  title: Text('Blokkeren'),
+                  leading: const Icon(Icons.block_outlined, size: 20),
+                  title: Text(tr('friends.friend_rows.blokkeren')),
                 ),
               ),
             ],
@@ -187,13 +188,12 @@ class _BlockedUserRowState extends ConsumerState<BlockedUserRow> {
   bool _busy = false;
 
   Future<void> _unblock() async {
-    final who = widget.user.name.trim().isEmpty ? 'Deze persoon' : widget.user.name.trim();
+    final who = widget.user.name.trim().isEmpty ? tr('friends.friend_rows.deze-persoon') : widget.user.name.trim();
     final confirmed = await askFriendsConfirm(
       context,
-      title: 'Blokkering opheffen?',
-      body: '$who kan je daarna weer vinden en een verzoek sturen. Jullie worden '
-          'niet automatisch weer vrienden: dat vraagt een nieuw verzoek.',
-      action: 'Opheffen',
+      title: tr('friends.friend_rows.blokkering-opheffen'),
+      body: tr('friends.friend_rows.kan-je-daarna-weer-vinden-en', {'who': who}),
+      action: tr('friends.friend_rows.opheffen'),
       danger: false,
     );
     if (!confirmed || !mounted) return;
@@ -219,14 +219,14 @@ class _BlockedUserRowState extends ConsumerState<BlockedUserRow> {
           const SizedBox(width: 12),
           Expanded(
             child: Text(
-              user.name.isEmpty ? 'Iemand' : user.name,
+              user.name.isEmpty ? tr('friends.friend_rows.iemand') : user.name,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: friendNameStyle,
             ),
           ),
           const SizedBox(width: 8),
-          FriendsSmallButton(label: 'Opheffen', onPressed: _busy ? null : _unblock),
+          FriendsSmallButton(label: tr('friends.friend_rows.opheffen'), onPressed: _busy ? null : _unblock),
         ],
       ),
     );
@@ -267,7 +267,7 @@ class _FriendRequestRowState extends ConsumerState<FriendRequestRow> {
       }
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Dat lukte niet. Probeer het zo nog eens.')),
+        SnackBar(content: Text(tr('friends.friend_rows.dat-lukte-niet-probeer-het-zo'))),
       );
     }
   }
@@ -290,13 +290,13 @@ class _FriendRequestRowState extends ConsumerState<FriendRequestRow> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  user.name.isEmpty ? 'Iemand' : user.name,
+                  user.name.isEmpty ? tr('friends.friend_rows.iemand') : user.name,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: friendNameStyle,
                 ),
                 Text(
-                  widget.incoming ? 'Wil vrienden worden' : 'Verzoek verstuurd',
+                  widget.incoming ? tr('friends.friend_rows.wil-vrienden-worden') : tr('friends.friend_rows.verzoek-verstuurd'),
                   style: AppTheme.meta,
                 ),
               ],
@@ -314,7 +314,7 @@ class _FriendRequestRowState extends ConsumerState<FriendRequestRow> {
             Expanded(child: person),
             const SizedBox(width: 8),
             FriendsSmallButton(
-              label: 'Intrekken',
+              label: tr('friends.friend_rows.intrekken'),
               onPressed: _busy ? null : () => _act('cancel'),
             ),
           ],
@@ -332,7 +332,7 @@ class _FriendRequestRowState extends ConsumerState<FriendRequestRow> {
             children: [
               Expanded(
                 child: AppButton(
-                  label: 'Accepteren',
+                  label: tr('friends.friend_rows.accepteren'),
                   size: AppButtonSize.small,
                   onPressed: _busy ? null : () => _act('accept'),
                 ),
@@ -340,7 +340,7 @@ class _FriendRequestRowState extends ConsumerState<FriendRequestRow> {
               const SizedBox(width: 8),
               Expanded(
                 child: AppButton(
-                  label: 'Weigeren',
+                  label: tr('friends.friend_rows.weigeren'),
                   kind: AppButtonKind.secondary,
                   size: AppButtonSize.small,
                   onPressed: _busy ? null : () => _act('decline'),

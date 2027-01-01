@@ -6,6 +6,7 @@ import '../../../core/ui/app_widgets.dart';
 import '../../settings/data/reading_settings.dart';
 import 'commentary_format.dart';
 import '../../../core/ui/haptics.dart';
+import '../../../i18n/i18n.dart';
 
 /// Paints one commentary entry.
 ///
@@ -106,7 +107,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
         widget.selectable || widget.onQuote == null
             ? rendered
             : Semantics(
-                onLongPressHint: 'Aantekening maken',
+                onLongPressHint: tr('commentary.commentary_body.aantekening-maken'),
                 child: GestureDetector(
                   behavior: HitTestBehavior.opaque,
                   onLongPress: () => _quote(block),
@@ -145,7 +146,7 @@ class _CommentaryBodyState extends State<CommentaryBody> {
       buttonItems: [
         ...state.contextMenuButtonItems,
         ContextMenuButtonItem(
-          label: 'Aantekening maken',
+          label: tr('commentary.commentary_body.aantekening-maken'),
           onPressed: () {
             final selection = _selection;
             state.hideToolbar();

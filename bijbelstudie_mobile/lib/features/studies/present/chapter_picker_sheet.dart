@@ -10,6 +10,7 @@ import '../../dashboard/present/dashboard_providers.dart';
 import '../../study/domain/chapter_study_models.dart';
 import '../data/study_models.dart';
 import 'studies_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// Canonical Dutch book name -> chapters studied, from the completed lessons
 /// the app already loads ([serverStudyLessonsProvider]) and the catalogue.
@@ -85,18 +86,18 @@ class _ChapterPickerState extends ConsumerState<_ChapterPicker> {
                       size: 21,
                       color: AppTheme.inkMuted,
                     ),
-                    tooltip: 'Alle boeken',
+                    tooltip: tr('studies.chapter_picker_sheet.alle-boeken'),
                   ),
                 Expanded(
-                  child: Text(book ?? 'Kies een hoofdstuk', style: AppTheme.displayTitle),
+                  child: Text(book ?? tr('studies.chapter_picker_sheet.kies-een-hoofdstuk'), style: AppTheme.displayTitle),
                 ),
               ],
             ),
             const SizedBox(height: 4),
             Text(
               book == null
-                  ? 'Kies eerst een bijbelboek.'
-                  : 'Bestudeer één hoofdstuk, zonder een hele studie te starten.',
+                  ? tr('studies.chapter_picker_sheet.kies-eerst-een-bijbelboek')
+                  : tr('studies.chapter_picker_sheet.bestudeer-een-hoofdstuk-zonder-een-hele'),
               style: AppTheme.bodyMuted,
             ),
             const SizedBox(height: 14),
@@ -160,8 +161,8 @@ class _BookList extends StatelessWidget {
 
     return ListView(
       children: [
-        section('Oude Testament', BibleBooks.oldTestament),
-        section('Nieuwe Testament', BibleBooks.newTestament),
+        section(tr('studies.chapter_picker_sheet.oude-testament'), BibleBooks.oldTestament),
+        section(tr('studies.chapter_picker_sheet.nieuwe-testament'), BibleBooks.newTestament),
       ],
     );
   }
@@ -193,7 +194,7 @@ class _ChapterGrid extends StatelessWidget {
               final chapter = index + 1;
               final isStudied = studied.contains(chapter);
               final isRead = read.contains(chapter);
-              final state = isStudied ? ', bestudeerd' : isRead ? ', gelezen' : '';
+              final state = isStudied ? tr('studies.chapter_picker_sheet.bestudeerd') : isRead ? tr('studies.chapter_picker_sheet.gelezen') : '';
               return Semantics(
                 button: true,
                 label: '$book $chapter$state',
@@ -235,9 +236,9 @@ class _ChapterGrid extends StatelessWidget {
         const SizedBox(height: 10),
         Row(
           children: [
-            _Legend(filled: false, label: 'Gelezen'),
+            _Legend(filled: false, label: tr('studies.chapter_picker_sheet.gelezen-2')),
             const SizedBox(width: 16),
-            _Legend(filled: true, label: 'Bestudeerd'),
+            _Legend(filled: true, label: tr('studies.chapter_picker_sheet.bestudeerd-2')),
           ],
         ),
       ],

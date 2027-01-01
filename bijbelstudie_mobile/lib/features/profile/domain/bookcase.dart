@@ -2,6 +2,7 @@ import '../../../core/data/bible_books.dart';
 import '../../dashboard/domain/bible_milestones.dart';
 import 'bible_progress.dart';
 import 'profile_stats.dart';
+import '../../../i18n/i18n.dart';
 
 /// The pure side of the "Je Bijbel" page: short titles, the shelf
 /// summary, the books underway and the milestone steps. Everything here is built
@@ -33,13 +34,13 @@ const Map<String, String> spineLabels = {
 
 /// The name on a brass plaque under each of the six book groups, in the order
 /// of `BibleBookGroup.all`. Shorter than the group labels so it fits the board.
-const List<String> shelfPlaques = [
-  'De Wet',
-  'Geschiedenis',
-  'Poëzie',
-  'Profeten',
-  'Evangeliën',
-  'Brieven',
+final List<String> shelfPlaques = [
+  tr('profile.bookcase.de-wet'),
+  tr('profile.bookcase.geschiedenis'),
+  tr('profile.bookcase.poezie'),
+  tr('profile.bookcase.profeten'),
+  tr('profile.bookcase.evangelien'),
+  tr('profile.bookcase.brieven'),
 ];
 
 /// A whole number with the Dutch thousands separator: 1189 -> "1.189".
@@ -53,17 +54,17 @@ String formatShelfCount(int n) {
   return out.toString();
 }
 
-String _books(int n) => n == 1 ? 'boek' : 'boeken';
+String _books(int n) => n == 1 ? tr('profile.bookcase.boek') : tr('profile.bookcase.boeken');
 
 /// "5 boeken uit, 4 aan het lezen" under the page title.
 String shelfSummary(BibleProgress p) {
   final done = p.booksCompleted;
   final reading = p.booksStarted - p.booksCompleted;
-  if (done == 0 && reading == 0) return 'Nog geen hoofdstuk gelezen';
-  if (done >= p.booksTotal) return 'Alle ${p.booksTotal} boeken uit';
-  if (done == 0) return '$reading ${_books(reading)} aan het lezen';
+  if (done == 0 && reading == 0) return tr('profile.bookcase.nog-geen-hoofdstuk-gelezen');
+  if (done >= p.booksTotal) return tr('profile.bookcase.alle-boeken-uit', {'booksTotal': p.booksTotal});
+  if (done == 0) return tr('profile.bookcase.aan-het-lezen', {'reading': reading, 'reading2': _books(reading)});
   if (reading == 0) return '$done ${_books(done)} uit';
-  return '$done ${_books(done)} uit, $reading aan het lezen';
+  return tr('profile.bookcase.uit-aan-het-lezen', {'done': done, 'done2': _books(done), 'reading': reading});
 }
 
 /// The first chapter of [book] not yet read, or 1 once the book is finished.
@@ -97,8 +98,8 @@ List<String> newlyFinishedBooks({required Set<String>? before, required BiblePro
 String joinBookNames(List<String> names) {
   if (names.isEmpty) return '';
   if (names.length == 1) return names.first;
-  if (names.length > 3) return '${names.length} boeken';
-  return '${names.sublist(0, names.length - 1).join(', ')} en ${names.last}';
+  if (names.length > 3) return tr('profile.bookcase.boeken-2', {'names': names.length});
+  return tr('profile.bookcase.en', {'names': names.sublist(0, names.length - 1).join(', '), 'names2': names.last});
 }
 
 /// What a rung of "De ladder op" measures.
@@ -147,9 +148,9 @@ List<LadderStep> ladderSteps({
       LadderStep(
         track: LadderTrack.bible,
         title: milestone == BibleMilestone.whole
-            ? 'De hele Bijbel'
-            : '${_capitalised(milestone.target)} van de Bijbel',
-        subtitle: 'Nog ${formatShelfCount(left)} ${left == 1 ? 'hoofdstuk' : 'hoofdstukken'}',
+            ? tr('profile.bookcase.de-hele-bijbel')
+            : tr('profile.bookcase.van-de-bijbel', {'target': _capitalised(milestone.target)}),
+        subtitle: tr('profile.bookcase.nog', {'left': formatShelfCount(left), 'hoofdstukken': left == 1 ? tr('profile.bookcase.hoofdstuk') : tr('profile.bookcase.hoofdstukken')}),
         value: chaptersRead,
         target: need,
       ),
@@ -169,7 +170,7 @@ List<LadderStep> ladderSteps({
       LadderStep(
         track: LadderTrack.books,
         title: books.label,
-        subtitle: '${books.target} boeken geopend, nu $booksStarted',
+        subtitle: tr('profile.bookcase.boeken-geopend-nu', {'target': books.target, 'booksStarted': booksStarted}),
         value: booksStarted,
         target: books.target,
       ),
@@ -182,7 +183,7 @@ List<LadderStep> ladderSteps({
       LadderStep(
         track: LadderTrack.streak,
         title: days.label,
-        subtitle: '${days.target} dagen op rij, nu $streak',
+        subtitle: tr('profile.bookcase.dagen-op-rij-nu', {'target': days.target, 'streak': streak}),
         value: streak,
         target: days.target,
       ),

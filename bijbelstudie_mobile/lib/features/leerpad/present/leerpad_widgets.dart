@@ -17,6 +17,7 @@ import '../data/insights.dart';
 import '../domain/leerpad_models.dart';
 import 'leerpad_reader_panel.dart';
 import 'lesson_insights.dart';
+import '../../../i18n/i18n.dart';
 
 /// The icon names the lesson content may use, as Lucide paths: the same faces
 /// the website gives them (components/leerpad/ui.tsx).
@@ -302,7 +303,7 @@ class _PassageTextState extends ConsumerState<PassageText> {
           text: text.substring(place.start, place.end),
           recognizer: tap,
           semanticsLabel:
-              '${text.substring(place.start, place.end)}, grondtekst',
+              tr('leerpad.leerpad_widgets.grondtekst', {'end': text.substring(place.start, place.end)}),
           style: TextStyle(
             decoration: TextDecoration.underline,
             decorationStyle: TextDecorationStyle.dotted,
@@ -338,7 +339,7 @@ class _PassageTextState extends ConsumerState<PassageText> {
       return Row(
         children: [
           Expanded(
-            child: Text('De tekst laadt niet.', style: AppTheme.bodyMuted),
+            child: Text(tr('leerpad.leerpad_widgets.de-tekst-laadt-niet'), style: AppTheme.bodyMuted),
           ),
           TextButton(
             onPressed: () {
@@ -346,7 +347,7 @@ class _PassageTextState extends ConsumerState<PassageText> {
                 ref.invalidate(chapterContentProvider(key));
               }
             },
-            child: const Text('Opnieuw'),
+            child: Text(tr('leerpad.leerpad_widgets.opnieuw')),
           ),
         ],
       );
@@ -369,7 +370,7 @@ class _PassageTextState extends ConsumerState<PassageText> {
     ];
     if (verses.isEmpty) {
       return Text(
-        'Deze verzen staan niet in deze vertaling.',
+        tr('leerpad.leerpad_widgets.deze-verzen-staan-niet-in-deze'),
         style: AppTheme.bodyMuted,
       );
     }
@@ -530,8 +531,7 @@ class PassageCard extends ConsumerWidget {
         if (label != passage.label) ...[
           const SizedBox(height: 8),
           Text(
-            'In de les: ${passage.label}. Deze vertaling telt de verzen '
-            'anders.',
+            tr('leerpad.leerpad_widgets.in-de-les-deze-vertaling-telt', {'label': passage.label}),
             style: LesText.small,
           ),
         ],
@@ -613,7 +613,7 @@ class PassageChip extends ConsumerWidget {
     return _SmallButton(
       icon: LucideIcons.bookOpen,
       iconSize: 16,
-      label: 'Lees ${_labelFor(ref, passage)}',
+      label: tr('leerpad.leerpad_widgets.lees', {'passage': _labelFor(ref, passage)}),
       onTap: () => showPassageSheet(context, passage),
     );
   }
@@ -643,12 +643,12 @@ void showPassageSheet(BuildContext context, LeerpadPassage passage) {
                 ),
                 const SizedBox(height: 14),
                 LearnButton(
-                  label: 'Sluiten',
+                  label: tr('leerpad.leerpad_widgets.sluiten'),
                   onPressed: () => Navigator.of(sheetContext).pop(),
                 ),
                 const SizedBox(height: 2),
                 LearnButton(
-                  label: 'Open in de Bijbel',
+                  label: tr('leerpad.leerpad_widgets.open-in-de-bijbel'),
                   kind: LearnBtnKind.text,
                   onPressed: () {
                     final start = passage
@@ -731,7 +731,7 @@ class PlacePhoto extends ConsumerWidget {
         ),
         const SizedBox(height: 5),
         Text(
-          '${image.placeName} · foto: ${image.credit} (${image.license})',
+          tr('leerpad.leerpad_widgets.foto', {'placeName': image.placeName, 'credit': image.credit, 'license': image.license}),
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: LesText.small.copyWith(fontSize: 11),

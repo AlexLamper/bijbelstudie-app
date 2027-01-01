@@ -10,6 +10,7 @@ import 'apple_sign_in_button.dart' show isAppleSignInAvailable;
 import 'auth_ui.dart';
 import 'google_logo_icon.dart';
 import 'google_sign_in_button.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Of" Apple or Google, under both e-mail forms. The server
 /// finds or creates the account, so logging in and registering are one call.
@@ -41,7 +42,7 @@ class AuthProviders extends ConsumerWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12),
               child: Text(
-                'OF',
+                tr('auth.widgets.auth_providers.of'),
                 style: AppTheme.eyebrow.copyWith(color: AppTheme.inkMuted),
               ),
             ),
@@ -51,7 +52,7 @@ class AuthProviders extends ConsumerWidget {
         const SizedBox(height: 12),
         // Under each other at full width, in the order of the welcome screen.
         if (showApple)
-          AppleButton(label: 'Doorgaan met Apple', onPressed: onApple),
+          AppleButton(label: tr('auth.widgets.auth_providers.doorgaan-met-apple'), onPressed: onApple),
         if (showGoogle && showApple) const SizedBox(height: 12),
         if (showGoogle)
           // The web build has to use Google's own button.
@@ -63,7 +64,7 @@ class AuthProviders extends ConsumerWidget {
             )
           else
             AppButton(
-              label: 'Doorgaan met Google',
+              label: tr('auth.widgets.auth_providers.doorgaan-met-google'),
               kind: AppButtonKind.secondary,
               size: AppButtonSize.large,
               leadingWidget: const GoogleLogoIcon(size: 19),

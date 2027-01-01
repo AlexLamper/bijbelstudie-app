@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/lucide_icon.dart';
 import 'music_widgets.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Muziek gestopt - Ongedaan maken", for the four seconds after a stop.
 ///
@@ -61,7 +62,7 @@ class MusicStoppedToast extends StatelessWidget {
                     const SizedBox(width: 10),
                     Expanded(
                       child: Text(
-                        'Muziek gestopt',
+                        tr('music.music_stopped_toast.muziek-gestopt'),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: text,
@@ -75,7 +76,7 @@ class MusicStoppedToast extends StatelessWidget {
                         child: Padding(
                           padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 4),
                           child: Text(
-                            'Ongedaan maken',
+                            tr('music.music_stopped_toast.ongedaan-maken'),
                             style: text.copyWith(
                               fontWeight: FontWeight.w700,
                               color: AppTheme.tealStrong,

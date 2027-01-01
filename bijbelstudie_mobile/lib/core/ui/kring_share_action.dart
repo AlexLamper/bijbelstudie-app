@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../features/friends/data/friend_models.dart';
 import '../../features/friends/data/friends_repository.dart';
 import '../theme/app_theme.dart';
+import '../../i18n/i18n.dart';
 
 // Sharing *into* the vriendenkring, by hand.
 //
@@ -90,27 +91,25 @@ Future<_EmptyKringChoice?> _askEmptyKring(BuildContext context) {
   return showDialog<_EmptyKringChoice>(
     context: context,
     builder: (dialogContext) => AlertDialog(
-      title: const Text('Je kring is nog leeg'),
-      content: const Text(
-        'Je hebt nog geen vrienden in je kring, dus dit bericht leest nu niemand. '
-        'Nodig eerst iemand uit, of plaats het toch: dan staat het er zodra je '
-        'eerste vriend erbij komt.',
+      title: Text(tr('core.ui.kring_share_action.je-kring-is-nog-leeg')),
+      content: Text(
+        tr('core.ui.kring_share_action.je-hebt-nog-geen-vrienden-in'),
       ),
       actions: [
         TextButton(
           onPressed: () => Navigator.of(dialogContext).pop(),
-          child: const Text('Annuleren'),
+          child: Text(tr('core.ui.kring_share_action.annuleren')),
         ),
         TextButton(
           onPressed: () =>
               Navigator.of(dialogContext).pop(_EmptyKringChoice.shareAnyway),
-          child: const Text('Toch plaatsen'),
+          child: Text(tr('core.ui.kring_share_action.toch-plaatsen')),
         ),
         TextButton(
           onPressed: () =>
               Navigator.of(dialogContext).pop(_EmptyKringChoice.invite),
           style: TextButton.styleFrom(foregroundColor: AppTheme.teal),
-          child: const Text('Vrienden uitnodigen'),
+          child: Text(tr('core.ui.kring_share_action.vrienden-uitnodigen')),
         ),
       ],
     ),

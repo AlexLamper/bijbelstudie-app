@@ -258,7 +258,7 @@ class RenderedVariant {
 }
 
 /// Action ids on the capped (engagement) notifications.
-const String kActionLater = 'LATER';
+final String kActionLater = tr('core.notifications.notification_service.later');
 const String kActionOpen = 'OPEN';
 
 /// The one id a "Later vandaag" re-post lives on. Outside every type's range,
@@ -436,8 +436,8 @@ Future<void> snoozeFromResponse(
     tzdata.initializeTimeZones();
     await plugin.zonedSchedule(
       kSnoozeNotificationId,
-      payload.title ?? 'Even tijd voor het Woord',
-      payload.body ?? 'Een paar minuten is genoeg.',
+      payload.title ?? tr('core.notifications.notification_service.even-tijd-voor-het-woord'),
+      payload.body ?? tr('core.notifications.notification_service.een-paar-minuten-is-genoeg'),
       tz.TZDateTime.from(fire, tz.UTC),
       NotificationService.detailsFor(type, withActions: false),
       androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
@@ -555,10 +555,10 @@ class NotificationService {
         DarwinNotificationCategory(
           _engagementCategory,
           actions: [
-            DarwinNotificationAction.plain(kActionLater, 'Later vandaag'),
+            DarwinNotificationAction.plain(kActionLater, tr('core.notifications.notification_service.later-vandaag')),
             DarwinNotificationAction.plain(
               kActionOpen,
-              'Openen',
+              tr('core.notifications.notification_service.openen'),
               options: const {DarwinNotificationActionOption.foreground},
             ),
           ],
@@ -628,44 +628,44 @@ class NotificationService {
   static final _channels = <AndroidNotificationChannel>[
     AndroidNotificationChannel(
       'daily',
-      'Dagtekst en dagdoel',
-      description: 'De tekst van de dag, en je dagdoel of je reeks',
+      tr('core.notifications.notification_service.dagtekst-en-dagdoel'),
+      description: tr('core.notifications.notification_service.de-tekst-van-de-dag-en'),
       importance: Importance.defaultImportance,
     ),
     AndroidNotificationChannel(
       'study_reminders',
-      'Studieherinnering',
-      description: 'Een rustig zetje op je studiedag',
+      tr('core.notifications.notification_service.studieherinnering'),
+      description: tr('core.notifications.notification_service.een-rustig-zetje-op-je-studiedag'),
       importance: Importance.defaultImportance,
     ),
     AndroidNotificationChannel(
       'streak',
-      'Je reeks',
-      description: 'Herinneringen rond je reeks en je weekdoel',
+      tr('core.notifications.notification_service.je-reeks'),
+      description: tr('core.notifications.notification_service.herinneringen-rond-je-reeks-en-je'),
       importance: Importance.defaultImportance,
     ),
     AndroidNotificationChannel(
       'progress',
-      'Voortgang & lessen',
-      description: 'Een onafgemaakte les die klaarligt',
+      tr('core.notifications.notification_service.voortgang-lessen'),
+      description: tr('core.notifications.notification_service.een-onafgemaakte-les-die-klaarligt'),
       importance: Importance.defaultImportance,
     ),
     AndroidNotificationChannel(
       'milestones',
-      'Mijlpalen',
-      description: 'Kleine vieringen bij een mijlpaal',
+      tr('core.notifications.notification_service.mijlpalen'),
+      description: tr('core.notifications.notification_service.kleine-vieringen-bij-een-mijlpaal'),
       importance: Importance.high,
     ),
     AndroidNotificationChannel(
       'daily_verse',
-      'Vers van de dag',
-      description: 'Het vers van vandaag',
+      tr('core.notifications.notification_service.vers-van-de-dag'),
+      description: tr('core.notifications.notification_service.het-vers-van-vandaag'),
       importance: Importance.low,
     ),
     AndroidNotificationChannel(
       'winback',
-      'Weer welkom',
-      description: 'Een zachte groet na een tijd afwezig',
+      tr('core.notifications.notification_service.weer-welkom'),
+      description: tr('core.notifications.notification_service.een-zachte-groet-na-een-tijd'),
       importance: Importance.low,
     ),
     // Android has no push: these are raised locally from the foreground pull
@@ -673,8 +673,8 @@ class NotificationService {
     // want them has one switch to find in the Android settings.
     AndroidNotificationChannel(
       'social',
-      'Vriendenkring',
-      description: 'Verzoeken, hartjes en reacties van je vrienden',
+      tr('core.notifications.notification_service.vriendenkring'),
+      description: tr('core.notifications.notification_service.verzoeken-hartjes-en-reacties-van-je'),
       importance: Importance.defaultImportance,
     ),
   ];
@@ -791,11 +791,11 @@ class NotificationService {
           type == NotifType.milestone ? Priority.high : Priority.defaultPriority,
       styleInformation: body == null ? null : BigTextStyleInformation(body),
       actions: withActions && type.hasActions
-          ? const [
-              AndroidNotificationAction(kActionLater, 'Later vandaag'),
+          ? [
+              AndroidNotificationAction(kActionLater, tr('core.notifications.notification_service.later-vandaag')),
               // Without showsUserInterface the tap goes to a background
               // isolate and the app never opens.
-              AndroidNotificationAction(kActionOpen, 'Openen',
+              AndroidNotificationAction(kActionOpen, tr('core.notifications.notification_service.openen'),
                   showsUserInterface: true),
             ]
           : null,

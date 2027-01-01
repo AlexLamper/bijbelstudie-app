@@ -15,6 +15,7 @@ import 'friend_post_card.dart' show FriendAvatar;
 import 'friend_profile_screen.dart' show openFriendProfile;
 import 'friend_tap_target.dart';
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// The "Ontdek" tab: a search box on top of a list of people the reader could
 /// add - `GET /friends/people`.
@@ -171,7 +172,7 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
             _commit(value);
           },
           decoration: InputDecoration(
-            hintText: 'Zoek op naam',
+            hintText: tr('friends.friends_people_tab.zoek-op-naam'),
             isDense: true,
             prefixIcon: Padding(
               padding: const EdgeInsets.only(left: 14, right: 10),
@@ -181,7 +182,7 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
             suffixIcon: _controller.text.isEmpty
                 ? null
                 : IconButton(
-                    tooltip: 'Wissen',
+                    tooltip: tr('friends.friends_people_tab.wissen'),
                     icon: LucideIcon(LucideIcons.x, size: 18, color: AppTheme.inkMuted),
                     onPressed: _clear,
                   ),
@@ -189,8 +190,8 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
         ),
         const SizedBox(height: 20),
         FriendsHeading(
-          searching ? 'Resultaten' : 'Ontdek mensen',
-          description: searching ? null : 'Mensen uit de kring van je vrienden en andere lezers.',
+          searching ? tr('friends.friends_people_tab.resultaten') : tr('friends.friends_people_tab.ontdek-mensen'),
+          description: searching ? null : tr('friends.friends_people_tab.mensen-uit-de-kring-van-je'),
         ),
         const SizedBox(height: 12),
         if (first != null)
@@ -208,10 +209,10 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
     if (people.isEmpty) {
       return [
         FriendsNobody(
-          title: searching ? 'Niemand gevonden' : 'Nog niemand om te laten zien',
+          title: searching ? tr('friends.friends_people_tab.niemand-gevonden') : tr('friends.friends_people_tab.nog-niemand-om-te-laten-zien'),
           description: searching
-              ? 'Er is niemand met die naam. Controleer de spelling of zoek op een andere naam.'
-              : 'Kom later nog eens terug, of nodig iemand uit met je link of code.',
+              ? tr('friends.friends_people_tab.er-is-niemand-met-die-naam')
+              : tr('friends.friends_people_tab.kom-later-nog-eens-terug-of'),
         ),
       ];
     }
@@ -226,10 +227,10 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
         const SizedBox(height: 14),
         SiteOutlineButton(
           label: _loadingMore
-              ? 'Laden...'
+              ? tr('friends.friends_people_tab.laden')
               : _moreFailed
-              ? 'Opnieuw proberen'
-              : 'Meer laden',
+              ? tr('friends.friends_people_tab.opnieuw-proberen')
+              : tr('friends.friends_people_tab.meer-laden'),
           icon: _moreFailed ? Icons.refresh : null,
           height: 44,
           onPressed: _loadingMore ? null : () => _loadMore(first),
@@ -237,7 +238,7 @@ class _FriendsPeopleTabState extends ConsumerState<FriendsPeopleTab> {
         if (_moreFailed) ...[
           const SizedBox(height: 8),
           Text(
-            'Meer mensen laden lukte niet.',
+            tr('friends.friends_people_tab.meer-mensen-laden-lukte-niet'),
             textAlign: TextAlign.center,
             style: AppTheme.caption.copyWith(fontSize: 12.5),
           ),
@@ -315,7 +316,7 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          person.name.isEmpty ? 'Een lezer' : person.name,
+                          person.name.isEmpty ? tr('friends.friends_people_tab.een-lezer') : person.name,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: friendNameStyle,
@@ -344,18 +345,18 @@ class _PersonResultRowState extends ConsumerState<PersonResultRow> {
   Widget _action() {
     switch (_relation) {
       case PersonRelation.friend:
-        return Text('Vriend', style: AppTheme.meta);
+        return Text(tr('friends.friends_people_tab.vriend'), style: AppTheme.meta);
       case PersonRelation.requestSent:
         // Disabled on purpose: withdrawing lives under Je vrienden > Verstuurd.
-        return const FriendsSmallButton(label: 'Verzonden', done: true, onPressed: null);
+        return FriendsSmallButton(label: tr('friends.friends_people_tab.verzonden'), done: true, onPressed: null);
       case PersonRelation.requestReceived:
         return FriendsSmallButton(
-          label: _busy ? 'Bezig...' : 'Accepteren',
+          label: _busy ? tr('friends.friends_people_tab.bezig') : tr('friends.friends_people_tab.accepteren'),
           onPressed: _busy ? null : _act,
         );
       case PersonRelation.none:
         return FriendsSmallButton(
-          label: _busy ? 'Versturen...' : 'Toevoegen',
+          label: _busy ? tr('friends.friends_people_tab.versturen') : tr('friends.friends_people_tab.toevoegen'),
           icon: _busy ? null : LucideIcons.plus,
           onPressed: _busy ? null : _act,
         );
@@ -470,10 +471,10 @@ class _PeopleErrorState extends State<_PeopleError> {
             : Icons.cloud_off_outlined,
         title: error.title,
         description: error.kind == FriendsFailure.unavailable
-            ? 'Mensen zoeken is nu niet beschikbaar. Probeer het later nog eens.'
+            ? tr('friends.friends_people_tab.mensen-zoeken-is-nu-niet-beschikbaar')
             : error.message,
         action: SiteOutlineButton(
-          label: _busy ? 'Opnieuw proberen...' : 'Opnieuw proberen',
+          label: _busy ? tr('friends.friends_people_tab.opnieuw-proberen-2') : tr('friends.friends_people_tab.opnieuw-proberen'),
           icon: Icons.refresh,
           height: 44,
           expand: false,

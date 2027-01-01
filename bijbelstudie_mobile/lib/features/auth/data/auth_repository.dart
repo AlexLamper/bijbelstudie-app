@@ -6,6 +6,7 @@ import '../domain/user.dart';
 import 'auth_local_storage.dart';
 import '../../../core/config/app_config.dart';
 import '../../../core/api/api_client.dart';
+import '../../../i18n/i18n.dart';
 
 class AuthRepository {
   final ApiClient _apiClient;
@@ -23,7 +24,7 @@ class AuthRepository {
       'email': _normaliseEmail(email),
       'password': password,
       ..._deviceInfo(),
-    }, 'Inloggen mislukt');
+    }, tr('auth.auth_repository.inloggen-mislukt'));
   }
 
   Future<User?> register(String name, String email, String password) async {
@@ -32,7 +33,7 @@ class AuthRepository {
       'email': _normaliseEmail(email),
       'password': password,
       ..._deviceInfo(),
-    }, 'Registreren mislukt');
+    }, tr('auth.auth_repository.registreren-mislukt'));
   }
 
   Future<User?> loginWithApple({
@@ -49,7 +50,7 @@ class AuthRepository {
       if (familyName != null) 'familyName': familyName,
       if (email != null) 'email': email,
       ..._deviceInfo(),
-    }, 'Apple-login mislukt');
+    }, tr('auth.auth_repository.apple-login-mislukt'));
   }
 
   /// Signs in with Google **and registers a first-time user in the same call**.
@@ -77,7 +78,7 @@ class AuthRepository {
       if (email != null && email.trim().isNotEmpty) 'email': _normaliseEmail(email),
       if (name != null && name.trim().isNotEmpty) 'name': name.trim(),
       ..._deviceInfo(),
-    }, 'Inloggen met Google mislukt');
+    }, tr('auth.auth_repository.inloggen-met-google-mislukt'));
   }
 
   /// Revokes the refresh token server-side, then clears local storage.
@@ -121,28 +122,24 @@ class AuthRepository {
 
     switch (code) {
       case 'INTERNAL_ERROR':
-        return '$fallbackMessage door een storing. Probeer het zo opnieuw.';
+        return tr('auth.auth_repository.door-een-storing-probeer-het-zo', {'fallbackMessage': fallbackMessage});
       case 'UNAUTHORIZED':
-        return '$fallbackMessage: de inloggegevens werden niet geaccepteerd.';
+        return tr('auth.auth_repository.de-inloggegevens-werden-niet-geaccepteerd', {'fallbackMessage': fallbackMessage});
       // The OAuth routes answer this when the ID token's signature, issuer or
       // audience does not check out. "Inloggegevens" is the wrong word for it:
       // the user typed nothing, so telling them their gegevens are wrong sends
       // them looking for a mistake they did not make.
       case 'INVALID_TOKEN':
-        return '$fallbackMessage: de aanmelding werd niet geaccepteerd. '
-            'Probeer het opnieuw.';
+        return tr('auth.auth_repository.de-aanmelding-werd-niet-geaccepteerd-probeer', {'fallbackMessage': fallbackMessage});
       case 'MISSING_FIELDS':
-        return '$fallbackMessage: er zijn niet genoeg gegevens meegestuurd. '
-            'Probeer het opnieuw.';
+        return tr('auth.auth_repository.er-zijn-niet-genoeg-gegevens-meegestuurd', {'fallbackMessage': fallbackMessage});
       // `/auth/google` cannot create an account without a verified address.
       case 'NO_EMAIL':
-        return 'Google deelde geen e-mailadres. Geef toestemming voor je '
-            'e-mailadres of maak een account met je e-mailadres en wachtwoord.';
+        return tr('auth.auth_repository.google-deelde-geen-e-mailadres-geef');
       case 'EMAIL_TAKEN':
-        return 'Er bestaat al een account met dit e-mailadres. Log in met je '
-            'wachtwoord; Google wordt daarna vanzelf aan dat account gekoppeld.';
+        return tr('auth.auth_repository.er-bestaat-al-een-account-met');
       case 'RATE_LIMITED':
-        return 'Te veel pogingen. Wacht even en probeer het opnieuw.';
+        return tr('auth.auth_repository.te-veel-pogingen-wacht-even-en');
       case null:
         return fallbackMessage;
       default:
@@ -162,9 +159,9 @@ class AuthRepository {
       final body = response.data;
       final message = body is Map ? body['message'] : null;
       if (message is String && message.isNotEmpty) return message;
-      return 'Als er een account bij dit e-mailadres hoort, is er een link verstuurd.';
+      return tr('auth.auth_repository.als-er-een-account-bij-dit');
     } on DioException {
-      throw Exception('Versturen is niet gelukt. Controleer je verbinding en probeer het opnieuw.');
+      throw Exception(tr('auth.auth_repository.versturen-is-niet-gelukt-controleer-je'));
     }
   }
 

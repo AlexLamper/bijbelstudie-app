@@ -1,3 +1,5 @@
+import '../../i18n/i18n.dart';
+
 /// The 66 Dutch book names and their chapter counts, copied from
 /// `lib/data/bible-chapter-counts.ts` and `app/dashboard/page.tsx` on
 /// www.bijbelstudie.io.
@@ -302,11 +304,11 @@ class CanonGroup {
   final List<String> books;
 
   static final List<CanonGroup> all = [
-    CanonGroup('Wet', BibleBooks.oldTestament.sublist(0, 5)),
-    CanonGroup('Geschiedenis', BibleBooks.oldTestament.sublist(5, 17)),
-    CanonGroup('Poëzie en wijsheid', BibleBooks.oldTestament.sublist(17, 22)),
-    CanonGroup('Profeten', BibleBooks.oldTestament.sublist(22, 39)),
-    CanonGroup('Evangeliën en Handelingen', BibleBooks.newTestament.sublist(0, 5)),
-    CanonGroup('Brieven en Openbaring', BibleBooks.newTestament.sublist(5, 27)),
+    CanonGroup(tr('core.bible_books.wet'), BibleBooks.oldTestament.sublist(0, 5)),
+    CanonGroup(tr('core.bible_books.geschiedenis'), BibleBooks.oldTestament.sublist(5, 17)),
+    CanonGroup(tr('core.bible_books.poezie-en-wijsheid'), BibleBooks.oldTestament.sublist(17, 22)),
+    CanonGroup(tr('core.bible_books.profeten'), BibleBooks.oldTestament.sublist(22, 39)),
+    CanonGroup(tr('core.bible_books.evangelien-en-handelingen'), BibleBooks.newTestament.sublist(0, 5)),
+    CanonGroup(tr('core.bible_books.brieven-en-openbaring'), BibleBooks.newTestament.sublist(5, 27)),
   ];
 }

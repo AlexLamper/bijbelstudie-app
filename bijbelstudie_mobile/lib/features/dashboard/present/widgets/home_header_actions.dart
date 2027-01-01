@@ -6,6 +6,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/lucide_icon.dart';
 import '../../../friends/present/friends_entry_providers.dart';
 import '../../../friends/present/friends_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The vriendenkring button: a circle with a "two people" icon, a small red
 /// badge with the number of new posts, or - with no number to show - a plain
@@ -25,13 +26,12 @@ class FriendsCircleButton extends ConsumerWidget {
     final dot = badge == 0 && ref.watch(friendsEntryDotProvider);
 
     return Tooltip(
-      message: 'Vriendenkring',
+      message: tr('dashboard.widgets.home_header_actions.vriendenkring'),
       child: Semantics(
         button: true,
         label: badge == 0
-            ? (dot ? 'Vriendenkring, er is iets nieuws' : 'Vriendenkring')
-            : 'Vriendenkring, $badge nieuw${badge == 1 ? '' : 'e'} '
-                  '${badge == 1 ? 'bericht' : 'berichten'}',
+            ? (dot ? tr('dashboard.widgets.home_header_actions.vriendenkring-er-is-iets-nieuws') : tr('dashboard.widgets.home_header_actions.vriendenkring'))
+            : tr('dashboard.widgets.home_header_actions.vriendenkring-nieuw', {'badge': badge, 'badge2': badge == 1 ? '' : 'e', 'berichten': badge == 1 ? tr('dashboard.widgets.home_header_actions.bericht') : tr('dashboard.widgets.home_header_actions.berichten')}),
         child: SizedBox.square(
           dimension: size,
           child: Stack(

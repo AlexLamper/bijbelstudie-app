@@ -7,12 +7,13 @@ import '../../learn/present/learn_ui.dart' show showLearnSheet;
 import '../domain/daily_goal.dart';
 import 'daily_goal_providers.dart';
 import 'daily_goal_ring.dart';
+import '../../../i18n/i18n.dart';
 
 /// The goal, close up: the big arc, what counts, and the four goals to pick
 /// from. Opened from Studie.
 Future<void> showDailyGoalSheet(BuildContext context) => showLearnSheet<void>(
   context,
-  label: 'Dagdoel',
+  label: tr('daily_goal.daily_goal_sheet.dagdoel'),
   builder: (_) => const _DailyGoalSheet(),
 );
 
@@ -50,7 +51,7 @@ class _DailyGoalSheet extends ConsumerWidget {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    'van ${p.minutes} min',
+                    tr('daily_goal.daily_goal_sheet.van-min', {'minutes': p.minutes}),
                     style: AppTheme.meta.copyWith(fontWeight: FontWeight.w600),
                   ),
                 ],
@@ -63,20 +64,20 @@ class _DailyGoalSheet extends ConsumerWidget {
           header: true,
           child: Text(
             p.reached
-                ? 'Dagdoel gehaald'
-                : 'Nog ${p.minutesLeft} ${p.minutesLeft == 1 ? 'minuut' : 'minuten'} vandaag',
+                ? tr('daily_goal.daily_goal_sheet.dagdoel-gehaald')
+                : tr('daily_goal.daily_goal_sheet.nog-vandaag', {'minutesLeft': p.minutesLeft, 'minuten': p.minutesLeft == 1 ? tr('daily_goal.daily_goal_sheet.minuut') : tr('daily_goal.daily_goal_sheet.minuten')}),
             style: AppTheme.h2,
             textAlign: TextAlign.center,
           ),
         ),
         const SizedBox(height: 3),
         Text(
-          'Lezen en studeren tellen allebei mee.',
+          tr('daily_goal.daily_goal_sheet.lezen-en-studeren-tellen-allebei-mee'),
           style: AppTheme.meta,
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 20),
-        Text('Je dagdoel', style: AppTheme.h3),
+        Text(tr('daily_goal.daily_goal_sheet.je-dagdoel'), style: AppTheme.h3),
         const SizedBox(height: 10),
         const DailyGoalChoices(source: 'start'),
       ],
@@ -109,8 +110,8 @@ class DailyGoalChoices extends ConsumerWidget {
                     .read(dailyGoalProvider.notifier)
                     .choose(minutes, source: source);
                 if (!ok && context.mounted) {
-                  ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
-                    content: Text('Opslaan is niet gelukt. Probeer het later opnieuw.'),
+                  ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                    content: Text(tr('daily_goal.daily_goal_sheet.opslaan-is-niet-gelukt-probeer-het')),
                   ));
                   return;
                 }
@@ -137,7 +138,7 @@ class _GoalTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Semantics(
-    label: '$minutes minuten per dag',
+    label: tr('daily_goal.daily_goal_sheet.minuten-per-dag', {'minutes': minutes}),
     excludeSemantics: true,
     button: true,
     selected: selected,
@@ -150,13 +151,13 @@ class _GoalTile extends StatelessWidget {
       child: Column(
         children: [
           Text(
-            '$minutes min',
+            tr('daily_goal.daily_goal_sheet.min', {'minutes': minutes}),
             maxLines: 1,
             style: AppTheme.h3.copyWith(
               fontFeatures: const [FontFeature.tabularFigures()],
             ),
           ),
-          Text('per dag', maxLines: 1, style: AppTheme.small),
+          Text(tr('daily_goal.daily_goal_sheet.per-dag'), maxLines: 1, style: AppTheme.small),
         ],
       ),
     ),

@@ -9,6 +9,7 @@ import '../../onboarding/present/onboarding_ui.dart';
 import '../data/paywall_goal.dart';
 import 'pro_access_provider.dart';
 import '../domain/store_copy.dart';
+import '../../../i18n/i18n.dart';
 
 /// The three screens before the price.
 ///
@@ -141,7 +142,7 @@ class _PaywallFunnelScreenState extends ConsumerState<PaywallFunnelScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
                 child: OnboardingCta(
-                  label: _step == _steps - 1 ? 'Bekijk BijbelStudie Pro' : 'Doorgaan',
+                  label: _step == _steps - 1 ? tr('premium.paywall_funnel_screen.bekijk-bijbelstudie-pro') : tr('premium.paywall_funnel_screen.doorgaan'),
                   onPressed: _next,
                 ),
               ),
@@ -172,7 +173,7 @@ class _TopBar extends StatelessWidget {
           IconButton(
             onPressed: onClose,
             icon: LucideIcon(LucideIcons.x, size: 24, color: AppTheme.inkMuted),
-            tooltip: 'Sluiten',
+            tooltip: tr('premium.paywall_funnel_screen.sluiten'),
           ),
         ],
       ),
@@ -234,8 +235,8 @@ class _GoalStep extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return _Step(
-      heading: 'Wat wil je uit bijbelstudie halen?',
-      sub: 'Zo stemmen we de rest hierop af.',
+      heading: tr('premium.paywall_funnel_screen.wat-wil-je-uit-bijbelstudie-halen'),
+      sub: tr('premium.paywall_funnel_screen.zo-stemmen-we-de-rest-hierop'),
       children: [
         for (final goal in StudyGoal.values) ...[
           OnboardingOption(
@@ -258,26 +259,26 @@ class _GoalStep extends StatelessWidget {
 class _DemoStep extends StatelessWidget {
   const _DemoStep();
 
-  static const _questions = [
-    'Wat betekent dit gedeelte?',
-    'Wat is de context?',
-    'Wat zeggen vertrouwde uitleggers?',
+  static final _questions = [
+    tr('premium.paywall_funnel_screen.wat-betekent-dit-gedeelte'),
+    tr('premium.paywall_funnel_screen.wat-is-de-context'),
+    tr('premium.paywall_funnel_screen.wat-zeggen-vertrouwde-uitleggers'),
   ];
 
-  static const _layers = [
-    ('Commentaar', LucideIcons.messageSquareText),
-    ('Context', LucideIcons.history),
-    ('Verwante teksten', LucideIcons.link),
-    ('Studievragen', LucideIcons.messageCircle),
-    ('Uitleg', LucideIcons.bookOpen),
+  static final _layers = [
+    (tr('premium.paywall_funnel_screen.commentaar'), LucideIcons.messageSquareText),
+    (tr('premium.paywall_funnel_screen.context'), LucideIcons.history),
+    (tr('premium.paywall_funnel_screen.verwante-teksten'), LucideIcons.link),
+    (tr('premium.paywall_funnel_screen.studievragen'), LucideIcons.messageCircle),
+    (tr('premium.paywall_funnel_screen.uitleg'), LucideIcons.bookOpen),
   ];
 
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
     return _Step(
-      heading: 'Bijbelstudie kan lastig zijn',
-      sub: 'De Schrift begrijpen betekent meestal vragen stellen. Je hoeft het niet alleen uit te zoeken.',
+      heading: tr('premium.paywall_funnel_screen.bijbelstudie-kan-lastig-zijn'),
+      sub: tr('premium.paywall_funnel_screen.de-schrift-begrijpen-betekent-meestal-vragen'),
       children: [
         for (final question in _questions)
           Padding(
@@ -302,11 +303,10 @@ class _DemoStep extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text('Romeinen 8:28', style: AppTheme.h3.copyWith(color: AppTheme.tealStrong)),
+              Text(tr('premium.paywall_funnel_screen.romeinen-8-28'), style: AppTheme.h3.copyWith(color: AppTheme.tealStrong)),
               const SizedBox(height: 4),
               Text(
-                'En wij weten, dat dengenen, die God liefhebben, alle '
-                'dingen medewerken ten goede.',
+                tr('premium.paywall_funnel_screen.en-wij-weten-dat-dengenen-die'),
                 style: TextStyle(
                   fontFamily: AppTheme.serifFontName,
                   fontSize: 16,
@@ -358,7 +358,7 @@ class _BenefitsStep extends StatelessWidget {
     StudyGoal.difficultPassages => 'lamp',
     StudyGoal.dailyHabit => 'hourglass',
     StudyGoal.learnAboutJesus => 'manger',
-    StudyGoal.theology => 'boek',
+    StudyGoal.theology => tr('premium.paywall_funnel_screen.boek'),
   };
 
   @override
@@ -369,7 +369,7 @@ class _BenefitsStep extends StatelessWidget {
 
     return _Step(
       heading: resolved.restated,
-      sub: 'BijbelStudie helpt je daarbij:',
+      sub: tr('premium.paywall_funnel_screen.bijbelstudie-helpt-je-daarbij'),
       children: [
         _Card(
           child: Column(
@@ -402,14 +402,14 @@ class _BenefitsStep extends StatelessWidget {
         // or rating it can honestly quote yet, and an invented one is both a
         // lie to the customer and a store-listing problem - so this says what
         // is verifiably true instead.
-        const _Assurance(icon: LucideIcons.lockOpen, text: 'De gratis versie blijft gewoon beschikbaar'),
+        _Assurance(icon: LucideIcons.lockOpen, text: tr('premium.paywall_funnel_screen.de-gratis-versie-blijft-gewoon-beschikbaar')),
         const SizedBox(height: 8),
         _Assurance(
           icon: LucideIcons.shieldCheck,
-          text: 'Opzeggen wanneer je wilt, in je ${StoreCopy.storeName}-account',
+          text: tr('premium.paywall_funnel_screen.opzeggen-wanneer-je-wilt-in-je', {'storeName': StoreCopy.storeName}),
         ),
         const SizedBox(height: 8),
-        const _Assurance(icon: LucideIcons.bookmark, text: 'Je notities en voortgang blijven van jou'),
+        _Assurance(icon: LucideIcons.bookmark, text: tr('premium.paywall_funnel_screen.je-notities-en-voortgang-blijven-van')),
         const SizedBox(height: 26),
         Center(child: LivingDrawing(_drawing(resolved), size: 120)),
       ],

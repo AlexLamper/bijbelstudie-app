@@ -4,19 +4,20 @@ import 'package:flutter/material.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../onboarding/present/onboarding_ui.dart';
 import '../data/widget_tutorial_pip.dart' show widgetTutorialAnimation;
+import '../../../i18n/i18n.dart';
 
 List<String> get _steps => defaultTargetPlatform == TargetPlatform.iOS
-    ? const [
-        'Houd een lege plek op je beginscherm ingedrukt tot de apps gaan wiebelen.',
-        'Tik linksboven op Wijzig en dan op Voeg widget toe.',
-        'Zoek naar BijbelStudie en kies een formaat.',
-        'Tik op Voeg widget toe.',
+    ? [
+        tr('widget.widget_tutorial_sheet.houd-een-lege-plek-op-je'),
+        tr('widget.widget_tutorial_sheet.tik-linksboven-op-wijzig-en-dan'),
+        tr('widget.widget_tutorial_sheet.zoek-naar-bijbelstudie-en-kies-een'),
+        tr('widget.widget_tutorial_sheet.tik-op-voeg-widget-toe'),
       ]
-    : const [
-        'Houd een lege plek op je beginscherm ingedrukt.',
-        'Tik op Widgets.',
-        'Zoek naar BijbelStudie.',
-        'Houd de widget vast en sleep hem naar je beginscherm.',
+    : [
+        tr('widget.widget_tutorial_sheet.houd-een-lege-plek-op-je-2'),
+        tr('widget.widget_tutorial_sheet.tik-op-widgets'),
+        tr('widget.widget_tutorial_sheet.zoek-naar-bijbelstudie'),
+        tr('widget.widget_tutorial_sheet.houd-de-widget-vast-en-sleep'),
       ];
 
 /// The in-app tutorial: the clip on a loop with the steps written under it.
@@ -48,7 +49,7 @@ class _WidgetTutorialSheet extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text('Zo zet je de widget op je beginscherm', style: onboardingHeading()),
+          Text(tr('widget.widget_tutorial_sheet.zo-zet-je-de-widget-op'), style: onboardingHeading()),
           const SizedBox(height: 16),
           Center(
             child: SizedBox(
@@ -62,7 +63,7 @@ class _WidgetTutorialSheet extends StatelessWidget {
             const SizedBox(height: 12),
           ],
           const SizedBox(height: 8),
-          OnboardingCta(label: 'Begrepen', onPressed: () => Navigator.of(context).pop()),
+          OnboardingCta(label: tr('widget.widget_tutorial_sheet.begrepen'), onPressed: () => Navigator.of(context).pop()),
         ],
       ),
     );
@@ -123,7 +124,7 @@ class WidgetTutorialVideo extends StatelessWidget {
               widgetTutorialAnimation,
               fit: BoxFit.cover,
               gaplessPlayback: true,
-              semanticLabel: 'Animatie: zo zet je de widget op je beginscherm',
+              semanticLabel: tr('widget.widget_tutorial_sheet.animatie-zo-zet-je-de-widget'),
               // The steps under it still say everything.
               errorBuilder: (context, error, stack) => const SizedBox.shrink(),
             ),
@@ -187,18 +188,17 @@ class _WidgetPipHintState extends State<_WidgetPipHint> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text('Ga naar je beginscherm', style: onboardingHeading()),
+            Text(tr('widget.widget_tutorial_sheet.ga-naar-je-beginscherm'), style: onboardingHeading()),
             const SizedBox(height: 12),
             Text(
-              'De uitleg blijft in een klein venster spelen, zodat je hem stap voor stap kunt '
-              'volgen. Veeg omhoog vanaf de onderkant van je scherm om naar je beginscherm te gaan.',
+              tr('widget.widget_tutorial_sheet.de-uitleg-blijft-in-een-klein'),
               style: onboardingSub,
             ),
             const SizedBox(height: 24),
-            OnboardingCta(label: 'Begrepen', onPressed: () => Navigator.of(context).pop()),
+            OnboardingCta(label: tr('widget.widget_tutorial_sheet.begrepen'), onPressed: () => Navigator.of(context).pop()),
             const SizedBox(height: 12),
             OnboardingCta(
-              label: 'Toon de uitleg hier',
+              label: tr('widget.widget_tutorial_sheet.toon-de-uitleg-hier'),
               secondary: true,
               onPressed: () => Navigator.of(context).pop(true),
             ),

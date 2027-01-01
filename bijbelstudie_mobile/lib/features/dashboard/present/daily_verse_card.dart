@@ -22,6 +22,7 @@ import 'dashboard_providers.dart';
 import 'widgets/daily_verse_photo.dart';
 import 'widgets/daily_verse_scrim.dart';
 import 'widgets/daily_verse_share_image.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Tekst van de dag" - the photo card at the top of the Start tab.
 ///
@@ -356,12 +357,12 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard> {
         // The download link, not the bare site: whoever sees the status
         // lands in the right store (see AppConfig.appLinkUrl).
         text: '$source - ${AppConfig.appLinkUrl}',
-        subject: 'Tekst van de dag - $reference',
+        subject: tr('dashboard.daily_verse_card.tekst-van-de-dag', {'reference': reference}),
         sharePositionOrigin: origin,
       );
     } on Object {
       messenger?.showSnackBar(
-        const SnackBar(content: Text('Delen is niet gelukt.')),
+        SnackBar(content: Text(tr('dashboard.daily_verse_card.delen-is-niet-gelukt'))),
       );
     } finally {
       _sharing = false;
@@ -543,7 +544,7 @@ class _VerseFace extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            'TEKST VAN DE DAG',
+                            tr('dashboard.daily_verse_card.tekst-van-de-dag-2'),
                             style: AppTheme.eyebrow.copyWith(
                               color: Colors.white.withValues(alpha: 0.85),
                             ),
@@ -571,7 +572,7 @@ class _VerseFace extends StatelessWidget {
                     _PhotoAction(
                       icon: LucideIcons.x,
                       size: 24,
-                      tooltip: 'Sluiten',
+                      tooltip: tr('dashboard.daily_verse_card.sluiten'),
                       onPressed: onClose!,
                     ),
                 ],
@@ -682,20 +683,20 @@ class _VerseActions extends StatelessWidget {
         Builder(
           builder: (buttonContext) => _PhotoAction(
             icon: LucideIcons.share,
-            tooltip: 'Delen',
+            tooltip: tr('dashboard.daily_verse_card.delen'),
             onPressed: () => onShare(buttonContext),
           ),
         ),
         if (onMore != null)
           _PhotoAction(
             icon: LucideIcons.ellipsis,
-            tooltip: 'Meer',
+            tooltip: tr('dashboard.daily_verse_card.meer'),
             onPressed: onMore!,
           ),
         if (onHistory != null)
           _PhotoAction(
             icon: LucideIcons.history,
-            tooltip: 'Bekijk voorgaande dagen',
+            tooltip: tr('dashboard.daily_verse_card.bekijk-voorgaande-dagen'),
             onPressed: onHistory!,
           ),
       ],
@@ -905,7 +906,7 @@ class _ReadChapterButton extends StatelessWidget {
             const SizedBox(width: 8),
             Flexible(
               child: Text(
-                'Lees het hele hoofdstuk',
+                tr('dashboard.daily_verse_card.lees-het-hele-hoofdstuk'),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: AppTheme.buttonLabel.copyWith(color: _ink),
@@ -992,7 +993,7 @@ class _AnimatedHeartButtonState extends State<_AnimatedHeartButton>
       onPressed: widget.onPressed,
       constraints: const BoxConstraints.tightFor(width: 44, height: 44),
       padding: EdgeInsets.zero,
-      tooltip: widget.liked ? 'Verwijder uit favorieten' : 'Favoriet',
+      tooltip: widget.liked ? tr('dashboard.daily_verse_card.verwijder-uit-favorieten') : tr('dashboard.daily_verse_card.favoriet'),
       color: Colors.white,
       splashRadius: 22,
       style: IconButton.styleFrom(
@@ -1099,9 +1100,9 @@ class _MoreSheet extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           const SizedBox(height: 8),
-          row(LucideIcons.bookOpen, 'Lees het hele hoofdstuk', _MoreAction.readChapter),
+          row(LucideIcons.bookOpen, tr('dashboard.daily_verse_card.lees-het-hele-hoofdstuk'), _MoreAction.readChapter),
           Divider(height: 1, indent: 22, endIndent: 22, color: AppTheme.rule),
-          row(LucideIcons.history, 'Bekijk voorgaande dagen', _MoreAction.history),
+          row(LucideIcons.history, tr('dashboard.daily_verse_card.bekijk-voorgaande-dagen'), _MoreAction.history),
           Divider(height: 1, indent: 22, endIndent: 22, color: AppTheme.rule),
           // Not the share button on the card: that one hands the verse to the
           // apps on the phone. This places it in the reader's own kring, and
@@ -1109,10 +1110,10 @@ class _MoreSheet extends StatelessWidget {
           // other.
           row(
             LucideIcons.users,
-            'Deel met je vrienden',
+            tr('dashboard.daily_verse_card.deel-met-je-vrienden'),
             _MoreAction.shareWithFriends,
             color: AppTheme.lightTeal,
-            sub: 'In je vriendenkring in de app',
+            sub: tr('dashboard.daily_verse_card.in-je-vriendenkring-in-de-app'),
           ),
           const SizedBox(height: 8),
         ],
@@ -1143,14 +1144,13 @@ class _HistorySheet extends ConsumerWidget {
           children: [
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 18, 20, 12),
-              child: Text('Voorgaande dagen', style: AppTheme.h2),
+              child: Text(tr('dashboard.daily_verse_card.voorgaande-dagen'), style: AppTheme.h2),
             ),
             if (memory.history.isEmpty)
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 0, 20, 28),
                 child: Text(
-                  'Nog geen eerdere teksten bewaard. Vanaf vandaag wordt de '
-                  'tekst van de dag hier verzameld.',
+                  tr('dashboard.daily_verse_card.nog-geen-eerdere-teksten-bewaard-vanaf'),
                   style: AppTheme.bodyMuted,
                 ),
               )

@@ -1,4 +1,5 @@
 import 'bible_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// The order translations are offered in, everywhere they are offered.
 ///
@@ -31,7 +32,7 @@ class VersionCatalog {
   /// Language codes in the order their groups appear. Anything not listed
   /// sorts after these, by code, so a new language cannot silently outrank
   /// Dutch.
-  static const List<String> _languageOrder = ['nl', 'en'];
+  static final List<String> _languageOrder = ['nl', tr('bible.version_catalog.en')];
 
   /// Popularity rank inside a language group, low number first.
   static const Map<String, int> _rank = {

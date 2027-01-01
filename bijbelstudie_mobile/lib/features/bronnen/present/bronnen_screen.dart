@@ -14,6 +14,7 @@ import '../../learn/present/path_art/path_art_view.dart';
 import '../domain/bronnen_models.dart';
 import 'bronnen_parts.dart';
 import 'bronnen_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/bronnen` - the confessions, catechism booklets and liturgical forms of
 /// the Dutch Reformed tradition, read in the app itself rather than linked
@@ -32,7 +33,7 @@ class BronnenScreen extends ConsumerWidget {
       body: Column(
         children: [
           PageHeader(
-            title: 'Bibliotheek',
+            title: tr('bronnen.bronnen_screen.bibliotheek'),
             surface: true,
             hairline: true,
             topInset: MediaQuery.paddingOf(context).top,
@@ -44,20 +45,20 @@ class BronnenScreen extends ConsumerWidget {
               loading: () => const SkeletonList(rows: 6),
               error: (error, _) => AppEmptyState(
                 icon: Icons.wifi_off_outlined,
-                title: 'Bibliotheek niet geladen',
+                title: tr('bronnen.bronnen_screen.bibliotheek-niet-geladen'),
                 description: '$error'.replaceFirst('Exception: ', ''),
                 action: AppButton(
-                  label: 'Opnieuw proberen',
+                  label: tr('bronnen.bronnen_screen.opnieuw-proberen'),
                   expand: false,
                   onPressed: () => ref.invalidate(bronnenIndexProvider),
                 ),
               ),
               data: (data) {
                 if (data.grouped.isEmpty) {
-                  return const AppEmptyState(
+                  return AppEmptyState(
                     icon: Icons.menu_book_outlined,
-                    title: 'Nog niets in de bibliotheek',
-                    description: 'Er zijn nog geen teksten beschikbaar.',
+                    title: tr('bronnen.bronnen_screen.nog-niets-in-de-bibliotheek'),
+                    description: tr('bronnen.bronnen_screen.er-zijn-nog-geen-teksten-beschikbaar'),
                   );
                 }
                 return _Library(index: data);
@@ -173,7 +174,7 @@ class _LibraryState extends ConsumerState<_Library> {
     String gridLabel() {
       if (query.isNotEmpty) {
         final n = flat.length;
-        return '${n == 1 ? '1 resultaat' : '$n resultaten'} voor "${_raw.trim()}"';
+        return tr('bronnen.bronnen_screen.voor', {'n1Resultaat': n == 1 ? tr('bronnen.bronnen_screen.1-resultaat') : tr('bronnen.bronnen_screen.resultaten', {'n': n}), 'raw': _raw.trim()});
       }
       return '${visible.first.label} \u00b7 ${flat.length}';
     }
@@ -204,7 +205,7 @@ class _LibraryState extends ConsumerState<_Library> {
               child: Row(
                 children: [
                   _Chip(
-                    label: 'Alles',
+                    label: tr('bronnen.bronnen_screen.alles'),
                     count: countFor(null),
                     selected: selected == null,
                     onTap: () => setState(() => _group = null),
@@ -287,16 +288,16 @@ class _NothingFound extends StatelessWidget {
         children: [
           const ArtPicture('tablets', size: 110),
           const SizedBox(height: 6),
-          Text('Niets gevonden', style: AppTheme.h3),
+          Text(tr('bronnen.bronnen_screen.niets-gevonden'), style: AppTheme.h3),
           const SizedBox(height: 6),
           Text(
-            'Probeer een andere titel, auteur of jaartal.',
+            tr('bronnen.bronnen_screen.probeer-een-andere-titel-auteur-of'),
             textAlign: TextAlign.center,
             style: AppTheme.meta,
           ),
           const SizedBox(height: 16),
           AppButton(
-            label: 'Alles tonen',
+            label: tr('bronnen.bronnen_screen.alles-tonen'),
             kind: AppButtonKind.secondary,
             expand: false,
             onPressed: onReset,
@@ -373,7 +374,7 @@ class _SearchFieldState extends State<_SearchField> {
                 enabledBorder: InputBorder.none,
                 focusedBorder: InputBorder.none,
                 filled: false,
-                hintText: 'Zoek op titel, auteur of jaar',
+                hintText: tr('bronnen.bronnen_screen.zoek-op-titel-auteur-of-jaar'),
                 hintStyle: style.copyWith(color: AppTheme.inkFaint),
               ),
             ),
@@ -383,7 +384,7 @@ class _SearchFieldState extends State<_SearchField> {
             builder: (context, value, _) => value.text.isEmpty
                 ? const SizedBox(width: 12)
                 : IconButton(
-                    tooltip: 'Wis zoekopdracht',
+                    tooltip: tr('bronnen.bronnen_screen.wis-zoekopdracht'),
                     onPressed: widget.onClear,
                     icon: LucideIcon(
                       LucideIcons.x,
@@ -580,7 +581,7 @@ class _WorkTile extends ConsumerWidget {
             const SizedBox(width: 4),
             Flexible(
               child: Text(
-                'Gelezen',
+                tr('bronnen.bronnen_screen.gelezen'),
                 style: AppTheme.small.copyWith(
                   fontWeight: FontWeight.w700,
                   height: 1.5,
@@ -605,7 +606,7 @@ class _WorkTile extends ConsumerWidget {
       label: [
         work.title,
         work.countLabel,
-        if (progress > 0) '${(progress * 100).round()}% gelezen',
+        if (progress > 0) tr('bronnen.bronnen_screen.gelezen-2', {'progress': (progress * 100).round()}),
       ].join(', '),
       excludeSemantics: true,
       onTap: open,

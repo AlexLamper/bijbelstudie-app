@@ -10,6 +10,7 @@ import 'pro_mark.dart';
 import 'ranking_podium.dart';
 import 'ranking_providers.dart';
 import 'ranking_sheet.dart';
+import '../../../i18n/i18n.dart';
 
 const double _rowHeight = 60;
 
@@ -51,11 +52,11 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
                   skipError: true,
                   loading: () => const Center(child: CircularProgressIndicator()),
                   error: (_, _) => _Message(
-                    'De ranglijst kon niet worden geladen.',
+                    tr('ranking.ranking_screen.de-ranglijst-kon-niet-worden-geladen'),
                     onRetry: () => ref.invalidate(_ranking),
                   ),
                   data: (data) => data == null
-                      ? const _Message('De ranglijst is nog niet beschikbaar.')
+                      ? _Message(tr('ranking.ranking_screen.de-ranglijst-is-nog-niet-beschikbaar'))
                       : _Board(
                           ranking: data,
                           onRefresh: () => ref.refresh(_ranking.future),
@@ -76,7 +77,7 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
           child: Row(
             children: [
               _IconButton(
-                label: 'Terug',
+                label: tr('ranking.ranking_screen.terug'),
                 icon: LucideIcons.chevronLeft,
                 size: 25,
                 onTap: () =>
@@ -87,7 +88,7 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
                 child: Semantics(
                   header: true,
                   child: Text(
-                    'Ranglijst',
+                    tr('ranking.ranking_screen.ranglijst'),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: AppTheme.h1.copyWith(fontSize: 22, height: 1.2),
@@ -95,7 +96,7 @@ class _RankingScreenState extends ConsumerState<RankingScreen> {
                 ),
               ),
               _IconButton(
-                label: 'Instellingen van de ranglijst',
+                label: tr('ranking.ranking_screen.instellingen-van-de-ranglijst'),
                 icon: LucideIcons.settings,
                 size: 21,
                 onTap: () => showRankingSheet(context),
@@ -150,7 +151,7 @@ class _Message extends StatelessWidget {
               if (onRetry != null) ...[
                 const SizedBox(height: 16),
                 AppButton(
-                  label: 'Probeer opnieuw',
+                  label: tr('ranking.ranking_screen.probeer-opnieuw'),
                   onPressed: onRetry,
                   kind: AppButtonKind.secondary,
                   expand: false,
@@ -224,7 +225,7 @@ class _BoardState extends State<_Board> {
                     Padding(
                       padding: const EdgeInsets.all(32),
                       child: Text(
-                        'Nog niemand heeft XP verdiend.',
+                        tr('ranking.ranking_screen.nog-niemand-heeft-xp-verdiend'),
                         textAlign: TextAlign.center,
                         style: AppTheme.body,
                       ),
@@ -308,7 +309,7 @@ class _RankingRow extends StatelessWidget {
           ),
           const SizedBox(width: 14),
           Text(
-            '${rankingPoints(entry.xp)} XP',
+            tr('ranking.ranking_screen.xp', {'xp': rankingPoints(entry.xp)}),
             style: entry.isMe
                 ? strong.copyWith(color: AppTheme.tealStrong)
                 : strong,

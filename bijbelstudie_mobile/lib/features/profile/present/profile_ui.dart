@@ -5,6 +5,7 @@ import '../../../core/ui/app_button.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../../core/ui/pressable.dart';
 import '../../learn/present/path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
 /// Opens a bottom sheet in the app's style: 24 round, a grab bar and [child]
 /// 20 from the sides. Grows with its content and scrolls when it must.
@@ -113,7 +114,7 @@ class ProfileSheetTitle extends StatelessWidget {
           Expanded(child: Text(title, style: AppTheme.h2)),
           ProfileIconButton(
             icon: LucideIcons.x,
-            label: 'Sluiten',
+            label: tr('profile.profile_ui.sluiten'),
             iconSize: 21,
             color: AppTheme.inkMuted,
             onTap: () => Navigator.of(context).pop(),
@@ -265,9 +266,9 @@ class ProfileLoadError extends StatelessWidget {
       child: ProfileMessage(
         art: 'hourglass',
         title: title,
-        body: 'Controleer je verbinding en probeer het opnieuw.',
+        body: tr('profile.profile_ui.controleer-je-verbinding-en-probeer-het'),
         action: AppButton(
-          label: 'Opnieuw proberen',
+          label: tr('profile.profile_ui.opnieuw-proberen'),
           kind: AppButtonKind.secondary,
           expand: false,
           onPressed: onRetry,

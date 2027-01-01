@@ -7,6 +7,7 @@ import '../../premium/present/paywall_route.dart';
 import '../../premium/present/pro_access_provider.dart';
 import '../data/notes_repository.dart';
 import 'notes_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// The one presentation of a refused write: the server's own Dutch message,
 /// plus a Pro offer when the refusal was the free note limit - where "probeer
@@ -25,7 +26,7 @@ void showSyncRejection(
       content: Text(rejection.message),
       action: rejection.proRequired && router != null
           ? SnackBarAction(
-              label: 'Bekijk Pro',
+              label: tr('notes.sync_rejection_notice.bekijk-pro'),
               onPressed: () => openPaywallWith(router, gate: PaywallGate.notes),
             )
           : null,

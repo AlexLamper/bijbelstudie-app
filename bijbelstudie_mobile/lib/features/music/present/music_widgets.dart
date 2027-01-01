@@ -4,6 +4,7 @@ import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/lucide_icon.dart';
 import '../../bible/present/reader_kit.dart';
 import '../domain/music_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// The glyphs the music surfaces draw, on Lucide's 24x24 frame so they render
 /// through [LucideIcon] like the tab bar's icons. Filled shapes carry their
@@ -43,7 +44,7 @@ class MusicProBadge extends StatelessWidget {
   const MusicProBadge({super.key});
 
   @override
-  Widget build(BuildContext context) => const ReaderTag('PRO', pro: true);
+  Widget build(BuildContext context) => ReaderTag(tr('music.music_widgets.pro'), pro: true);
 }
 
 /// Opens one of the music sheets the same way: over the tab bar, in the look

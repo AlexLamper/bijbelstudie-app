@@ -1,4 +1,5 @@
 import 'tour_controller.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the guide says and shows at any moment: the words on the card, the
 /// gesture the hand acts out and the widget it acts it out on.
@@ -60,54 +61,49 @@ class GuideView {
 class GuideCopy {
   const GuideCopy._();
 
-  static const overline = 'Probeer het zelf';
+  static final overline = tr('onboarding.guide_cues.probeer-het-zelf');
 
   static String title(GuideStepId step) => switch (step) {
-    GuideStepId.mark => 'Markeer een vers',
-    GuideStepId.swipe => 'Veeg naar de studie',
-    GuideStepId.ask => 'Vraag het de assistent',
-    GuideStepId.study => 'Open de uitleg bij een vers',
-    GuideStepId.choose => 'Dit is je pad',
-    GuideStepId.single => 'Kies wat je wilt studeren',
-    GuideStepId.chapter => 'Kies een hoofdstuk',
-    GuideStepId.lesson => 'Start je les',
+    GuideStepId.mark => tr('onboarding.guide_cues.markeer-een-vers'),
+    GuideStepId.swipe => tr('onboarding.guide_cues.veeg-naar-de-studie'),
+    GuideStepId.ask => tr('onboarding.guide_cues.vraag-het-de-assistent'),
+    GuideStepId.study => tr('onboarding.guide_cues.open-de-uitleg-bij-een-vers'),
+    GuideStepId.choose => tr('onboarding.guide_cues.dit-is-je-pad'),
+    GuideStepId.single => tr('onboarding.guide_cues.kies-wat-je-wilt-studeren'),
+    GuideStepId.chapter => tr('onboarding.guide_cues.kies-een-hoofdstuk'),
+    GuideStepId.lesson => tr('onboarding.guide_cues.start-je-les'),
   };
 
   static String task(GuideTask task) => switch (task) {
-    GuideTask.longPress => 'Houd een vers ingedrukt',
-    GuideTask.pickColour => 'Kies een kleur',
-    GuideTask.writeNote => 'Schrijf een korte notitie',
-    GuideTask.swipeToStudy => 'Veeg over de tekst naar links',
-    GuideTask.openAssistant => 'Tik op Assistent',
-    GuideTask.askQuestion => 'Stel een vraag',
-    GuideTask.openStudy => 'Kies Commentaar, Grondtekst of Kruisverwijzingen',
+    GuideTask.longPress => tr('onboarding.guide_cues.houd-een-vers-ingedrukt'),
+    GuideTask.pickColour => tr('onboarding.guide_cues.kies-een-kleur'),
+    GuideTask.writeNote => tr('onboarding.guide_cues.schrijf-een-korte-notitie'),
+    GuideTask.swipeToStudy => tr('onboarding.guide_cues.veeg-over-de-tekst-naar-links'),
+    GuideTask.openAssistant => tr('onboarding.guide_cues.tik-op-assistent'),
+    GuideTask.askQuestion => tr('onboarding.guide_cues.stel-een-vraag'),
+    GuideTask.openStudy => tr('onboarding.guide_cues.kies-commentaar-grondtekst-of-kruisverwijzingen'),
   };
 
   static String success(GuideStepId step, {required bool fallback, String? following}) {
     if (fallback) {
       return switch (step) {
         GuideStepId.ask =>
-          'De assistent kan nu even geen antwoord geven. Hij staat altijd '
-              'klaar onder Studie, probeer het later nog eens.',
+          tr('onboarding.guide_cues.de-assistent-kan-nu-even-geen'),
         _ =>
-          'Opslaan lukte nu niet, maar zo werkt het. Probeer het later '
-              'gerust nog eens.',
+          tr('onboarding.guide_cues.opslaan-lukte-nu-niet-maar-zo'),
       };
     }
     return switch (step) {
       GuideStepId.mark =>
-        'Gelukt! Je markeringen en notities vind je ook terug onder Notities.',
+        tr('onboarding.guide_cues.gelukt-je-markeringen-en-notities-vind'),
       GuideStepId.swipe =>
-        'Hier staan commentaar, grondtekst, achtergrond en de assistent bij '
-            'dit hoofdstuk. Veeg naar rechts en je bent terug bij de tekst.',
+        tr('onboarding.guide_cues.hier-staan-commentaar-grondtekst-achtergrond-en'),
       GuideStepId.ask =>
-        'Gelukt! De assistent kent het hoofdstuk dat je open hebt. Lees het '
-            'antwoord rustig en tik dan op Volgende.',
+        tr('onboarding.guide_cues.gelukt-de-assistent-kent-het-hoofdstuk'),
       GuideStepId.study =>
-        'Gelukt! Zo open je bij elk vers de uitleg die erbij hoort.',
+        tr('onboarding.guide_cues.gelukt-zo-open-je-bij-elk'),
       GuideStepId.chapter =>
-        'Gelukt! Zo begin je aan één hoofdstuk.'
-            '${following == null ? '' : ' Je pad in $following blijft staan waar het was.'}',
+        tr('onboarding.guide_cues.gelukt-zo-begin-je-aan-een', {'following': following == null ? '' : tr('onboarding.guide_cues.je-pad-in-blijft-staan-waar', {'following': following})}),
       // These go on by themselves and never say so.
       GuideStepId.choose || GuideStepId.single || GuideStepId.lesson => '',
     };
@@ -115,13 +111,13 @@ class GuideCopy {
 
   /// The question offered first in the assistant, about the verse the reader
   /// just marked.
-  static String verseQuestion(int verse) => 'Wat betekent vers $verse?';
+  static String verseQuestion(int verse) => tr('onboarding.guide_cues.wat-betekent-vers', {'verse': verse});
 
-  static const returnLabel = 'Terug naar de oefening';
-  static const nextLabel = 'Volgende';
-  static const lastLabel = 'Afronden';
-  static const skipLabel = 'Overslaan';
-  static const closeLabel = 'Rondleiding stoppen';
+  static final returnLabel = tr('onboarding.guide_cues.terug-naar-de-oefening');
+  static final nextLabel = tr('onboarding.guide_cues.volgende');
+  static final lastLabel = tr('onboarding.guide_cues.afronden');
+  static final skipLabel = tr('onboarding.guide_cues.overslaan');
+  static final closeLabel = tr('onboarding.guide_cues.rondleiding-stoppen');
 }
 
 GuideCue cueFor(GuideState state, GuideView view) {
@@ -139,7 +135,7 @@ GuideCue cueFor(GuideState state, GuideView view) {
 
   final surface = state.surface;
   if (surface == GuideSurface.noteEditor) {
-    return const GuideCue(text: 'Typ een paar woorden en tik op Opslaan.');
+    return GuideCue(text: tr('onboarding.guide_cues.typ-een-paar-woorden-en-tik'));
   }
   if (step.onLearn) return _learnCue(step.id, surface, view);
   final away = !view.onStudy || view.showMaterials != step.onStudyPane;
@@ -149,10 +145,10 @@ GuideCue cueFor(GuideState state, GuideView view) {
     // goal rather than a detour, and it is already done by then.
     return GuideCue(
       text: !view.onStudy
-          ? 'Ga terug naar de Bijbel om verder te oefenen.'
+          ? tr('onboarding.guide_cues.ga-terug-naar-de-bijbel-om')
           : step.onStudyPane
-              ? 'Ga terug naar Studie om verder te oefenen.'
-              : 'Ga terug naar de tekst om verder te oefenen.',
+              ? tr('onboarding.guide_cues.ga-terug-naar-studie-om-verder')
+              : tr('onboarding.guide_cues.ga-terug-naar-de-tekst-om'),
       needsReturn: true,
     );
   }
@@ -162,25 +158,25 @@ GuideCue cueFor(GuideState state, GuideView view) {
     case GuideStepId.mark:
       if (surface == GuideSurface.sheet) {
         if (!done.contains(GuideTask.pickColour)) {
-          return const GuideCue(
-            text: 'Kies een kleur. Het vers krijgt meteen die markering.',
+          return GuideCue(
+            text: tr('onboarding.guide_cues.kies-een-kleur-het-vers-krijgt'),
             gesture: GuideGesture.tap,
-            anchors: [TourAnchorIds.sheetColours],
+            anchors: const [TourAnchorIds.sheetColours],
           );
         }
-        return const GuideCue(
-          text: 'Tik nu op Notitie toevoegen.',
+        return GuideCue(
+          text: tr('onboarding.guide_cues.tik-nu-op-notitie-toevoegen'),
           gesture: GuideGesture.tap,
-          anchors: [TourAnchorIds.sheetNote],
+          anchors: const [TourAnchorIds.sheetNote],
         );
       }
       final String text;
       if (!done.contains(GuideTask.longPress)) {
-        text = 'Houd een vers een moment ingedrukt.';
+        text = tr('onboarding.guide_cues.houd-een-vers-een-moment-ingedrukt');
       } else if (!done.contains(GuideTask.pickColour)) {
-        text = 'Houd het vers nog eens ingedrukt en kies een kleur.';
+        text = tr('onboarding.guide_cues.houd-het-vers-nog-eens-ingedrukt');
       } else {
-        text = 'Houd het vers nog eens ingedrukt en tik op Notitie toevoegen.';
+        text = tr('onboarding.guide_cues.houd-het-vers-nog-eens-ingedrukt-2');
       }
       return GuideCue(
         text: text,
@@ -190,50 +186,49 @@ GuideCue cueFor(GuideState state, GuideView view) {
 
     case GuideStepId.swipe:
       if (surface != GuideSurface.none) {
-        return const GuideCue(text: 'Sluit dit venster en veeg dan over de tekst naar links.');
+        return GuideCue(text: tr('onboarding.guide_cues.sluit-dit-venster-en-veeg-dan'));
       }
-      return const GuideCue(
-        text: 'Veeg met je vinger over de tekst naar links. Zo ga je van de '
-            'Bijbeltekst naar de studie bij dit hoofdstuk.',
+      return GuideCue(
+        text: tr('onboarding.guide_cues.veeg-met-je-vinger-over-de'),
         gesture: GuideGesture.swipeLeft,
-        anchors: [TourAnchorIds.readerText],
+        anchors: const [TourAnchorIds.readerText],
       );
 
     case GuideStepId.ask:
       if (surface != GuideSurface.none) {
-        return const GuideCue(text: 'Sluit dit venster en tik dan op Assistent.');
+        return GuideCue(text: tr('onboarding.guide_cues.sluit-dit-venster-en-tik-dan'));
       }
       if (view.materialsTab != StudyPaneTabs.assistant) {
-        return const GuideCue(
-          text: 'Tik bovenaan op Assistent.',
+        return GuideCue(
+          text: tr('onboarding.guide_cues.tik-bovenaan-op-assistent'),
           gesture: GuideGesture.tap,
-          anchors: [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
+          anchors: const [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
         );
       }
       if (state.asking) {
-        return const GuideCue(text: 'Even geduld, het antwoord komt eraan…');
+        return GuideCue(text: tr('onboarding.guide_cues.even-geduld-het-antwoord-komt-eraan'));
       }
       final verse = state.verse;
       return GuideCue(
         text: verse == null
-            ? 'Tik op een voorbeeldvraag of typ je eigen vraag over dit hoofdstuk.'
-            : 'Tik op "${GuideCopy.verseQuestion(verse)}" of typ je eigen vraag.',
+            ? tr('onboarding.guide_cues.tik-op-een-voorbeeldvraag-of-typ')
+            : tr('onboarding.guide_cues.tik-op-of-typ-je-eigen', {'verse': GuideCopy.verseQuestion(verse)}),
         gesture: GuideGesture.tap,
         anchors: const [TourAnchorIds.aiSuggestion, TourAnchorIds.aiComposer],
       );
 
     case GuideStepId.study:
       if (surface == GuideSurface.sheet) {
-        return const GuideCue(
-          text: 'Kies Commentaar, Grondtekst of Kruisverwijzingen.',
+        return GuideCue(
+          text: tr('onboarding.guide_cues.kies-commentaar-grondtekst-of-kruisverwijzingen-2'),
           gesture: GuideGesture.tap,
-          anchors: [TourAnchorIds.sheetCommentary],
+          anchors: const [TourAnchorIds.sheetCommentary],
         );
       }
-      return const GuideCue(
-        text: 'Houd een vers ingedrukt en open de uitleg erbij.',
+      return GuideCue(
+        text: tr('onboarding.guide_cues.houd-een-vers-ingedrukt-en-open'),
         gesture: GuideGesture.longPress,
-        anchors: [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
+        anchors: const [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
       );
 
     case GuideStepId.choose:
@@ -249,19 +244,18 @@ GuideCue cueFor(GuideState state, GuideView view) {
 GuideCue _learnCue(GuideStepId step, GuideSurface surface, GuideView view) {
   switch (surface) {
     case GuideSurface.chapterCard:
-      return const GuideCue(
-        text: 'Tik op Start. In de les vind je bovenin het notitieboekje, en '
-            'soms een onderstreept woord of bolletje met extra uitleg.',
+      return GuideCue(
+        text: tr('onboarding.guide_cues.tik-op-start-in-de-les'),
         gesture: GuideGesture.tap,
-        anchors: [TourAnchorIds.learnStart],
+        anchors: const [TourAnchorIds.learnStart],
       );
     case GuideSurface.chapters:
-      return const GuideCue(text: 'Tik op het nummer van het hoofdstuk.');
+      return GuideCue(text: tr('onboarding.guide_cues.tik-op-het-nummer-van-het'));
     case GuideSurface.book:
-      return const GuideCue(
-        text: 'Tik op Kies een hoofdstuk.',
+      return GuideCue(
+        text: tr('onboarding.guide_cues.tik-op-kies-een-hoofdstuk'),
         gesture: GuideGesture.tap,
-        anchors: [TourAnchorIds.learnBookChapters],
+        anchors: const [TourAnchorIds.learnBookChapters],
       );
     case GuideSurface.none:
     case GuideSurface.sheet:
@@ -269,78 +263,71 @@ GuideCue _learnCue(GuideStepId step, GuideSurface surface, GuideView view) {
       break;
   }
   if (!view.onLearn) {
-    return const GuideCue(
-      text: 'Ga terug naar Studie om verder te oefenen.',
+    return GuideCue(
+      text: tr('onboarding.guide_cues.ga-terug-naar-studie-om-verder'),
       needsReturn: true,
     );
   }
   if (step == GuideStepId.choose) {
-    return const GuideCue(
-      text: 'Elke knop is een les over één hoofdstuk. De groene balk laat zien '
-          'waar je bent. Tik erop om iets anders te kiezen.',
+    return GuideCue(
+      text: tr('onboarding.guide_cues.elke-knop-is-een-les-over'),
       gesture: GuideGesture.tap,
-      anchors: [TourAnchorIds.learnBanner],
+      anchors: const [TourAnchorIds.learnBanner],
     );
   }
   if (view.learnPath && !view.learnChoice) {
     // Went back to the path, or put a whole book on it.
-    return const GuideCue(
-      text: 'Tik op de groene balk om verder te oefenen.',
+    return GuideCue(
+      text: tr('onboarding.guide_cues.tik-op-de-groene-balk-om'),
       gesture: GuideGesture.tap,
-      anchors: [TourAnchorIds.learnBanner],
+      anchors: const [TourAnchorIds.learnBanner],
     );
   }
   if (step == GuideStepId.single) {
-    return const GuideCue(
-      text: 'Een heel boek, les voor les. Of één hoofdstuk, gewoon tussendoor. '
-          'Tik op Eén hoofdstuk.',
+    return GuideCue(
+      text: tr('onboarding.guide_cues.een-heel-boek-les-voor-les'),
       gesture: GuideGesture.tap,
-      anchors: [TourAnchorIds.learnSingle],
+      anchors: const [TourAnchorIds.learnSingle],
     );
   }
-  return const GuideCue(
-    text: 'Tik op een boek, bijvoorbeeld Genesis. Dan zie je alle hoofdstukken.',
+  return GuideCue(
+    text: tr('onboarding.guide_cues.tik-op-een-boek-bijvoorbeeld-genesis'),
     gesture: GuideGesture.tap,
-    anchors: [TourAnchorIds.learnGenesis],
+    anchors: const [TourAnchorIds.learnGenesis],
   );
 }
 
 /// The one-time tip for a step the reader skipped, shown the next time they
 /// are on its screen.
 GuideCue tipFor(GuideStepId step) => switch (step) {
-  GuideStepId.mark => const GuideCue(
-    text: 'Tip: houd een vers ingedrukt om het te markeren of er een notitie '
-        'bij te schrijven.',
+  GuideStepId.mark => GuideCue(
+    text: tr('onboarding.guide_cues.tip-houd-een-vers-ingedrukt-om'),
     gesture: GuideGesture.longPress,
-    anchors: [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
+    anchors: const [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
   ),
-  GuideStepId.swipe => const GuideCue(
-    text: 'Tip: veeg over de tekst naar links voor commentaar, grondtekst en '
-        'de assistent bij dit hoofdstuk.',
+  GuideStepId.swipe => GuideCue(
+    text: tr('onboarding.guide_cues.tip-veeg-over-de-tekst-naar'),
     gesture: GuideGesture.swipeLeft,
-    anchors: [TourAnchorIds.readerText],
+    anchors: const [TourAnchorIds.readerText],
   ),
-  GuideStepId.ask => const GuideCue(
-    text: 'Tip: onder Assistent stel je een vraag over het hoofdstuk dat je '
-        'leest.',
+  GuideStepId.ask => GuideCue(
+    text: tr('onboarding.guide_cues.tip-onder-assistent-stel-je-een'),
     gesture: GuideGesture.tap,
-    anchors: [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
+    anchors: const [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
   ),
-  GuideStepId.study => const GuideCue(
-    text: 'Tip: houd een vers ingedrukt en kies Commentaar, Grondtekst of '
-        'Kruisverwijzingen voor de uitleg bij dat vers.',
+  GuideStepId.study => GuideCue(
+    text: tr('onboarding.guide_cues.tip-houd-een-vers-ingedrukt-en'),
     gesture: GuideGesture.longPress,
-    anchors: [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
+    anchors: const [TourAnchorIds.firstVerse, TourAnchorIds.readerText],
   ),
   // One tip for the whole part on the Studie tab: see [GuideStep.tip].
   GuideStepId.choose ||
   GuideStepId.single ||
   GuideStepId.chapter ||
-  GuideStepId.lesson => const GuideCue(
-    text: 'Tip: hier kun je ook één los hoofdstuk bestuderen. Je pad blijft '
-        'gewoon staan.',
+  GuideStepId.lesson => GuideCue(
+    text: tr('onboarding.guide_cues.tip-hier-kun-je-ook-een'),
     gesture: GuideGesture.tap,
-    anchors: [TourAnchorIds.learnBanner],
+    anchors: const [TourAnchorIds.learnBanner],
   ),
 };
 

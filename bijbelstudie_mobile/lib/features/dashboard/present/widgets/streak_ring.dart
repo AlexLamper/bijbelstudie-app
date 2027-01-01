@@ -10,6 +10,7 @@ import '../../../studies/present/studies_providers.dart';
 import '../../data/dashboard_models.dart';
 import '../streak_detail_sheet.dart';
 import 'home_header_actions.dart';
+import '../../../../i18n/i18n.dart';
 
 /// The header's streak button (`RETENTION_PLAN.md` §3.1): a pill with an
 /// orange flame and the number of days in a row.
@@ -60,8 +61,8 @@ class HomeStreakIndicator extends ConsumerWidget {
       final _ = store; // rebuild on change
       final target = cadence.weekGoalTarget;
       return _Tappable(
-        tooltip: 'Bekijk je weekdoel',
-        hint: 'Open uitleg over je weekdoel en weekoverzicht',
+        tooltip: tr('dashboard.widgets.streak_ring.bekijk-je-weekdoel'),
+        hint: tr('dashboard.widgets.streak_ring.open-uitleg-over-je-weekdoel-en'),
         onTap: () => showStreakDetailSheet(
           context,
           cadence: cadence,
@@ -78,17 +79,17 @@ class HomeStreakIndicator extends ConsumerWidget {
           icon: Icons.check_circle_outline,
           dormant: done <= 0,
           semanticsLabel:
-              '$done van $target ${target == 1 ? 'les' : 'lessen'} deze week',
+              tr('dashboard.widgets.streak_ring.van-deze-week', {'done': done, 'target': target, 'lessen': target == 1 ? tr('dashboard.widgets.streak_ring.les') : tr('dashboard.widgets.streak_ring.lessen')}),
         ),
       );
     }
 
     ref.watch(retentionStoreProvider);
     final thisWeek = ref.read(retentionStoreProvider.notifier).completionsThisWeek;
-    final days = serverStreak == 1 ? 'dag' : 'dagen';
+    final days = serverStreak == 1 ? tr('dashboard.widgets.streak_ring.dag') : tr('dashboard.widgets.streak_ring.dagen');
     return _Tappable(
-      tooltip: 'Bekijk je leesreeks',
-      hint: 'Open uitleg over je leesreeks en weekoverzicht',
+      tooltip: tr('dashboard.widgets.streak_ring.bekijk-je-leesreeks'),
+      hint: tr('dashboard.widgets.streak_ring.open-uitleg-over-je-leesreeks-en'),
       onTap: () => showStreakDetailSheet(
         context,
         cadence: cadence,
@@ -106,10 +107,10 @@ class HomeStreakIndicator extends ConsumerWidget {
         dormant: serverStreak <= 0,
         frozen: freezeHolding,
         semanticsLabel: freezeHolding
-            ? 'Reeks van $serverStreak $days, bevroren met een vriesdag'
+            ? tr('dashboard.widgets.streak_ring.reeks-van-bevroren-met-een-vriesdag', {'serverStreak': serverStreak, 'days': days})
             : (freezes > 0
-                  ? 'Reeks van $serverStreak $days, met een vriesdag gespaard'
-                  : 'Reeks van $serverStreak $days'),
+                  ? tr('dashboard.widgets.streak_ring.reeks-van-met-een-vriesdag-gespaard', {'serverStreak': serverStreak, 'days': days})
+                  : tr('dashboard.widgets.streak_ring.reeks-van', {'serverStreak': serverStreak, 'days': days})),
       ),
     );
   }

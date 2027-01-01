@@ -7,6 +7,7 @@
 // this build does not know, and neither may take the Start tab down.
 
 import '../../studies/data/enrollment_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// What the primary item points at. [other] is any kind this build does not
 /// know yet; it is rendered like a chapter (title, subtitle, bar, button).
@@ -47,7 +48,7 @@ class ResumeStep {
 
   final String label;
 
-  String get caption => 'Stap $index van $count · $label';
+  String get caption => tr('dashboard.resume_models.stap-van', {'index': index, 'count': count, 'label': label});
 
   /// Null for a step id this build does not render (an installed app must
   /// drop ids it does not know rather than guess), or for a malformed value.
@@ -96,8 +97,8 @@ class ResumeSchedule {
   /// zero lessons is on schedule, whatever the status says.
   String get label {
     final n = lessons;
-    if (status == ResumeScheduleStatus.onSchedule || n <= 0) return 'Op schema';
-    final unit = n == 1 ? 'les' : 'lessen';
+    if (status == ResumeScheduleStatus.onSchedule || n <= 0) return tr('dashboard.resume_models.op-schema');
+    final unit = n == 1 ? tr('dashboard.resume_models.les') : tr('dashboard.resume_models.lessen');
     return status == ResumeScheduleStatus.behind ? '$n $unit achter' : '$n $unit vooruit';
   }
 
@@ -170,10 +171,10 @@ class ResumeItem {
   final String? imageUrl;
 
   static String defaultCta(ResumeKind kind) => switch (kind) {
-    ResumeKind.study => 'Verder met de les',
-    ResumeKind.chapter => 'Verder lezen',
-    ResumeKind.start => 'Begin met lezen',
-    ResumeKind.other => 'Verder',
+    ResumeKind.study => tr('dashboard.resume_models.verder-met-de-les'),
+    ResumeKind.chapter => tr('dashboard.resume_models.verder-lezen'),
+    ResumeKind.start => tr('dashboard.resume_models.begin-met-lezen'),
+    ResumeKind.other => tr('dashboard.resume_models.verder'),
   };
 
   /// Null when the item has nothing to show (no title).

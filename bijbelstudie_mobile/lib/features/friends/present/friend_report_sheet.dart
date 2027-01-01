@@ -6,6 +6,7 @@ import '../../../core/ui/app_button.dart';
 import '../data/friend_models.dart';
 import '../data/friends_repository.dart';
 import 'friend_tap_target.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Melden" for one post, or for one reaction under it.
 ///
@@ -108,15 +109,14 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                _isComment ? 'Reactie melden' : 'Bericht melden',
+                _isComment ? tr('friends.friend_report_sheet.reactie-melden') : tr('friends.friend_report_sheet.bericht-melden'),
                 style: AppTheme.h2,
               ),
               const SizedBox(height: 6),
               Text(
                 who.isEmpty
-                    ? 'Wat is er mis? We kijken ernaar en de melder blijft anoniem.'
-                    : 'Wat is er mis met wat $who deelde? We kijken ernaar en de '
-                          'melder blijft anoniem.',
+                    ? tr('friends.friend_report_sheet.wat-is-er-mis-we-kijken')
+                    : tr('friends.friend_report_sheet.wat-is-er-mis-met-wat', {'who': who}),
                 style: AppTheme.meta,
               ),
               const SizedBox(height: 10),
@@ -136,9 +136,9 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
                 minLines: 2,
                 maxLines: 4,
                 maxLength: maxFriendReportNote,
-                decoration: const InputDecoration(
-                  labelText: 'Toelichting (niet verplicht)',
-                  hintText: 'Wat moeten we weten?',
+                decoration: InputDecoration(
+                  labelText: tr('friends.friend_report_sheet.toelichting-niet-verplicht'),
+                  hintText: tr('friends.friend_report_sheet.wat-moeten-we-weten'),
                 ),
               ),
               if (_error != null) ...[
@@ -153,7 +153,7 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
               ],
               const SizedBox(height: 12),
               AppButton(
-                label: 'Melden',
+                label: tr('friends.friend_report_sheet.melden'),
                 kind: _reason == null ? AppButtonKind.off : AppButtonKind.primary,
                 loading: _busy,
                 // No reason picked is nothing to send: the server refuses a
@@ -164,7 +164,7 @@ class _FriendReportSheetState extends ConsumerState<_FriendReportSheet> {
               const SizedBox(height: 4),
               TextButton(
                 onPressed: _busy ? null : () => Navigator.of(context).pop(),
-                child: const Text('Annuleren'),
+                child: Text(tr('friends.friend_report_sheet.annuleren')),
               ),
             ],
           ),

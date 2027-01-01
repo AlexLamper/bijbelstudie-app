@@ -8,6 +8,7 @@ import '../../notes/domain/note_models.dart';
 import '../../notes/present/notes_providers.dart';
 import 'read_screen.dart' show pendingVerseAnchorProvider;
 import 'reader_kit.dart';
+import '../../../i18n/i18n.dart';
 
 /// Opened by [showChapterMarksSheet] from the "N notities · N markeringen"
 /// line in the reader header (`_ChapterMarks` in `read_screen.dart`), which
@@ -56,7 +57,7 @@ class _ChapterMarksSheet extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const ReaderSheetHeader(title: 'Notities en markeringen'),
+            ReaderSheetHeader(title: tr('bible.chapter_marks_sheet.notities-en-markeringen')),
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
               child: Text(
@@ -67,10 +68,10 @@ class _ChapterMarksSheet extends ConsumerWidget {
             const RuleLine(),
             Flexible(
               child: entries.isEmpty
-                  ? const ReaderEmptyState(
-                      title: 'Niets meer om te tonen',
+                  ? ReaderEmptyState(
+                      title: tr('bible.chapter_marks_sheet.niets-meer-om-te-tonen'),
                       description:
-                          'De notities en markeringen van dit hoofdstuk zijn verwijderd.',
+                          tr('bible.chapter_marks_sheet.de-notities-en-markeringen-van-dit'),
                     )
                   : ListView.builder(
                       shrinkWrap: true,
@@ -109,7 +110,7 @@ class _MarkRow extends StatelessWidget {
     return Semantics(
       button: verse != null,
       label: verse != null
-          ? 'Ga naar ${note.reference}'
+          ? tr('bible.chapter_marks_sheet.ga-naar', {'reference': note.reference})
           : note.reference,
       child: RuleListTile(
         onTap: verse == null ? null : () => onJump(verse),

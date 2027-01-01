@@ -5,6 +5,7 @@ import '../../../../core/config/app_config.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_button.dart';
 import '../../../../core/ui/lucide_icon.dart';
+import '../../../../i18n/i18n.dart';
 
 Future<void> _open(String url) async {
   final uri = Uri.tryParse(url);
@@ -35,34 +36,26 @@ Widget buildUserDataInfoLink(BuildContext context) {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text('Hoe we met je gegevens omgaan', style: AppTheme.h2),
+                Text(tr('auth.widgets.user_data_info_link.hoe-we-met-je-gegevens-omgaan'), style: AppTheme.h2),
                 const SizedBox(height: 10),
                 Text(
-                  'Bij het inloggen of registreren gebruiken we alleen gegevens die '
-                  'nodig zijn om je account te laten werken, zoals je naam, e-mailadres '
-                  'en inloggegevens.\n\n'
-                  'Je gegevens worden via beveiligde verbindingen verzonden en we delen '
-                  'ze niet voor advertenties zonder jouw toestemming.\n\n'
-                  'Je kunt je account op elk moment zelf verwijderen in de app, via '
-                  'Profiel → Account verwijderen. Dat verwijdert je account en je '
-                  'gegevens volgens ons privacybeleid. Lukt het niet, dan kun je ons '
-                  'bereiken via info@bijbelstudie.io.',
+                  tr('auth.widgets.user_data_info_link.bij-het-inloggen-of-registreren-gebruiken'),
                   style: AppTheme.body,
                 ),
                 const SizedBox(height: 14),
                 Divider(height: 1, color: AppTheme.rule),
                 _LegalLink(
-                  label: 'Lees het privacybeleid',
+                  label: tr('auth.widgets.user_data_info_link.lees-het-privacybeleid'),
                   url: AppConfig.privacyPolicyUrl,
                 ),
                 Divider(height: 1, color: AppTheme.rule),
                 _LegalLink(
-                  label: 'Lees de algemene voorwaarden',
+                  label: tr('auth.widgets.user_data_info_link.lees-de-algemene-voorwaarden'),
                   url: AppConfig.termsOfServiceUrl,
                 ),
                 const SizedBox(height: 8),
                 AppButton(
-                  label: 'Sluiten',
+                  label: tr('auth.widgets.user_data_info_link.sluiten'),
                   kind: AppButtonKind.secondary,
                   onPressed: () => Navigator.of(dialogContext).pop(),
                 ),
@@ -77,7 +70,7 @@ Widget buildUserDataInfoLink(BuildContext context) {
         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
       ),
       child: Text(
-        'Meer over gegevensgebruik',
+        tr('auth.widgets.user_data_info_link.meer-over-gegevensgebruik'),
         style: theme.textTheme.bodySmall?.copyWith(
           fontSize: 12,
           color: AppTheme.inkMuted,

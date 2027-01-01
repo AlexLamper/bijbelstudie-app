@@ -6,6 +6,7 @@ import '../../../core/config/preview_config.dart';
 import '../../auth/present/auth_controller.dart';
 import 'friend_models.dart';
 import 'friends_failure.dart';
+import '../../../i18n/i18n.dart';
 
 /// Whether a kring action landed, with the server's own Dutch line.
 class FriendActionResult {
@@ -221,7 +222,7 @@ class FriendsRepository {
   /// when it did not land - this is the one call where silence would leave the
   /// reader wondering.
   Future<FriendActionResult> invite({String? code, String? userId, String source = 'code'}) async {
-    if (PreviewConfig.enabled) return const FriendActionResult(true, 'Verzoek verstuurd.');
+    if (PreviewConfig.enabled) return FriendActionResult(true, tr('friends.friends_repository.verzoek-verstuurd'));
     try {
       final response = await _apiClient.dio.post(
         '/friends/requests',
@@ -233,13 +234,13 @@ class FriendsRepository {
       );
       final data = response.data;
       final message = data is Map && data['message'] is String ? data['message'] as String : null;
-      return FriendActionResult(true, message ?? 'Verzoek verstuurd.');
+      return FriendActionResult(true, message ?? tr('friends.friends_repository.verzoek-verstuurd'));
     } on DioException catch (e) {
       final data = e.response?.data;
       final message = data is Map && data['message'] is String ? data['message'] as String : null;
-      return FriendActionResult(false, message ?? 'Dat lukte niet. Probeer het zo nog eens.');
+      return FriendActionResult(false, message ?? tr('friends.friends_repository.dat-lukte-niet-probeer-het-zo'));
     } catch (_) {
-      return const FriendActionResult(false, 'Dat lukte niet. Probeer het zo nog eens.');
+      return FriendActionResult(false, tr('friends.friends_repository.dat-lukte-niet-probeer-het-zo'));
     }
   }
 
@@ -285,13 +286,13 @@ class FriendsRepository {
   /// in its own message, which is passed through rather than reworded.
   Future<FriendActionResult> unblockFriend(String userId) async {
     if (PreviewConfig.enabled) {
-      return const FriendActionResult(true, 'Blokkering opgeheven.');
+      return FriendActionResult(true, tr('friends.friends_repository.blokkering-opgeheven'));
     }
     try {
       final response = await _apiClient.dio.delete('/friends/$userId/block');
       return FriendActionResult(
         true,
-        friendsServerMessage(response.data) ?? 'Blokkering opgeheven.',
+        friendsServerMessage(response.data) ?? tr('friends.friends_repository.blokkering-opgeheven'),
       );
     } on DioException catch (e) {
       return FriendActionResult(
@@ -337,12 +338,12 @@ class FriendsRepository {
     if (update.isEmpty) {
       // Nothing to write. Saying so without a round trip is the same outcome,
       // sooner, and keeps a no-op tap off the network.
-      return const FriendSettingsResult(ok: true, message: 'Niets gewijzigd.');
+      return FriendSettingsResult(ok: true, message: tr('friends.friends_repository.niets-gewijzigd'));
     }
     if (PreviewConfig.enabled) {
-      return const FriendSettingsResult(
+      return FriendSettingsResult(
         ok: true,
-        message: 'Opgeslagen.',
+        message: tr('friends.friends_repository.opgeslagen'),
         settings: FriendSettings.empty,
       );
     }
@@ -351,7 +352,7 @@ class FriendsRepository {
       final data = response.data;
       return FriendSettingsResult(
         ok: true,
-        message: friendsServerMessage(data) ?? 'Opgeslagen.',
+        message: friendsServerMessage(data) ?? tr('friends.friends_repository.opgeslagen'),
         settings: data is Map<String, dynamic> ? FriendSettings.fromJson(data) : null,
       );
     } on DioException catch (e) {
@@ -502,7 +503,7 @@ class FriendsRepository {
     final trimmed =
         text.length > maxFriendReportNote ? text.substring(0, maxFriendReportNote) : text;
     if (PreviewConfig.enabled) {
-      return const FriendActionResult(true, 'Bedankt. We kijken ernaar.');
+      return FriendActionResult(true, tr('friends.friends_repository.bedankt-we-kijken-ernaar'));
     }
     try {
       final response = await _apiClient.dio.post(
@@ -515,7 +516,7 @@ class FriendsRepository {
       );
       return FriendActionResult(
         true,
-        friendsServerMessage(response.data) ?? 'Bedankt. We kijken ernaar.',
+        friendsServerMessage(response.data) ?? tr('friends.friends_repository.bedankt-we-kijken-ernaar'),
       );
     } on DioException catch (e) {
       return FriendActionResult(
@@ -676,13 +677,13 @@ class FriendsRepository {
     if (trimmed.isEmpty && ref.isEmpty) {
       // The server answers 400 EMPTY_POST for this; saying so without a round
       // trip is the same sentence, sooner.
-      return const FriendShareResult(
+      return FriendShareResult(
         ok: false,
-        message: 'Een bericht heeft tekst of een verwijzing nodig.',
+        message: tr('friends.friends_repository.een-bericht-heeft-tekst-of-een'),
       );
     }
     if (PreviewConfig.enabled) {
-      return const FriendShareResult(ok: true, message: 'Gedeeld met je vriendenkring.');
+      return FriendShareResult(ok: true, message: tr('friends.friends_repository.gedeeld-met-je-vriendenkring'));
     }
 
     try {
@@ -701,7 +702,7 @@ class FriendsRepository {
           : null;
       return FriendShareResult(
         ok: true,
-        message: friendsServerMessage(data) ?? 'Gedeeld met je vriendenkring.',
+        message: friendsServerMessage(data) ?? tr('friends.friends_repository.gedeeld-met-je-vriendenkring'),
         post: post,
       );
     } on DioException catch (e) {

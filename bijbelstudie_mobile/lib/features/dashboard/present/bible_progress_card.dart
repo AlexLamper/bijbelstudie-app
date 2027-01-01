@@ -10,6 +10,7 @@ import '../../auth/present/auth_controller.dart';
 import '../../profile/domain/bible_progress.dart';
 import '../data/bible_progress_seen_store.dart';
 import '../domain/bible_milestones.dart';
+import '../../../i18n/i18n.dart';
 
 /// "Je Bijbel" on Start, under the tekst van de dag: the share of all 1189
 /// chapters read and a GitHub-style grid of the 66 books (one square cell
@@ -91,9 +92,7 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
     // One screen-reader stop for the whole card; the 66 cells are decoration.
     return Semantics(
       button: true,
-      label: 'Je Bijbel, ${formatBiblePercent(p.percent)} van alle hoofdstukken gelezen. '
-          '${p.booksCompleted} van ${p.booksTotal} boeken gelezen'
-          '${inProgress > 0 ? ', $inProgress bezig' : ''}.',
+      label: tr('dashboard.bible_progress_card.je-bijbel-van-alle-hoofdstukken-gelezen', {'percent': formatBiblePercent(p.percent), 'booksCompleted': p.booksCompleted, 'booksTotal': p.booksTotal, 'inProgress': inProgress > 0 ? tr('dashboard.bible_progress_card.bezig', {'inProgress': inProgress}) : ''}),
       onTap: _open,
       excludeSemantics: true,
       child: AppTile(
@@ -124,9 +123,9 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
             crossAxisAlignment: CrossAxisAlignment.baseline,
             textBaseline: TextBaseline.alphabetic,
             children: [
-              Expanded(child: Text('Je Bijbel', style: AppTheme.h3)),
+              Expanded(child: Text(tr('dashboard.bible_progress_card.je-bijbel'), style: AppTheme.h3)),
               Text(
-                '${p.booksCompleted} van ${p.booksTotal} boeken',
+                tr('dashboard.bible_progress_card.van-boeken', {'booksCompleted': p.booksCompleted, 'booksTotal': p.booksTotal}),
                 style: AppTheme.small.copyWith(fontFeatures: const [FontFeature.tabularFigures()]),
               ),
             ],
@@ -166,7 +165,7 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
             child: Row(
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
-                Text('Minder', style: AppTheme.small),
+                Text(tr('dashboard.bible_progress_card.minder'), style: AppTheme.small),
                 const SizedBox(width: 3),
                 for (final c in palette.steps)
                   Container(
@@ -176,7 +175,7 @@ class _BibleProgressCardState extends ConsumerState<BibleProgressCard>
                     decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(3)),
                   ),
                 const SizedBox(width: 6),
-                Text('Meer', style: AppTheme.small),
+                Text(tr('dashboard.bible_progress_card.meer'), style: AppTheme.small),
               ],
             ),
           ),

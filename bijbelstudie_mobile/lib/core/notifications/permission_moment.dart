@@ -7,6 +7,7 @@ import 'notification_service.dart';
 import 'retention_store.dart';
 import 'social_notifications_store.dart';
 import 'social_push.dart';
+import '../../i18n/i18n.dart';
 
 /// The earned moments at which the app may ask for notification permission
 /// (`AVATAR_NOTIFICATIONS_PLAN.md` §7).
@@ -46,31 +47,28 @@ extension PermissionMomentCopy on PermissionMoment {
   String get lead {
     switch (this) {
       case PermissionMoment.firstLesson:
-        return 'Je eerste les zit erop.';
+        return tr('core.notifications.permission_moment.je-eerste-les-zit-erop');
       case PermissionMoment.chaptersRead:
-        return 'Je hebt net je derde hoofdstuk gelezen.';
+        return tr('core.notifications.permission_moment.je-hebt-net-je-derde-hoofdstuk');
       case PermissionMoment.firstStreak:
-        return 'Twee dagen op rij - mooi.';
+        return tr('core.notifications.permission_moment.twee-dagen-op-rij-mooi');
       case PermissionMoment.firstMilestone:
-        return 'Je hebt iets bereikt.';
+        return tr('core.notifications.permission_moment.je-hebt-iets-bereikt');
       case PermissionMoment.socialFirstFriend:
-        return 'Je kring wordt groter.';
+        return tr('core.notifications.permission_moment.je-kring-wordt-groter');
     }
   }
 
   /// The question under [lead]. Only the vriendenkring moment asks something
   /// else: it is not about a studiedag.
   String get question => this == PermissionMoment.socialFirstFriend
-      ? 'Wil je het weten als er iets gebeurt in je kring?'
-      : 'Wil je een rustig zetje op je studiedag?';
+      ? tr('core.notifications.permission_moment.wil-je-het-weten-als-er')
+      : tr('core.notifications.permission_moment.wil-je-een-rustig-zetje-op');
 
   /// The paragraph under [question].
   String get explanation => this == PermissionMoment.socialFirstFriend
-      ? 'Dan laten we je weten wie je kring in wil, en wanneer iemand op je '
-          'bericht reageert. Niets anders, en je zet het met één tik weer uit.'
-      : "We sturen je hooguit één herinnering per dag, op het moment dat jij "
-          "kiest - nooit 's avonds laat, nooit als je die dag al bezig bent "
-          "geweest. Je zet het met één tik weer uit.";
+      ? tr('core.notifications.permission_moment.dan-laten-we-je-weten-wie')
+      : tr('core.notifications.permission_moment.we-sturen-je-hooguit-een-herinnering');
 }
 
 /// Whether [moment] has actually happened yet, from what the store knows.
@@ -302,8 +300,8 @@ class NotificationPermissionSheet extends StatelessWidget {
                   Expanded(
                     child: OutlinedButton(
                       onPressed: () => Navigator.of(context).pop(false),
-                      child: const Text(
-                        'Nu niet',
+                      child: Text(
+                        tr('core.notifications.permission_moment.nu-niet'),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                       ),
@@ -313,8 +311,8 @@ class NotificationPermissionSheet extends StatelessWidget {
                   Expanded(
                     child: FilledButton(
                       onPressed: () => Navigator.of(context).pop(true),
-                      child: const Text(
-                        'Herinner me',
+                      child: Text(
+                        tr('core.notifications.permission_moment.herinner-me'),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                       ),

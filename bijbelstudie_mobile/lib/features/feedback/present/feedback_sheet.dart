@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/app_button.dart';
 import '../../auth/present/auth_controller.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/feedback` on the website, as a sheet.
 ///
@@ -37,11 +38,11 @@ class _FeedbackForm extends ConsumerStatefulWidget {
 }
 
 class _FeedbackFormState extends ConsumerState<_FeedbackForm> {
-  static const _categories = {
-    'bug': 'Er gaat iets mis',
-    'feature': 'Idee of verzoek',
-    'praise': 'Compliment',
-    'other': 'Iets anders',
+  static final _categories = {
+    'bug': tr('feedback.feedback_sheet.er-gaat-iets-mis'),
+    'feature': tr('feedback.feedback_sheet.idee-of-verzoek'),
+    'praise': tr('feedback.feedback_sheet.compliment'),
+    'other': tr('feedback.feedback_sheet.iets-anders'),
   };
 
   final _controller = TextEditingController();
@@ -70,13 +71,13 @@ class _FeedbackFormState extends ConsumerState<_FeedbackForm> {
       if (!mounted) return;
       Navigator.of(context).pop();
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Bedankt voor je feedback.')),
+        SnackBar(content: Text(tr('feedback.feedback_sheet.bedankt-voor-je-feedback'))),
       );
     } on DioException {
       if (!mounted) return;
       setState(() => _sending = false);
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Versturen mislukt. Probeer het opnieuw.')),
+        SnackBar(content: Text(tr('feedback.feedback_sheet.versturen-mislukt-probeer-het-opnieuw'))),
       );
     }
   }
@@ -106,9 +107,9 @@ class _FeedbackFormState extends ConsumerState<_FeedbackForm> {
                 ),
               ),
             ),
-            Text('Feedback', style: AppTheme.h1),
+            Text(tr('feedback.feedback_sheet.feedback'), style: AppTheme.h1),
             const SizedBox(height: 2),
-            Text('Wat werkt goed, en wat niet? We lezen alles.', style: AppTheme.meta),
+            Text(tr('feedback.feedback_sheet.wat-werkt-goed-en-wat-niet'), style: AppTheme.meta),
             const SizedBox(height: 16),
             Wrap(
               spacing: 8,
@@ -130,7 +131,7 @@ class _FeedbackFormState extends ConsumerState<_FeedbackForm> {
               autofocus: true,
               style: AppTheme.body.copyWith(height: 1.55, color: AppTheme.ink),
               decoration: InputDecoration(
-                hintText: 'Je bericht…',
+                hintText: tr('feedback.feedback_sheet.je-bericht'),
                 filled: true,
                 fillColor: AppTheme.surface,
                 contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
@@ -145,7 +146,7 @@ class _FeedbackFormState extends ConsumerState<_FeedbackForm> {
               builder: (context, value, _) {
                 final empty = value.text.trim().isEmpty;
                 return AppButton(
-                  label: 'Versturen',
+                  label: tr('feedback.feedback_sheet.versturen'),
                   kind: empty ? AppButtonKind.off : AppButtonKind.primary,
                   loading: _sending,
                   onPressed: empty || _sending ? null : _send,

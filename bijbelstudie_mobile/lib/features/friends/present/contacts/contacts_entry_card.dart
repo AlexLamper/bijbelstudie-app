@@ -5,6 +5,7 @@ import '../../../../core/theme/app_theme.dart';
 import '../../../../core/ui/app_widgets.dart';
 import 'connect_contacts_button.dart';
 import 'contact_discovery_providers.dart';
+import '../../../../i18n/i18n.dart';
 
 /// A second, compact entry point into contact matching, for a page that has no
 /// room for [ConnectContactsButton].
@@ -54,7 +55,7 @@ class ContactsEntryCard extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Vind je vrienden',
+                  tr('friends.contacts.contacts_entry_card.vind-je-vrienden'),
                   style: AppTheme.bodyStrong.copyWith(fontSize: 14, color: scheme.onSurface),
                 ),
                 const SizedBox(height: 4),

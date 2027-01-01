@@ -1,4 +1,5 @@
 import 'notification_service.dart' show NotifType, RenderedVariant;
+import '../../i18n/i18n.dart';
 
 /// One un-personalised line. Tokens are `{study} {lesson} {streak} {name}
 /// {book} {done} {target} {n} {verse} {reference}` (`RETENTION_PLAN.md` §5).
@@ -44,31 +45,31 @@ RenderedVariant renderVariant(
 
   final safe = pool.firstWhere(
     (t) => t.isTokenFree,
-    orElse: () => const VariantTemplate('fallback', 'Even tijd voor het Woord',
-        'Een paar minuten is genoeg.'),
+    orElse: () => VariantTemplate('fallback', tr('core.notifications.notification_copy.even-tijd-voor-het-woord'),
+        tr('core.notifications.notification_copy.een-paar-minuten-is-genoeg')),
   );
   return RenderedVariant(variantId: safe.id, title: safe.title, body: safe.body);
 }
 
 /// The milestones' words. The daily ones are built from facts, in
 /// `daily_slots.dart`.
-const Map<NotifType, List<VariantTemplate>> notificationCopy = {
+final Map<NotifType, List<VariantTemplate>> notificationCopy = {
   NotifType.milestone: [
-    VariantTemplate('ms1', '{streak} dagen op rij',
-        'Een mooie gewoonte aan het worden. Blijf zoals je bezig bent.'),
-    VariantTemplate('ms2', 'Een week volgehouden',
-        '7 dagen met het Woord. Iets om even bij stil te staan.'),
-    VariantTemplate('ms3', '14 dagen',
-        "Twee weken trouw. 'Laten wij niet moede worden in het goeddoen.'"),
-    VariantTemplate('ms4', '30 dagen',
-        'Een maand lang elke dag even stil. Knap gedaan, {name}.'),
-    VariantTemplate('ms5', '{study} afgerond',
-        'Je hebt de laatste les gedaan. Neem de tijd om terug te kijken.'),
-    VariantTemplate('ms6', '{book} uitgelezen',
-        '{book} helemaal doorgelezen. Op naar het volgende boek.'),
-    VariantTemplate('ms7', '100 dagen',
-        'Honderd dagen. Wat klein begon, is nu een vast deel van je dag.'),
-    VariantTemplate('ms8', 'Nieuwe beloning verdiend',
-        'Er staat een nieuwe mijlpaal op je profiel.'),
+    VariantTemplate('ms1', tr('core.notifications.notification_copy.dagen-op-rij'),
+        tr('core.notifications.notification_copy.een-mooie-gewoonte-aan-het-worden')),
+    VariantTemplate('ms2', tr('core.notifications.notification_copy.een-week-volgehouden'),
+        tr('core.notifications.notification_copy.7-dagen-met-het-woord-iets')),
+    VariantTemplate('ms3', tr('core.notifications.notification_copy.14-dagen'),
+        tr('core.notifications.notification_copy.twee-weken-trouw-laten-wij-niet')),
+    VariantTemplate('ms4', tr('core.notifications.notification_copy.30-dagen'),
+        tr('core.notifications.notification_copy.een-maand-lang-elke-dag-even')),
+    VariantTemplate('ms5', tr('core.notifications.notification_copy.afgerond'),
+        tr('core.notifications.notification_copy.je-hebt-de-laatste-les-gedaan')),
+    VariantTemplate('ms6', tr('core.notifications.notification_copy.uitgelezen'),
+        tr('core.notifications.notification_copy.helemaal-doorgelezen-op-naar-het-volgende')),
+    VariantTemplate('ms7', tr('core.notifications.notification_copy.100-dagen'),
+        tr('core.notifications.notification_copy.honderd-dagen-wat-klein-begon-is')),
+    VariantTemplate('ms8', tr('core.notifications.notification_copy.nieuwe-beloning-verdiend'),
+        tr('core.notifications.notification_copy.er-staat-een-nieuwe-mijlpaal-op')),
   ],
 };

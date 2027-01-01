@@ -9,6 +9,7 @@ import '../domain/price_framing.dart';
 import 'paywall_route.dart';
 import 'premium_controller.dart';
 import 'pro_access_provider.dart';
+import '../../../i18n/i18n.dart';
 
 /// Mirrors components/pricing/UpgradePrompt.tsx.
 ///
@@ -170,7 +171,7 @@ class _UpgradePromptState extends ConsumerState<UpgradePrompt> {
                 const SizedBox(height: 14),
               ],
               SiteButton(
-                label: widget.cta ?? 'Bekijk Pro',
+                label: widget.cta ?? tr('premium.upgrade_prompt.bekijk-pro'),
                 expand: false,
                 height: 36,
                 onPressed: _handleTap,
@@ -207,9 +208,9 @@ class _PriceBlock extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final billedLabel = '${yearlyProduct.priceString} per jaar';
+    final billedLabel = tr('premium.upgrade_prompt.per-jaar', {'priceString': yearlyProduct.priceString});
     final perWeekLabel =
-        '${PriceFraming.yearlyPerWeek(yearlyProduct)} per week, in één keer per jaar gefactureerd';
+        tr('premium.upgrade_prompt.per-week-in-een-keer-per', {'yearlyProduct': PriceFraming.yearlyPerWeek(yearlyProduct)});
     final weekly = weeklyProduct;
     final discountPercent =
         weekly != null ? PriceFraming.annualDiscountVsWeekly(weekly, yearlyProduct) : null;
@@ -217,7 +218,7 @@ class _PriceBlock extends StatelessWidget {
     return Column(
       children: [
         if (discountPercent != null) ...[
-          SiteBadge.lapis('$discountPercent% goedkoper'),
+          SiteBadge.lapis(tr('premium.upgrade_prompt.goedkoper', {'discountPercent': discountPercent})),
           const SizedBox(height: 6),
         ],
         Text(
@@ -248,9 +249,9 @@ class _WeeklyPriceLine extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     AppTheme.dependOn(context);
-    final price = '${weeklyProduct.priceString} per week';
+    final price = tr('premium.upgrade_prompt.per-week', {'priceString': weeklyProduct.priceString});
     return Text(
-      trialLabel != null ? '$trialLabel gratis, daarna $price' : price,
+      trialLabel != null ? tr('premium.upgrade_prompt.gratis-daarna', {'trialLabel': trialLabel, 'price': price}) : price,
       textAlign: TextAlign.center,
       style: AppTheme.bodyStrong.copyWith(fontSize: 15, color: AppTheme.ink),
     );

@@ -6,6 +6,7 @@ import '../../../core/data/bible_books.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/ui/lucide_icon.dart';
 import 'studies_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// Every bible book at once, in six canon groups.
 ///
@@ -71,7 +72,7 @@ class _AppBar extends StatelessWidget {
         children: [
           Semantics(
             button: true,
-            label: 'Terug',
+            label: tr('studies.book_overview_screen.terug'),
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: () => context.pop(),
@@ -91,14 +92,14 @@ class _AppBar extends StatelessWidget {
                 Semantics(
                   header: true,
                   child: Text(
-                    'Alle studies',
+                    tr('studies.book_overview_screen.alle-studies'),
                     style: AppTheme.displayTitle.copyWith(
                       fontWeight: FontWeight.w600,
                     ),
                   ),
                 ),
                 Text(
-                  '${BibleBooks.all.length} boeken · $started begonnen',
+                  tr('studies.book_overview_screen.boeken-begonnen', {'all': BibleBooks.all.length, 'started': started}),
                   style: AppTheme.caption.copyWith(
                     fontSize: 11.5,
                     color: AppTheme.inkFaint,
@@ -110,7 +111,7 @@ class _AppBar extends StatelessWidget {
           const SizedBox(width: 14),
           Semantics(
             button: true,
-            label: 'Zoeken',
+            label: tr('studies.book_overview_screen.zoeken'),
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: () => context.push('/search'),
@@ -168,11 +169,11 @@ class _Legend extends StatelessWidget {
       ),
       child: Row(
         children: [
-          entry(AppTheme.teal, 'afgerond'),
+          entry(AppTheme.teal, tr('studies.book_overview_screen.afgerond')),
           const SizedBox(width: 14),
-          entry(AppTheme.tealSoft, 'bezig'),
+          entry(AppTheme.tealSoft, tr('studies.book_overview_screen.bezig')),
           const SizedBox(width: 14),
-          entry(AppTheme.paperSunken, 'nog niet', outlined: true),
+          entry(AppTheme.paperSunken, tr('studies.book_overview_screen.nog-niet'), outlined: true),
         ],
       ),
     );
@@ -199,7 +200,7 @@ class _Group extends StatelessWidget {
               Text(group.label.toUpperCase(), style: AppTheme.groupLabel),
               const SizedBox(width: 9),
               Text(
-                '${group.books.length} boeken',
+                tr('studies.book_overview_screen.boeken', {'books': group.books.length}),
                 style: AppTheme.caption.copyWith(
                   fontSize: 11.5,
                   fontWeight: FontWeight.w500,
@@ -297,8 +298,8 @@ class _BookTile extends ConsumerWidget {
   }
 
   static String _statusLabel(BookProgress status) => switch (status) {
-    BookProgress.done => 'afgerond',
-    BookProgress.started => 'bezig',
-    BookProgress.none => 'nog niet begonnen',
+    BookProgress.done => tr('studies.book_overview_screen.afgerond'),
+    BookProgress.started => tr('studies.book_overview_screen.bezig'),
+    BookProgress.none => tr('studies.book_overview_screen.nog-niet-begonnen'),
   };
 }

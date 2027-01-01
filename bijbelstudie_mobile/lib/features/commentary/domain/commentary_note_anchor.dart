@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import '../../../i18n/i18n.dart';
 
 /// Where in a commentary a note was written, encoded so it survives the trip
 /// through the notes API and back.
@@ -101,7 +102,7 @@ class CommentaryNoteAnchor {
 
   /// "Inleiding" or "Vers 3", the same two labels the commentary pane pills its
   /// entries with, so the note names the spot the way the reader saw it.
-  String get sectionLabel => section == 0 ? 'Inleiding' : 'Vers $section';
+  String get sectionLabel => section == 0 ? tr('commentary.commentary_note_anchor.inleiding') : tr('commentary.commentary_note_anchor.vers', {'section': section});
 
   /// Where the note points, for a sheet header: "Genesis 1 - Vers 3".
   String get reference => '$book $chapter - $sectionLabel';

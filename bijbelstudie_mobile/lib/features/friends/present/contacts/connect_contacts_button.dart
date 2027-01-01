@@ -6,6 +6,7 @@ import '../../../../core/ui/app_button.dart';
 import '../../../../core/ui/lucide_icon.dart';
 import 'contact_discovery_providers.dart';
 import 'contact_matches_screen.dart';
+import '../../../../i18n/i18n.dart';
 
 /// "Verbind Contacten": the card at the top of Vriendenkring, and the one
 /// route to the OS contacts prompt.
@@ -35,11 +36,11 @@ import 'contact_matches_screen.dart';
 /// Version 2 (contact alerts and "Nodig uit"): names are now read - for the
 /// invite list, on the phone only - and the hashes are kept to say when a
 /// contact joins. The website's /privacybeleid says the same at length.
-const contactsDisclosureLines = [
-  'We lezen namen, nummers en e-mailadressen uit je contacten. Namen blijven altijd op je telefoon.',
-  'Naar onze server gaan alleen versleutelde codes van nummers en e-mailadressen, nooit de nummers zelf.',
-  'We bewaren die codes om je te laten weten als iemand uit je contacten lid wordt. Uitzetten of wissen kan in Instellingen.',
-  'Wie jouw e-mailadres in zijn contacten heeft, kan jou dan ook vinden. Ook dat zet je uit in Instellingen.',
+final contactsDisclosureLines = [
+  tr('friends.contacts.connect_contacts_button.we-lezen-namen-nummers-en-e'),
+  tr('friends.contacts.connect_contacts_button.naar-onze-server-gaan-alleen-versleutelde'),
+  tr('friends.contacts.connect_contacts_button.we-bewaren-die-codes-om-je'),
+  tr('friends.contacts.connect_contacts_button.wie-jouw-e-mailadres-in-zijn'),
 ];
 
 /// [contactsDisclosureLines] as the quiet text under a "verbind contacten"
@@ -97,7 +98,7 @@ class ConnectContactsButton extends StatelessWidget {
 
   final VoidCallback onPressed;
 
-  static const label = 'Verbind Contacten';
+  static final label = tr('friends.contacts.connect_contacts_button.verbind-contacten');
 
   @override
   Widget build(BuildContext context) {

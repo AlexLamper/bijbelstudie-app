@@ -23,6 +23,7 @@ import 'friends_error_card.dart';
 import 'friends_kring_tab.dart';
 import 'friends_people_tab.dart';
 import 'friends_providers.dart';
+import '../../../i18n/i18n.dart';
 
 /// `/vriendenkring` - one scrolling page: the faces of the kring, "Mensen die
 /// je misschien kent" with the way to connect the contacts, then the feed. Any
@@ -130,11 +131,11 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
 
     return Scaffold(
       appBar: FriendsHeader(
-        title: 'Vriendenkring',
+        title: tr('friends.friends_screen.vriendenkring'),
         actions: [
           if (tab != 2)
             FriendsIconButton(
-              tooltip: 'Zoek mensen',
+              tooltip: tr('friends.friends_screen.zoek-mensen'),
               icon: LucideIcons.search,
               size: 22,
               color: AppTheme.ink,
@@ -142,7 +143,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
             ),
         ],
         below: _UnderlinedTabs(
-          labels: const ['Overzicht', 'Je vrienden', 'Ontdek'],
+          labels: [tr('friends.friends_screen.overzicht'), tr('friends.friends_screen.je-vrienden'), tr('friends.friends_screen.ontdek')],
           selected: tab,
           onChanged: _show,
         ),
@@ -174,7 +175,7 @@ class _FriendsScreenState extends ConsumerState<FriendsScreen> {
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 2),
                       child: Text(
-                        'Liever zonder je contacten? Nodig iemand uit met je link of code.',
+                        tr('friends.friends_screen.liever-zonder-je-contacten-nodig-iemand'),
                         style: AppTheme.meta,
                       ),
                     ),
@@ -297,7 +298,7 @@ class _PeopleYouMayKnow extends ConsumerWidget {
               Padding(
                 padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
                 child: Text(
-                  'Contacten zoeken is nu niet beschikbaar.',
+                  tr('friends.friends_screen.contacten-zoeken-is-nu-niet-beschikbaar'),
                   style: AppTheme.caption.copyWith(fontSize: 13),
                 ),
               ),
@@ -322,9 +323,9 @@ class _PeopleYouMayKnow extends ConsumerWidget {
           if (!connected) ...[
             // Short on purpose now that the card under it carries the
             // disclosure: two paragraphs of explaining read as a warning.
-            const FriendsHeading(
-              'Vind je vrienden',
-              description: 'Zie wie je al kent. Je kiest zelf wie je uitnodigt.',
+            FriendsHeading(
+              tr('friends.friends_screen.vind-je-vrienden'),
+              description: tr('friends.friends_screen.zie-wie-je-al-kent-je'),
             ),
             const SizedBox(height: 12),
             ConnectContactsButton(onPressed: onConnect),
@@ -356,7 +357,7 @@ class _RescanButton extends ConsumerWidget {
       children: [
         const SizedBox(height: 6),
         AppButton(
-          label: 'Contacten opnieuw doorzoeken',
+          label: tr('friends.friends_screen.contacten-opnieuw-doorzoeken'),
           kind: AppButtonKind.text,
           size: AppButtonSize.small,
           leadingWidget: LucideIcon(LucideIcons.refreshCw, size: 15, color: AppTheme.tealStrong),
@@ -391,9 +392,9 @@ class _FirstFriends extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const FriendsHeading(
-            'In je contacten',
-            description: 'Wie je kent en BijbelStudie al gebruikt.',
+          FriendsHeading(
+            tr('friends.friends_screen.in-je-contacten'),
+            description: tr('friends.friends_screen.wie-je-kent-en-bijbelstudie-al'),
           ),
           const SizedBox(height: 10),
           if (contacts.isEmpty)
@@ -401,9 +402,8 @@ class _FirstFriends extends ConsumerWidget {
               padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
               child: Text(
                 alertsOn
-                    ? 'Nog niemand uit je contacten gevonden. Komt er iemand bij die vindbaar '
-                          'is, dan krijg je een melding.'
-                    : 'Nog niemand uit je contacten gevonden.',
+                    ? tr('friends.friends_screen.nog-niemand-uit-je-contacten-gevonden')
+                    : tr('friends.friends_screen.nog-niemand-uit-je-contacten-gevonden-2'),
                 style: AppTheme.caption.copyWith(fontSize: 13, height: 1.45),
               ),
             )
@@ -441,7 +441,7 @@ class _IncomingRequests extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          FriendsHeading('Verzoeken (${incoming.length})'),
+          FriendsHeading(tr('friends.friends_screen.verzoeken', {'incoming': incoming.length})),
           const SizedBox(height: 10),
           _RequestGroup(rows: incoming, incoming: true),
         ],
@@ -529,8 +529,7 @@ class _Feed extends ConsumerWidget {
       return AppCard(
         padding: const EdgeInsets.all(20),
         child: Text(
-          'Nog niets te zien in je kring. Zodra iemand een studie afrondt of '
-          'een tekst bewaart, staat het hier.',
+          tr('friends.friends_screen.nog-niets-te-zien-in-je'),
           textAlign: TextAlign.center,
           style: AppTheme.meta,
         ),
@@ -558,10 +557,10 @@ class _LoadMoreButton extends StatelessWidget {
       children: [
         SiteOutlineButton(
           label: feed.loadingMore
-              ? 'Laden...'
+              ? tr('friends.friends_screen.laden')
               : feed.loadMoreFailed
-              ? 'Opnieuw proberen'
-              : 'Meer laden',
+              ? tr('friends.friends_screen.opnieuw-proberen')
+              : tr('friends.friends_screen.meer-laden'),
           icon: feed.loadMoreFailed ? Icons.refresh : null,
           height: 44,
           onPressed: feed.loadingMore ? null : onLoadMore,
@@ -569,7 +568,7 @@ class _LoadMoreButton extends StatelessWidget {
         if (feed.loadMoreFailed) ...[
           const SizedBox(height: 8),
           Text(
-            'Die oudere berichten kwamen niet binnen.',
+            tr('friends.friends_screen.die-oudere-berichten-kwamen-niet-binnen'),
             textAlign: TextAlign.center,
             style: AppTheme.caption.copyWith(fontSize: 12.5),
           ),
@@ -597,9 +596,9 @@ class _BlockedSection extends ConsumerWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 22),
-        const FriendsHeading(
-          'Geblokkeerd',
-          description: 'Jullie zien elkaars berichten en verzoeken niet, aan beide kanten.',
+        FriendsHeading(
+          tr('friends.friends_screen.geblokkeerd'),
+          description: tr('friends.friends_screen.jullie-zien-elkaars-berichten-en-verzoeken'),
         ),
         const SizedBox(height: 10),
         FriendsRows(children: [for (final user in blocked) BlockedUserRow(user: user)]),
@@ -672,8 +671,8 @@ class _InviteFriendsCardState extends ConsumerState<InviteFriendsCard> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('Lees samen met vrienden', style: AppTheme.h3),
-                    Text('Zie waar zij lezen en moedig elkaar aan.', style: AppTheme.meta),
+                    Text(tr('friends.friends_screen.lees-samen-met-vrienden'), style: AppTheme.h3),
+                    Text(tr('friends.friends_screen.zie-waar-zij-lezen-en-moedig'), style: AppTheme.meta),
                   ],
                 ),
               ),
@@ -681,7 +680,7 @@ class _InviteFriendsCardState extends ConsumerState<InviteFriendsCard> {
           ),
           const SizedBox(height: 14),
           AppButton(
-            label: 'Vrienden uitnodigen',
+            label: tr('friends.friends_screen.vrienden-uitnodigen'),
             kind: widget.secondary ? AppButtonKind.secondary : AppButtonKind.primary,
             leadingWidget: LucideIcon(
               LucideIcons.share,
@@ -697,8 +696,8 @@ class _InviteFriendsCardState extends ConsumerState<InviteFriendsCard> {
                 child: TextField(
                   controller: _codeController,
                   textCapitalization: TextCapitalization.characters,
-                  decoration: const InputDecoration(
-                    hintText: 'Code van een vriend',
+                  decoration: InputDecoration(
+                    hintText: tr('friends.friends_screen.code-van-een-vriend'),
                     isDense: true,
                   ),
                   onSubmitted: (_) => _join(),
@@ -706,7 +705,7 @@ class _InviteFriendsCardState extends ConsumerState<InviteFriendsCard> {
               ),
               const SizedBox(width: 8),
               AppButton(
-                label: 'Toevoegen',
+                label: tr('friends.friends_screen.toevoegen'),
                 kind: AppButtonKind.secondary,
                 expand: false,
                 loading: _busy,

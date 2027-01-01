@@ -7,13 +7,14 @@ import '../../../core/ui/lucide_icon.dart';
 import '../../premium/present/paywall_route.dart';
 import 'learn_ui.dart';
 import 'path_art/path_art_view.dart';
+import '../../../i18n/i18n.dart';
 
-const _perks = [
-  'Onbeperkte energie',
-  'Alle commentaren met achtergrond',
-  'De hele grondtekst',
-  'Alle kruisverwijzingen',
-  '200 AI-vragen per dag in plaats van 3',
+final _perks = [
+  tr('learn.energy_screen.onbeperkte-energie'),
+  tr('learn.energy_screen.alle-commentaren-met-achtergrond'),
+  tr('learn.energy_screen.de-hele-grondtekst'),
+  tr('learn.energy_screen.alle-kruisverwijzingen'),
+  tr('learn.energy_screen.200-ai-vragen-per-dag-in'),
 ];
 
 /// "Je energie is op". The prices stay on the paywall itself, which reads them
@@ -46,7 +47,7 @@ class _EnergyViewState extends ConsumerState<EnergyView> {
         LearnCentered(
           foot: [
             LearnButton(
-              label: 'Neem Pro',
+              label: tr('learn.energy_screen.neem-pro'),
               trailing: Icons.arrow_forward_rounded,
               onPressed: () {
                 ref.read(analyticsProvider).track(
@@ -57,7 +58,7 @@ class _EnergyViewState extends ConsumerState<EnergyView> {
               },
             ),
             LearnButton(
-              label: 'Morgen verder',
+              label: tr('learn.energy_screen.morgen-verder'),
               kind: LearnBtnKind.text,
               size: AppButtonSize.medium,
               onPressed: widget.onClose,
@@ -78,16 +79,16 @@ class _EnergyViewState extends ConsumerState<EnergyView> {
                     ),
                   ),
                   const SizedBox(height: 10),
-                  const LearnEyebrow('Je energie is op', center: true),
+                  LearnEyebrow(tr('learn.energy_screen.je-energie-is-op'), center: true),
                   const SizedBox(height: 4),
                   Text(
-                    'Morgen is je energie weer vol',
+                    tr('learn.energy_screen.morgen-is-je-energie-weer-vol'),
                     textAlign: TextAlign.center,
                     style: AppTheme.h1,
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    'Bijbellezen blijft altijd gratis, en een les die je al begonnen bent maak je gewoon af.',
+                    tr('learn.energy_screen.bijbellezen-blijft-altijd-gratis-en-een'),
                     textAlign: TextAlign.center,
                     style: AppTheme.body,
                   ),
