@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../../i18n/content.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/theme/app_theme.dart';
@@ -197,7 +198,7 @@ class _LessonSettingsSheet extends ConsumerWidget {
                     const RuleLine(),
                     const SizedBox(height: 20),
                   ],
-                  if (onCommentaryChanged != null) ...[
+                  if (onCommentaryChanged != null && content.hasCommentaries) ...[
                     _CommentarySection(
                       initialId: commentaryId ?? lesson.commentaryId,
                       onChanged: onCommentaryChanged!,

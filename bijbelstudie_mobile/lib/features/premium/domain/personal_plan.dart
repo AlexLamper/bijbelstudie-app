@@ -11,6 +11,7 @@
 library;
 
 import '../../../i18n/i18n.dart';
+import '../../../i18n/content.dart';
 
 /// The five features the trial weighs. `id` is the server's string.
 enum ProFeature {
@@ -296,7 +297,7 @@ class PersonalPlanCopy {
         tr('premium.personal_plan.energie-per-dag-voor-de-begeleide', {'dailyEnergy': dailyEnergy})
       else
         tr('premium.personal_plan.alle-begeleide-studies'),
-      tr('premium.personal_plan.het-kingcomments-commentaar'),
+      if (content.hasCommentaries) tr('premium.personal_plan.het-kingcomments-commentaar'),
       if (limited != ProFeature.ai) tr('premium.personal_plan.ai-vragen-per-dag', {'aiDaily': free.aiDaily}),
       if (limited != ProFeature.notes)
         tr('premium.personal_plan.notities-markeren-onbeperkt', {'notes': free.notes ?? AccountLimits.free.notes})

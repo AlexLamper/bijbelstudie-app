@@ -26,6 +26,7 @@ import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
 import java.util.Calendar
+import java.util.Locale
 import java.util.TimeZone
 import kotlin.concurrent.thread
 
@@ -66,17 +67,28 @@ class VerseWidgetProvider : HomeWidgetProvider() {
         val pending = goAsync()
         thread {
             try {
-                val verse = fetch(data) ?: cached(data) ?: OFFLINE
-                for (id in ids) manager.updateAppWidget(id, build(context, manager, id, verse))
+                val language = language(data)
+                val verse = fetch(data, language) ?: cached(data, language) ?: language.offline
+                for (id in ids) manager.updateAppWidget(id, build(context, manager, id, verse, language))
             } finally {
                 pending?.finish()
             }
         }
     }
 
-    private fun fetch(data: SharedPreferences): JSONObject? = try {
-        val version = data.getString("verse_version", null) ?: "statenvertaling"
-        val url = URL("$FEED?version=${Uri.encode(version)}")
+    /**
+     * The app's language. A widget from before there was a second one is
+     * Dutch; one added before the app was opened follows the phone.
+     */
+    private fun language(data: SharedPreferences): Language {
+        val code = data.getString("app_language", null)
+            ?: if (data.getString("verse_version", null) != null) "nl" else Locale.getDefault().language
+        return LANGUAGES[code] ?: LANGUAGES.getValue("en")
+    }
+
+    private fun fetch(data: SharedPreferences, language: Language): JSONObject? = try {
+        val version = data.getString("verse_version", null) ?: language.bible
+        val url = URL("${language.site}/api/bible/daytext?version=${Uri.encode(version)}")
         val connection = url.openConnection() as HttpURLConnection
         connection.connectTimeout = 4000
         connection.readTimeout = 4000
@@ -84,7 +96,7 @@ class VerseWidgetProvider : HomeWidgetProvider() {
             val body = connection.inputStream.bufferedReader().use { it.readText() }
             JSONObject(body).also {
                 require(it.has("text") && it.has("reference"))
-                data.edit().putString("widget_verse", body).apply()
+                data.edit().putString(language.cacheKey, body).apply()
             }
         } finally {
             connection.disconnect()
@@ -93,14 +105,15 @@ class VerseWidgetProvider : HomeWidgetProvider() {
         null
     }
 
-    private fun cached(data: SharedPreferences): JSONObject? =
-        data.getString("widget_verse", null)?.let { runCatching { JSONObject(it) }.getOrNull() }
+    private fun cached(data: SharedPreferences, language: Language): JSONObject? =
+        data.getString(language.cacheKey, null)?.let { runCatching { JSONObject(it) }.getOrNull() }
 
     private fun build(
         context: Context,
         manager: AppWidgetManager,
         id: Int,
         verse: JSONObject,
+        language: Language,
     ): RemoteViews {
         val views = RemoteViews(context.packageName, R.layout.verse_widget)
         val options = manager.getAppWidgetOptions(id)
@@ -108,7 +121,7 @@ class VerseWidgetProvider : HomeWidgetProvider() {
             .takeIf { it > 0 } ?: 320
         val height = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MAX_HEIGHT, 0)
             .takeIf { it > 0 } ?: 160
-        views.setImageViewBitmap(R.id.verse_image, draw(context, verse, width, height))
+        views.setImageViewBitmap(R.id.verse_image, draw(context, verse, language, width, height))
 
         val link = Uri.Builder().scheme("bijbelstudie").authority("read")
             .appendQueryParameter("book", verse.optString("book"))
@@ -123,7 +136,7 @@ class VerseWidgetProvider : HomeWidgetProvider() {
     }
 
     /** Draws in dp on a canvas scaled to the screen, capped for RemoteViews. */
-    private fun draw(context: Context, verse: JSONObject, width: Int, height: Int): Bitmap {
+    private fun draw(context: Context, verse: JSONObject, language: Language, width: Int, height: Int): Bitmap {
         val scale = minOf(context.resources.displayMetrics.density, 800f / width)
         val bitmap = Bitmap.createBitmap(
             (width * scale).toInt(), (height * scale).toInt(), Bitmap.Config.ARGB_8888,
@@ -191,7 +204,7 @@ class VerseWidgetProvider : HomeWidgetProvider() {
 
         val eyebrow = paint("Inter-Bold.ttf", 9.5f, 0xB8FFFFFF.toInt())
         eyebrow.letterSpacing = 0.15f
-        val top = layout("TEKST VAN DE DAG", eyebrow, 1)
+        val top = layout(language.title, eyebrow, 1)
         show(top, y)
         y += top.height + 3
 
@@ -239,24 +252,51 @@ class VerseWidgetProvider : HomeWidgetProvider() {
             .use { BitmapFactory.decodeStream(it) }
     }.getOrNull()
 
-    private companion object {
-        const val FEED = "https://www.bijbelstudie.io/api/bible/daytext"
+    private class Language(
+        val site: String,
+        val bible: String,
+        val title: String,
+        val cacheKey: String,
+        val offline: JSONObject,
+    )
 
+    private companion object {
         val LABELS = mapOf(
             "statenvertaling" to "SV",
             "hsv" to "HSV",
             "nbg51" to "NBG51",
             "openvertaling" to "OV",
+            "luther1912" to "LUT",
+            "bsb" to "BSB",
+            "kjv" to "KJV",
+            "web" to "WEB",
         )
 
         // Only for a widget added without any connection (public-domain
-        // Statenvertaling), replaced as soon as the feed answers.
-        val OFFLINE = JSONObject()
-            .put("text", "Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.")
-            .put("reference", "Psalmen 119:105")
+        // texts), replaced as soon as the feed answers. The book stays the
+        // Dutch key the app's links use.
+        private fun offline(text: String, reference: String, versionId: String) = JSONObject()
+            .put("text", text)
+            .put("reference", reference)
             .put("book", "Psalmen")
             .put("chapter", 119)
             .put("verse", 105)
-            .put("versionId", "statenvertaling")
+            .put("versionId", versionId)
+
+        // The sites of lib/i18n/content.dart.
+        private val LANGUAGES = mapOf(
+            "nl" to Language(
+                "https://www.bijbelstudie.io", "statenvertaling", "TEKST VAN DE DAG", "widget_verse",
+                offline("Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.", "Psalmen 119:105", "statenvertaling"),
+            ),
+            "de" to Language(
+                "https://de.bibleleap.app", "luther1912", "VERS DES TAGES", "widget_verse_de",
+                offline("Dein Wort ist meines Fu\u00dfes Leuchte und ein Licht auf meinem Wege.", "Psalm 119,105", "luther1912"),
+            ),
+            "en" to Language(
+                "https://en.bibleleap.app", "bsb", "VERSE OF THE DAY", "widget_verse_en",
+                offline("Your word is a lamp to my feet and a light to my path.", "Psalm 119:105", "bsb"),
+            ),
+        )
     }
 }

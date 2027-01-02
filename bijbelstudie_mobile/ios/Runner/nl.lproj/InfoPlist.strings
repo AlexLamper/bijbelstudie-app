@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "BijbelStudie";
+"CFBundleName" = "BijbelStudie";
+"NSContactsUsageDescription" = "Zo zie je wie van je contacten BijbelStudie al gebruikt en kun je anderen uitnodigen. Namen blijven op je telefoon; naar onze server gaan alleen versleutelde codes.";
+"NSPhotoLibraryUsageDescription" = "BijbelStudie gebruikt je foto's alleen om een profielfoto te kiezen. Er wordt alleen de foto geüpload die je zelf selecteert.";
+"NSCameraUsageDescription" = "BijbelStudie gebruikt je camera alleen om een profielfoto te maken.";

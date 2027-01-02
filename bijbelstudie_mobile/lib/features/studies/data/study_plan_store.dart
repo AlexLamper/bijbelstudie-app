@@ -1,4 +1,5 @@
 import 'dart:async';
+import '../../../i18n/content.dart';
 import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -116,7 +117,7 @@ class StudyPlan {
     final startedAt = (json['startedAt'] as num?)?.toInt();
     return StudyPlan(
       studyId: id,
-      versionId: json['versionId'] as String? ?? 'statenvertaling',
+      versionId: json['versionId'] as String? ?? content.defaultBible,
       commentaryId: json['commentaryId'] as String? ?? 'matthew_henry_nl',
       cadence: StudyCadenceX.fromId(json['cadence'] as String?),
       completedDays: (json['completedDays'] as List? ?? const [])

@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../../../i18n/i18n.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
@@ -29,7 +30,8 @@ final leerpadCourseProvider = FutureProvider.family<LeerpadCourse, String>((
     throw StateError('No leerpad lessons for $studyId');
   }
   final raw = await rootBundle.loadString(
-    'assets/leerpad/$studyId.json',
+    // The website's lessons in this language, copied as they are.
+    appLocale == AppLocale.nl ? 'assets/leerpad/$studyId.json' : 'assets/leerpad/${appLocale.code}/$studyId.json',
     cache: false,
   );
   return LeerpadCourse.fromJson(jsonDecode(raw) as Map<String, dynamic>);

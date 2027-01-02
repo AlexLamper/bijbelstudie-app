@@ -9,6 +9,7 @@ import '../../../core/router/app_router.dart';
 import '../../bible/present/bible_providers.dart';
 import '../../bible/present/read_screen.dart' show pendingVerseAnchorProvider;
 import '../../settings/data/reading_settings.dart';
+import '../../../i18n/i18n.dart';
 import '../../study/present/study_pane_controller.dart';
 
 /// Keeps the home-screen widget ("Tekst van de dag") in step with the app.
@@ -38,6 +39,7 @@ class VerseWidgetSync {
     if (!_supported) return;
     try {
       await HomeWidget.setAppGroupId(appGroupId);
+      await HomeWidget.saveWidgetData<String>('app_language', appLocale.code);
       await HomeWidget.saveWidgetData<String>(
         'verse_version',
         _ref.read(readingSettingsProvider).lastVersionId,

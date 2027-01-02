@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/theme/app_theme.dart';
@@ -235,10 +236,14 @@ class StudyMaterialsPane extends ConsumerStatefulWidget {
 class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
     with SingleTickerProviderStateMixin {
   late final TabController _tabController = TabController(
-    length: 5,
+    length: 5 - _skipped,
     vsync: this,
-    initialIndex: ref.read(studyPaneProvider).materialsTab,
+    initialIndex: _indexOf(ref.read(studyPaneProvider).materialsTab),
   );
+
+  /// The pane's tab numbers count Commentaar, also where there is none.
+  static int get _skipped => content.hasCommentaries ? 0 : 1;
+  static int _indexOf(int tab) => tab < _skipped ? 0 : tab - _skipped;
 
   /// Which tab the label row marks. `index` alone only moves once a swipe has
   /// settled, so the header sat a tab behind the pane for the whole drag; the
@@ -262,7 +267,7 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
       ref.read(materialsChromeVisibleProvider.notifier).show();
       ref
           .read(studyPaneProvider.notifier)
-          .setMaterialsTab(_tabController.index);
+          .setMaterialsTab(_tabController.index + _skipped);
     });
   }
 
@@ -322,7 +327,8 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
   @override
   Widget build(BuildContext context) {
     ref.listen(studyPaneProvider.select((pane) => pane.materialsTab), (_, tab) {
-      if (tab != _tabController.index) _tabController.animateTo(tab);
+      final index = _indexOf(tab);
+      if (index != _tabController.index) _tabController.animateTo(index);
     });
 
     final location = ref.watch(readerLocationProvider);
@@ -359,7 +365,7 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                         // other four at 390px; the robot is what marks it as
                         // the tab that is not a source of its own.
                         labels: [
-                          tr('study.study_screen.commentaar'),
+                          if (content.hasCommentaries) tr('study.study_screen.commentaar'),
                           tr('study.study_screen.grondtekst'),
                           tr('study.study_screen.info'),
                           tr('study.study_screen.notities'),
@@ -372,8 +378,8 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                           // Kept from the old inline Tab: without it the only
                           // sign Grondtekst is Pro-gated is the paywall you
                           // hit after tapping.
-                          if (!isPro) 1: Icons.lock_outline,
-                          4: Icons.smart_toy_outlined,
+                          if (!isPro) 1 - _skipped: Icons.lock_outline,
+                          4 - _skipped: Icons.smart_toy_outlined,
                         },
                         // The row runs to both screen edges, so it is inset
                         // back out of the 16px page margin.
@@ -396,7 +402,7 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
             child: TabBarView(
               controller: _tabController,
               children: [
-                CommentaryPane(
+                if (content.hasCommentaries) CommentaryPane(
                   location: location,
                   settings: settings,
                   followReader: true,
@@ -411,7 +417,7 @@ class _StudyMaterialsPaneState extends ConsumerState<StudyMaterialsPane>
                   chapter: location.chapter,
                   versionId: location.versionId,
                 ),
-                AiAssistantPane(tabs: _tabController, tabIndex: 4),
+                AiAssistantPane(tabs: _tabController, tabIndex: 4 - _skipped),
               ],
             ),
           ),

@@ -1,12 +1,12 @@
 import 'package:flutter/foundation.dart';
+import '../../i18n/content.dart';
 import '../../i18n/i18n.dart';
 
 /// Environment-based configuration for API endpoints
 /// Automatically switches between development and production based on build mode
 class AppConfig {
   // Production API endpoints
-  static const String _productionBaseUrl =
-      'https://www.bijbelstudie.io/api/v1';
+  static String get _productionBaseUrl => '${content.origin}/api/v1';
 
   // Development API endpoints (localhost).
   // Android emulator: pass --dart-define=API_BASE_URL=http://10.0.2.2:3000/api/v1
@@ -45,10 +45,8 @@ class AppConfig {
 
   /// The product's own site. Not an API base and not a legal link, so it is
   /// kept apart from both.
-  static const String siteUrl = String.fromEnvironment(
-    'SITE_URL',
-    defaultValue: 'https://www.bijbelstudie.io',
-  );
+  static String get siteUrl => _siteUrl.isNotEmpty ? _siteUrl : content.origin;
+  static const String _siteUrl = String.fromEnvironment('SITE_URL');
 
   /// The smart app link, which is what Profiel's share button hands out.
   ///
@@ -62,10 +60,8 @@ class AppConfig {
 
   // Legal links used in subscription and account flows.
   // Override per environment via dart-define if needed.
-  static const String privacyPolicyUrl = String.fromEnvironment(
-    'PRIVACY_POLICY_URL',
-    defaultValue: 'https://www.bijbelstudie.io/privacybeleid',
-  );
+  static String get privacyPolicyUrl => _privacyUrl.isNotEmpty ? _privacyUrl : '${content.origin}/privacybeleid';
+  static const String _privacyUrl = String.fromEnvironment('PRIVACY_POLICY_URL');
   /// The subscription EULA, linked from the paywall. Apple's standard EULA is
   /// used deliberately: it is the one Apple explicitly accepts and it already
   /// carries the auto-renewal terms review checks for.
@@ -78,10 +74,8 @@ class AppConfig {
   /// The product's own Algemene Voorwaarden, linked from the account screens.
   /// Separate from [termsOfUseUrl] so the paywall keeps the EULA while a Dutch
   /// signup screen links Dutch terms.
-  static const String termsOfServiceUrl = String.fromEnvironment(
-    'TERMS_OF_SERVICE_URL',
-    defaultValue: 'https://www.bijbelstudie.io/algemene-voorwaarden',
-  );
+  static String get termsOfServiceUrl => _termsUrl.isNotEmpty ? _termsUrl : '${content.origin}/algemene-voorwaarden';
+  static const String _termsUrl = String.fromEnvironment('TERMS_OF_SERVICE_URL');
 
   /// Contact matching in de Vriendenkring (`VRIENDENKRING_PLAN.md` §6),
   /// behind its own flag so a store reviewer pushing back on reading an
@@ -160,7 +154,7 @@ class AppConfig {
   /// release build pointed at staging is not production, and a debug build
   /// pointed at the live API very much is.
   static bool get isLiveApi =>
-      effectiveApiBaseUrl.startsWith('https://www.bijbelstudie.io');
+      effectiveApiBaseUrl.startsWith(content.origin);
 
   /// A short label for the badge, or null when this build is on the live API
   /// and there is nothing to warn anybody about.

@@ -59,7 +59,7 @@ const ResumeTarget _home = ResumeRoute('/dashboard');
 ResumeTarget resumeTargetFor(String href) {
   final uri = Uri.tryParse(href.trim());
   if (uri == null) return _home;
-  if (uri.hasScheme && !(uri.host.endsWith('bijbelstudie.io') || uri.host == 'localhost')) {
+  if (uri.hasScheme && !(uri.host.endsWith('bijbelstudie.io') || uri.host.endsWith('bibleleap.app') || uri.host == 'localhost')) {
     return _home;
   }
 

@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../../../i18n/content.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -136,6 +137,8 @@ class Insight {
 /// lesson never waits for this or fails on it.
 final studyInsightsProvider =
     FutureProvider.family<Map<int, List<Insight>>, String>((ref, id) async {
+      // Written and reviewed in Dutch only.
+      if (!content.dutchExtras) return const {};
       try {
         final raw = await rootBundle.loadString(
           'assets/leerpad/inzichten/$id.json',

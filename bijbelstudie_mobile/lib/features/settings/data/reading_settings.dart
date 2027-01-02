@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import '../../../i18n/content.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -155,12 +156,13 @@ class ReadingSettings {
     this.showInsights = true,
     this.themeMode = ThemeMode.light,
     this.dailyReminderMinutes,
-    this.lastVersionId = 'statenvertaling',
-    this.lastCommentaryId = 'kingcomments_nl',
+    String? lastVersionId,
+    String? lastCommentaryId,
     this.lastBook,
     this.lastChapter,
     this.lastLocationAt,
-  });
+  })  : _lastVersionId = lastVersionId,
+        _lastCommentaryId = lastCommentaryId;
 
   final ReaderFontSize fontSize;
   final ReaderLineHeight lineHeight;
@@ -175,8 +177,10 @@ class ReadingSettings {
   /// Minutes past midnight for the daily reading reminder, or null when off.
   final int? dailyReminderMinutes;
 
-  final String lastVersionId;
-  final String lastCommentaryId;
+  final String? _lastVersionId;
+  final String? _lastCommentaryId;
+  String get lastVersionId => _lastVersionId ?? content.defaultBible;
+  String get lastCommentaryId => _lastCommentaryId ?? content.defaultCommentary;
 
   /// Where the reader was last left. Null until the first chapter is opened,
   /// which is the only case where Genesis 1 is still the right place to land.
@@ -306,8 +310,8 @@ class ReadingSettingsController extends Notifier<ReadingSettings> {
         _ => ThemeMode.light,
       },
       dailyReminderMinutes: prefs.getInt(_kReminder),
-      lastVersionId: prefs.getString(_kLastVersion) ?? 'statenvertaling',
-      lastCommentaryId: prefs.getString(_kLastCommentary) ?? 'kingcomments_nl',
+      lastVersionId: content.bible(prefs.getString(_kLastVersion)),
+      lastCommentaryId: content.commentary(prefs.getString(_kLastCommentary)),
       lastBook: prefs.getString(_kLastBook),
       lastChapter: prefs.getInt(_kLastChapter),
       lastLocationAt: storedAt == null

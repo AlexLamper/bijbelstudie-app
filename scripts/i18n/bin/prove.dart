@@ -51,7 +51,7 @@ const rewritten = <String, List<String>>{
   // Numbers: the comma and the point come from the language.
   'features/dashboard/domain/bible_milestones.dart': ['<0,1%', '{},{}%'],
   'features/profile/domain/bookcase.dart': ['.'],
-  'features/study/domain/lesson_models.dart': ['.', ','],
+  'features/study/domain/lesson_models.dart': ['.', ',', 'statenvertaling', 'kingcomments_nl'],
   // refLabel() around the reference in front.
   'features/commentary/domain/commentary_note_anchor.dart': ['{} {} - {}'],
   'features/learn/present/chapter_sheet.dart': ['{} {}{}'],
@@ -62,6 +62,18 @@ const rewritten = <String, List<String>>{
   ],
   // One sentence for one and one for more, instead of a Dutch "e" glued on.
   'features/dashboard/present/widgets/home_header_actions.dart': ['', 'e', 'Vriendenkring, {} nieuw{} {}'],
+  // Values that differ per language, now in i18n/content.dart (the Dutch ones are
+  // checked by test_i18n/languages_test.dart) or with the language as a suffix.
+  'core/config/app_config.dart': ['https://www.bijbelstudie.io/api/v1', 'https://www.bijbelstudie.io', 'https://www.bijbelstudie.io/privacybeleid', 'https://www.bijbelstudie.io/algemene-voorwaarden', 'https://www.bijbelstudie.io'],
+  'features/auth/data/auth_local_storage.dart': ['jwt_token', 'refresh_token'],
+  'features/bible/present/bible_providers.dart': ['statenvertaling'],
+  'features/dashboard/data/dashboard_models.dart': ['statenvertaling', 'statenvertaling'],
+  'features/dashboard/present/widgets/daily_verse_share_image.dart': ['bijbelstudie.io/app'],
+  'features/notes/domain/note_models.dart': ['statenvertaling', 'statenvertaling', 'statenvertaling'],
+  'features/profile/data/profile_model.dart': ['statenvertaling', 'kingcomments_nl', 'statenvertaling', 'kingcomments_nl'],
+  'features/settings/data/reading_settings.dart': ['statenvertaling', 'kingcomments_nl', 'statenvertaling', 'kingcomments_nl'],
+  'features/studies/data/study_models.dart': ['statenvertaling'],
+  'features/studies/data/study_plan_store.dart': ['statenvertaling'],
   // The language and the zone themselves.
   'features/onboarding/present/setup_flow_screen.dart': ['nl'],
   'features/studies/present/study_settings_sheet.dart': ['nl', 'nl', 'nl'],

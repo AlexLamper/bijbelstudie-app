@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -142,7 +143,7 @@ class _ProfileBody extends ConsumerWidget {
         const SizedBox(height: 16),
         const _BadgesCard(),
         const SizedBox(height: 8),
-        const _LibraryTile(),
+        if (content.dutchExtras) const _LibraryTile(),
 
         // Brings its own header and spacing, and renders nothing when the
         // invite data is unavailable.

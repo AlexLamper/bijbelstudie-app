@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../../i18n/content.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../premium/present/pro_access_provider.dart';
@@ -58,7 +59,7 @@ class LessonDepthStep extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final passage = lesson.passage;
     final settings = ref.watch(readingSettingsProvider);
-    final showOriginal = panel == _original;
+    final showOriginal = !content.hasCommentaries || panel == _original;
 
     final location = ReaderLocation(
       versionId: translation,
@@ -79,13 +80,15 @@ class LessonDepthStep extends ConsumerWidget {
               Eyebrow(tr('study.lesson.step_depth.verdieping')),
               const SizedBox(height: 4),
               Text(
-                tr('study.lesson.step_depth.uitleg-bij', {'reference': passage.reference}),
+                content.hasCommentaries
+                    ? tr('study.lesson.step_depth.uitleg-bij', {'reference': passage.reference})
+                    : refLabel(passage.reference),
                 style: AppTheme.displaySmall.copyWith(fontSize: 19),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
               ),
               const SizedBox(height: 12),
-              _PaneTabs(
+              if (content.hasCommentaries) _PaneTabs(
                 active: showOriginal ? _original : _commentary,
                 onChanged: onPanelChanged,
               ),

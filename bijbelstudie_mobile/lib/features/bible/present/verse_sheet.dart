@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -132,7 +133,7 @@ class _VerseSheet extends ConsumerWidget {
         ),
         const SizedBox(height: 16),
         Divider(height: 1, thickness: 1, color: AppTheme.rule),
-        TourAnchor(
+        if (content.hasCommentaries) TourAnchor(
           id: TourAnchorIds.sheetCommentary,
           child: ReaderSheetRow(
             icon: LucideIcons.bookOpen,

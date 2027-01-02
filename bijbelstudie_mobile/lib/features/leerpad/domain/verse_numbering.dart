@@ -17,6 +17,7 @@ typedef VersePiece = ({int chapter, int from, int to});
 
 const _english = {
   'asv',
+  'bsb',
   'canisiusbijbel',
   'coverdale',
   'elberfelder_1905',

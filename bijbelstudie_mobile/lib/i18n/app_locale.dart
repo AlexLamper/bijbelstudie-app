@@ -6,7 +6,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 /// book names in `books.dart`.
 enum AppLocale {
   nl('nl', 'NL', decimal: ',', thousands: '.', timeZone: 'Europe/Amsterdam'),
-  de('de', 'DE', decimal: ',', thousands: '.', timeZone: 'Europe/Berlin');
+  de('de', 'DE', decimal: ',', thousands: '.', timeZone: 'Europe/Berlin'),
+  en('en', 'US', decimal: '.', thousands: ',', timeZone: 'America/New_York');
 
   const AppLocale(
     this.code,
@@ -37,24 +38,24 @@ enum AppLocale {
   }
 }
 
-/// Languages every reader may get. Only Dutch for now, so a Dutch reader with a
-/// German phone never finds the app in German one morning.
-const Set<AppLocale> _released = {AppLocale.nl};
-
-/// `--dart-define=I18N_PREVIEW=true` lets the stored choice and the phone's
-/// language pick an unreleased language as well.
-const bool _preview = bool.fromEnvironment('I18N_PREVIEW');
+/// Languages every reader may get: the app follows the phone, and Instellingen
+/// can overrule it.
+const Set<AppLocale> _released = {AppLocale.nl, AppLocale.de, AppLocale.en};
 
 /// `--dart-define=APP_LOCALE=de` builds the app in one language, whatever else
 /// is set.
 const String _defined = String.fromEnvironment('APP_LOCALE');
 
 /// The languages this build can switch to.
-Set<AppLocale> get enabledLocales => _preview ? AppLocale.values.toSet() : _released;
+Set<AppLocale> get enabledLocales => _released;
 
 const String localePrefsKey = 'app.locale';
 
-/// The order of precedence, apart from where the values come from.
+/// Set once the app has decided whether this installation follows the phone.
+const String _followKey = 'app.locale.followed';
+
+/// The order of precedence, apart from where the values come from. A phone in a
+/// language the app does not speak gets English, the name it shows there too.
 AppLocale chooseLocale({
   String defined = '',
   String? stored,
@@ -67,29 +68,42 @@ AppLocale chooseLocale({
     final locale = AppLocale.fromCode(code);
     if (locale != null && enabled.contains(locale)) return locale;
   }
-  return AppLocale.nl;
+  final unknown = device != null && device.isNotEmpty && device != 'und';
+  return unknown && enabled.contains(AppLocale.en) ? AppLocale.en : AppLocale.nl;
 }
 
-/// What this run of the app speaks. Reads nothing from the phone while Dutch is
-/// the only language there is to choose.
+/// What this run of the app speaks.
+///
+/// An installation that was used before there was a second language stays
+/// Dutch, whatever the phone says: its reader, account and notes are Dutch.
 Future<AppLocale> resolveLocale() async {
-  final enabled = enabledLocales;
-  if (_defined.isNotEmpty || enabled.length < 2) {
-    return chooseLocale(defined: _defined, enabled: enabled);
-  }
+  if (_defined.isNotEmpty) return chooseLocale(defined: _defined);
   String? stored;
   try {
-    stored = (await SharedPreferences.getInstance()).getString(localePrefsKey);
+    final prefs = await SharedPreferences.getInstance();
+    if (!prefs.containsKey(_followKey)) {
+      if (!prefs.containsKey(localePrefsKey) && prefs.getKeys().isNotEmpty) {
+        await prefs.setString(localePrefsKey, AppLocale.nl.code);
+      }
+      await prefs.setBool(_followKey, true);
+    }
+    stored = prefs.getString(localePrefsKey);
   } catch (_) {
     // No stored choice, then: the phone's language decides.
   }
-  return chooseLocale(
-    stored: stored,
-    device: WidgetsBinding.instance.platformDispatcher.locale.languageCode,
-    enabled: enabled,
-  );
+  return chooseLocale(stored: stored, device: WidgetsBinding.instance.platformDispatcher.locale.languageCode);
 }
 
+/// The choice made in Instellingen; null follows the phone.
+Future<String?> storedLocale() async => (await SharedPreferences.getInstance()).getString(localePrefsKey);
+
 /// Keeps a choice for the next start; the language is fixed once the app runs.
-Future<void> storeLocale(AppLocale locale) async =>
-    (await SharedPreferences.getInstance()).setString(localePrefsKey, locale.code);
+Future<void> storeLocale(AppLocale? locale) async {
+  final prefs = await SharedPreferences.getInstance();
+  await prefs.setBool(_followKey, true);
+  if (locale == null) {
+    await prefs.remove(localePrefsKey);
+  } else {
+    await prefs.setString(localePrefsKey, locale.code);
+  }
+}

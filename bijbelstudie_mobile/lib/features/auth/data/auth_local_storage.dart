@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import '../../../i18n/i18n.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 
 /// Token storage. On iOS this is the Keychain, which is what App Review
@@ -23,8 +24,10 @@ class AuthLocalStorage {
   AuthLocalStorage([FlutterSecureStorage? storage])
     : _storage = storage ?? const FlutterSecureStorage();
 
-  static const _tokenKey = 'jwt_token';
-  static const _refreshKey = 'refresh_token';
+  /// Every language has its own server and accounts, so its own tokens.
+  static String get _suffix => appLocale == AppLocale.nl ? '' : '.${appLocale.code}';
+  static String get _tokenKey => 'jwt_token$_suffix';
+  static String get _refreshKey => 'refresh_token$_suffix';
 
   /// The access token, remembered after the first read.
   ///

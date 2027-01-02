@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
@@ -19,6 +20,7 @@ class CommentaryRepository {
   static const _kind = 'commentary';
 
   Future<List<BibleSource>> getCommentaries() async {
+    if (!content.hasCommentaries) return const [];
     final response = await _apiClient.dio.get('/commentaries');
     final data = response.data as Map<String, dynamic>;
     return (data['commentaries'] as List<dynamic>)

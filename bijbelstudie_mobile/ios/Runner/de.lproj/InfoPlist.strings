@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "BibleLeap";
+"CFBundleName" = "BibleLeap";
+"NSContactsUsageDescription" = "So siehst du, welche deiner Kontakte BibleLeap schon nutzen, und kannst andere einladen. Namen bleiben auf deinem Handy; an unseren Server gehen nur verschlüsselte Codes.";
+"NSPhotoLibraryUsageDescription" = "BibleLeap nutzt deine Fotos nur, um ein Profilbild auszuwählen. Hochgeladen wird nur das Foto, das du selbst auswählst.";
+"NSCameraUsageDescription" = "BibleLeap nutzt deine Kamera nur, um ein Profilbild aufzunehmen.";

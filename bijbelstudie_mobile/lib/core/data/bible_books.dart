@@ -1,4 +1,5 @@
 import '../../i18n/i18n.dart';
+import '../../i18n/content.dart';
 
 /// The 66 Dutch book names and their chapter counts, copied from
 /// `lib/data/bible-chapter-counts.ts` and `app/dashboard/page.tsx` on
@@ -40,7 +41,11 @@ class BibleBooks {
   /// on www.bijbelstudie.io.
   static const String startBook = 'Johannes';
 
-  static const Map<String, int> chapterCounts = {
+  /// [_chapterCounts], except where this language's Bible divides a book
+  /// differently.
+  static Map<String, int> get chapterCounts => content.chapters.isEmpty ? _chapterCounts : {..._chapterCounts, ...content.chapters};
+
+  static const Map<String, int> _chapterCounts = {
     'Genesis': 50, 'Exodus': 40, 'Leviticus': 27, 'Numeri': 36,
     'Deuteronomium': 34, 'Jozua': 24, 'Richteren': 21, 'Ruth': 4,
     '1 Samuël': 31, '2 Samuël': 24, '1 Koningen': 22, '2 Koningen': 25,

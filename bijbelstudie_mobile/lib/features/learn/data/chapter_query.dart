@@ -1,5 +1,5 @@
 import '../../../core/data/bible_books.dart';
-import '../../leerpad/data/leerpad_titles.g.dart';
+import '../../leerpad/data/lesson_titles.dart';
 import '../../../i18n/i18n.dart';
 
 /// One chapter of the Bible as something to study, by its place in the canon.
@@ -16,7 +16,7 @@ class StudyChapter {
   String get reference => '${book == 'Psalmen' ? 'Psalm' : book} $chapter';
 
   /// What the lesson of this chapter is called; empty when it has none.
-  String get title => leerpadTitles[studyIdAt(position)]?[chapter] ?? '';
+  String get title => lessonTitles[studyIdAt(position)]?[chapter] ?? '';
 
   @override
   bool operator ==(Object other) =>
@@ -28,7 +28,7 @@ class StudyChapter {
   int get hashCode => Object.hash(position, chapter);
 }
 
-final List<String> _studyIds = leerpadTitles.keys.toList(growable: false);
+final List<String> _studyIds = lessonTitles.keys.toList(growable: false);
 
 /// The study of the book at [position]: the lessons are written in the order
 /// of the canon, one study a book.

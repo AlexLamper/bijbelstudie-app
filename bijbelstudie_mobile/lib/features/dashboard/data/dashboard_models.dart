@@ -1,6 +1,7 @@
 // Shapes returned by `GET /api/v1/dashboard`, which mirrors what
 // `app/dashboard/page.tsx` assembles on the website.
 
+import '../../../i18n/content.dart';
 import '../../../core/data/bible_books.dart';
 import 'resume_models.dart';
 
@@ -29,7 +30,7 @@ class LastRead {
     return LastRead(
       book: json['book'] as String,
       chapter: (json['chapter'] as num?)?.toInt() ?? 1,
-      version: json['version'] as String? ?? 'statenvertaling',
+      version: json['version'] as String? ?? content.defaultBible,
       commentary: json['commentary'] as String?,
       updatedAt: DateTime.tryParse(json['updatedAt'] as String? ?? ''),
     );
@@ -104,7 +105,7 @@ class DailyVerse {
   bool isIn(String readerVersionId) {
     final id = versionId;
     if (id != null) return id == readerVersionId;
-    return readerVersionId == 'statenvertaling';
+    return readerVersionId == content.defaultBible;
   }
 
   /// The translation the server names for the verse, in full

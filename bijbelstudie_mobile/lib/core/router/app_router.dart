@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../i18n/content.dart';
 import '../../features/leerpad/data/leerpad_data.dart';
 import '../../features/leerpad/present/leerpad_lesson_screen.dart';
 import 'package:go_router/go_router.dart';
@@ -331,6 +332,8 @@ final routerProvider = Provider<GoRouter>((ref) {
     // cold start park it until the splash has resolved the session - landing
     // straight on a chapter with no account is how a deep link reads broken.
     redirect: (context, state) {
+      if (!content.dutchExtras && state.uri.path.startsWith('/bronnen')) return '/dashboard';
+      if (!content.hasCommentaries && state.uri.path == '/commentary') return '/study';
       final target = DeepLinkRoutes.appRouteFor(state.uri);
       if (target == null) return null;
       if (!DeepLinkRoutes.splashDone) {

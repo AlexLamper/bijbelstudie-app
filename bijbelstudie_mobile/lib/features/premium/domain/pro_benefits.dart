@@ -1,4 +1,5 @@
 import '../../../i18n/i18n.dart';
+import '../../../i18n/content.dart';
 
 /// What Pro unlocks, as (title, body, icon name).
 ///
@@ -7,7 +8,8 @@ import '../../../i18n/i18n.dart';
 /// screen can never promise something the paywall did not.
 final List<(String, String, ProBenefitIcon)> kProBenefits = [
   (tr('premium.pro_benefits.offline-lezen'), tr('premium.pro_benefits.bewaar-hele-bijbelboeken-op-je-toestel'), ProBenefitIcon.download),
-  (tr('premium.pro_benefits.alle-commentaren'), tr('premium.pro_benefits.matthew-henry-calvijn-dachsel-en-de'), ProBenefitIcon.comments),
+  if (content.hasCommentaries)
+    (tr('premium.pro_benefits.alle-commentaren'), tr('premium.pro_benefits.matthew-henry-calvijn-dachsel-en-de'), ProBenefitIcon.comments),
   (tr('premium.pro_benefits.grondtekst'), tr('premium.pro_benefits.de-originele-tekst-in-het-hebreeuws'), ProBenefitIcon.languages),
   (tr('premium.pro_benefits.meer-ai-vragen'), tr('premium.pro_benefits.tot-200-vragen-per-dag-in'), ProBenefitIcon.bot),
   // The free limit is real and server-side: `FREE_NOTE_LIMIT = 5` in the

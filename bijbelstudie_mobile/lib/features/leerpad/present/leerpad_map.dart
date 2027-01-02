@@ -169,7 +169,7 @@ Marker placeMarker(
       ],
     ),
     child: Text(
-      place.name,
+      placeLabel(place.name),
       maxLines: 1,
       style: TextStyle(
         fontFamily: AppTheme.sansFontName,
@@ -422,8 +422,8 @@ class _MapStepViewState extends ConsumerState<MapStepView> {
     final text = _solved
         ? task!.exp
         : task == null
-        ? widget.step.notes[tapped] ?? tapped
-        : tr('leerpad.leerpad_map.dit-is-probeer-nog-eens-een', {'tapped': tapped});
+        ? widget.step.notes[tapped] ?? placeLabel(tapped)
+        : tr('leerpad.leerpad_map.dit-is-probeer-nog-eens-een', {'tapped': placeLabel(tapped)});
     return Semantics(
       key: ValueKey('$tapped-$_solved'),
       liveRegion: true,

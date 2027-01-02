@@ -1,4 +1,5 @@
 import 'package:flutter/foundation.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -38,6 +39,7 @@ import 'theme_mode_provider.dart';
 import 'vriendenkring_copy.dart' as kring;
 import 'vriendenkring_settings_provider.dart';
 import '../../../i18n/format.dart';
+import '../../../i18n/app_locale.dart';
 import '../../../i18n/i18n.dart';
 
 /// Settings, as one ruled list: titled groups divided by full-bleed rules, each
@@ -155,6 +157,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             ],
           ),
 
+          const _LanguageSection(),
+
           // Dagdoel and the win-back mail switch (lib/features/daily_goal).
           const _DailyGoalSection(),
 
@@ -207,7 +211,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
 
           const _MusicCreditsSection(),
 
-          const _SocialsSection(),
+          if (content.dutchExtras) const _SocialsSection(),
         ],
     );
   }
@@ -1494,4 +1498,63 @@ String _formatBytes(int bytes) {
   if (bytes < 1024) return '$bytes B';
   if (bytes < 1024 * 1024) return '${(bytes / 1024).toStringAsFixed(0)} kB';
   return '${sizeDecimal((bytes / (1024 * 1024)).toStringAsFixed(1))} MB';
+}
+
+/// The app's language: the phone's, or one picked here. The language is fixed
+/// while the app runs, so a choice takes effect at the next start.
+class _LanguageSection extends StatefulWidget {
+  const _LanguageSection();
+
+  @override
+  State<_LanguageSection> createState() => _LanguageSectionState();
+}
+
+class _LanguageSectionState extends State<_LanguageSection> {
+  String? _chosen;
+
+  @override
+  void initState() {
+    super.initState();
+    storedLocale().then((code) {
+      if (mounted) setState(() => _chosen = code);
+    }).catchError((_) {});
+  }
+
+  Future<void> _choose(AppLocale? locale) async {
+    if (locale?.code == _chosen) return;
+    await storeLocale(locale);
+    if (!mounted) return;
+    setState(() => _chosen = locale?.code);
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(tr('settings.settings_screen.taal-gewijzigd')),
+        content: Text(tr('settings.settings_screen.sluit-de-app-helemaal-af-en')),
+        actions: [TextButton(onPressed: () => Navigator.of(dialogContext).pop(), child: Text(tr('settings.settings_screen.oke')))],
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppTheme.dependOn(context);
+    // A language is listed under its own name, whatever the app speaks now.
+    final options = <(AppLocale?, String)>[
+      (null, tr('settings.settings_screen.taal-van-je-telefoon')),
+      (AppLocale.nl, 'Nederlands'), // i18n-ignore
+      (AppLocale.de, 'Deutsch'), // i18n-ignore
+      (AppLocale.en, 'English'), // i18n-ignore
+    ];
+    return _SettingsGroup(
+      title: tr('settings.settings_screen.taal'),
+      children: [
+        for (final (locale, name) in options)
+          SettingsRow(
+            label: name,
+            trailing: locale?.code == _chosen ? Icon(Icons.check, size: 20, color: AppTheme.tealStrong) : const SizedBox(width: 20),
+            onTap: () => _choose(locale),
+          ),
+      ],
+    );
+  }
 }

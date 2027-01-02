@@ -5,13 +5,18 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:bijbelstudie_mobile/core/config/app_config.dart';
 import 'package:bijbelstudie_mobile/core/data/bible_books.dart';
+import 'package:bijbelstudie_mobile/features/leerpad/data/leerpad_titles.g.dart';
+import 'package:bijbelstudie_mobile/features/leerpad/data/lesson_titles.dart';
+import 'package:bijbelstudie_mobile/i18n/content.dart';
 import 'package:bijbelstudie_mobile/features/learn/data/chapter_query.dart';
 import 'package:bijbelstudie_mobile/features/premium/data/paywall_goal.dart';
 import 'package:bijbelstudie_mobile/i18n/app_locale.dart';
 import 'package:bijbelstudie_mobile/i18n/format.dart';
 import 'package:bijbelstudie_mobile/i18n/i18n.dart';
 import 'package:bijbelstudie_mobile/i18n/nl.g.dart';
+import 'package:flutter/widgets.dart' show Locale;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -22,26 +27,65 @@ void main() {
   tearDown(() => setLocale(AppLocale.nl));
 
   group('the language is chosen once', () {
-    const all = {AppLocale.nl, AppLocale.de};
-    test('a German phone with a German stored choice still gets Dutch today', () {
-      expect(enabledLocales, {AppLocale.nl});
-      expect(chooseLocale(stored: 'de', device: 'de'), AppLocale.nl);
-    });
-    test('build define, then stored choice, then phone, then Dutch', () {
+    test('build define, then stored choice, then phone', () {
       expect(chooseLocale(defined: 'de', stored: 'nl', device: 'nl'), AppLocale.de);
-      expect(chooseLocale(stored: 'nl', device: 'de', enabled: all), AppLocale.nl);
-      expect(chooseLocale(stored: 'de', device: 'nl', enabled: all), AppLocale.de);
-      expect(chooseLocale(device: 'de_AT', enabled: all), AppLocale.de);
-      expect(chooseLocale(device: 'fr', enabled: all), AppLocale.nl);
-      expect(chooseLocale(defined: 'xx', enabled: all), AppLocale.nl);
+      expect(chooseLocale(stored: 'nl', device: 'de'), AppLocale.nl);
+      expect(chooseLocale(stored: 'de', device: 'nl'), AppLocale.de);
+      expect(chooseLocale(device: 'de_AT'), AppLocale.de);
+      expect(chooseLocale(device: 'en_GB'), AppLocale.en);
+      expect(chooseLocale(device: 'nl_BE'), AppLocale.nl);
+      expect(chooseLocale(device: 'fr'), AppLocale.en);
+      expect(chooseLocale(), AppLocale.nl);
+      expect(chooseLocale(device: 'und'), AppLocale.nl);
     });
-    test('initI18n leaves an ordinary build Dutch', () async {
-      TestWidgetsFlutterBinding.ensureInitialized();
-      SharedPreferences.setMockInitialValues({localePrefsKey: 'de'});
-      await initI18n();
-      expect(appLocale, AppLocale.nl);
-      expect(tr('format.month.1'), 'januari');
+
+    Future<AppLocale> on(String phone, Map<String, Object> stored) async {
+      final binding = TestWidgetsFlutterBinding.ensureInitialized();
+      binding.platformDispatcher.localeTestValue = Locale(phone);
+      addTearDown(binding.platformDispatcher.clearLocaleTestValue);
+      SharedPreferences.setMockInitialValues(stored);
+      return resolveLocale();
+    }
+
+    test('a new installation follows the phone, also the next time', () async {
+      expect(await on('de', {}), AppLocale.de);
+      (await SharedPreferences.getInstance()).setBool('reader.showInsights', true);
+      expect(await resolveLocale(), AppLocale.de);
     });
+    test('an installation from before stays Dutch until the reader chooses', () async {
+      expect(await on('en', {'reader.fontSize': 'base'}), AppLocale.nl);
+      await storeLocale(null);
+      expect(await resolveLocale(), AppLocale.en);
+      await storeLocale(AppLocale.de);
+      expect(await resolveLocale(), AppLocale.de);
+    });
+  });
+
+  test('Dutch has the values the app always had', () {
+    expect(content.brand, 'BijbelStudie');
+    expect(content.origin, 'https://www.bijbelstudie.io');
+    expect(content.host, 'bijbelstudie.io');
+    expect(content.defaultBible, 'statenvertaling');
+    expect(content.defaultCommentary, 'kingcomments_nl');
+    expect(content.bibles, isNull);
+    expect(content.hasCommentaries && content.dutchExtras, isTrue);
+    expect(AppConfig.privacyPolicyUrl, 'https://www.bijbelstudie.io/privacybeleid');
+    expect(AppConfig.termsOfServiceUrl, 'https://www.bijbelstudie.io/algemene-voorwaarden');
+    expect(AppConfig.siteUrl, 'https://www.bijbelstudie.io');
+    expect(BibleBooks.chaptersIn('Joël'), 3);
+  });
+
+  test('another language has its own server, Bible and chapters', () {
+    setLocale(AppLocale.de);
+    expect(AppConfig.siteUrl, 'https://de.bibleleap.app');
+    expect(content.bible('statenvertaling'), 'luther1912');
+    expect(content.bible('kjv'), 'kjv');
+    expect(content.commentary('kingcomments_nl'), '');
+    expect(BibleBooks.chaptersIn('Joël'), 4);
+    expect(BibleBooks.chaptersIn('Maleachi'), 3);
+    setLocale(AppLocale.en);
+    expect(content.bible(null), 'bsb');
+    expect(BibleBooks.chaptersIn('Joël'), 3);
   });
 
   test('the compiled Dutch is the dictionary', () => expect(nlTexts, _dict('nl')));
@@ -51,13 +95,28 @@ void main() {
     expect(tr('x', {'a': '{b}', 'b': r'$1'}), r'$1 und {b}, {c}');
   });
 
-  test('a German text has exactly the places of the Dutch one', () {
+  test('a translated text has exactly the places of the Dutch one', () {
     final place = RegExp(r'\{\w+\}');
-    _dict('de').forEach((key, text) {
-      expect(nlTexts, contains(key));
-      expect(place.allMatches(text).map((m) => m[0]).toSet(), place.allMatches(nlTexts[key]!).map((m) => m[0]).toSet(),
-          reason: key);
-    });
+    for (final code in ['de', 'en']) {
+      expect(_dict(code).keys, unorderedEquals(nlTexts.keys), reason: code);
+      _dict(code).forEach((key, text) {
+        expect(place.allMatches(text).map((m) => m[0]).toSet(), place.allMatches(nlTexts[key]!).map((m) => m[0]).toSet(),
+            reason: '$code $key');
+      });
+    }
+  });
+
+  test('English books, dates and lessons', () {
+    setLocale(AppLocale.en, _dict('en'));
+    expect(BibleBooks.all.map(bookLabel).toSet(), hasLength(66));
+    expect(refLabel('Psalmen 23:1'), 'Psalm 23:1');
+    expect(refLabel('1 Korinthe 13:4'), '1 Corinthians 13:4');
+    expect(weekdayDayMonth(DateTime(2026, 3, 5)), 'Thursday, March 5');
+    for (final code in ['de', 'en']) {
+      setLocale(code == 'de' ? AppLocale.de : AppLocale.en);
+      expect(lessonTitles.keys, leerpadTitles.keys);
+      expect(lessonTitles['boek-ruth']![1], isNot(leerpadTitles['boek-ruth']![1]));
+    }
   });
 
   group('German', () {

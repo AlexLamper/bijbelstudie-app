@@ -1,6 +1,7 @@
 import '../data/paywall_goal.dart';
 import 'personal_plan.dart';
 import '../../../i18n/i18n.dart';
+import '../../../i18n/content.dart';
 
 /// The paywall's headline and benefit lines, chosen for the reader in front of
 /// it.
@@ -22,7 +23,7 @@ class PaywallCopy {
   /// Short paywall lines keyed by `kProBenefits` title, in the default order:
   /// the two features people actually come for first.
   static final Map<String, String> lines = {
-    'Alle commentaren': tr('premium.paywall_copy.alle-commentaren-matthew-henry-en-dachsel'),
+    if (content.hasCommentaries) 'Alle commentaren': tr('premium.paywall_copy.alle-commentaren-matthew-henry-en-dachsel'),
     'Meer AI-vragen': tr('premium.paywall_copy.200-ai-vragen-per-dag-in'),
     'Grondtekst': tr('premium.paywall_copy.grondtekst-in-hebreeuws-en-grieks'),
     'Onbeperkt notities': tr('premium.paywall_copy.onbeperkt-notities-bij-elk-vers'),

@@ -1,4 +1,5 @@
 import '../../premium/domain/personal_plan.dart';
+import '../../../i18n/content.dart';
 import '../../premium/domain/pro_gift.dart';
 
 /// Reading preferences, mirroring `User.preferences` on the backend.
@@ -7,8 +8,10 @@ import '../../premium/domain/pro_gift.dart';
 /// `lib/preferenceClasses.ts` on the website, so a setting changed on the
 /// phone reads back correctly in the browser.
 class ReadingPreferences {
-  final String translation;
-  final String commentary;
+  final String? _translation;
+  final String? _commentary;
+  String get translation => _translation ?? content.defaultBible;
+  String get commentary => _commentary ?? content.defaultCommentary;
   final String fontSize;
   final String fontFamily;
   final String lineHeight;
@@ -17,21 +20,22 @@ class ReadingPreferences {
   final bool showVerseNumbers;
 
   const ReadingPreferences({
-    this.translation = 'statenvertaling',
-    this.commentary = 'kingcomments_nl',
+    String? translation,
+    String? commentary,
     this.fontSize = 'base',
     this.fontFamily = 'serif',
     this.lineHeight = 'relaxed',
     this.letterSpacing = 'normal',
     this.highContrast = false,
     this.showVerseNumbers = true,
-  });
+  })  : _translation = translation,
+        _commentary = commentary;
 
   factory ReadingPreferences.fromJson(Map<String, dynamic>? json) {
     final data = json ?? const <String, dynamic>{};
     return ReadingPreferences(
-      translation: data['translation'] as String? ?? 'statenvertaling',
-      commentary: data['commentary'] as String? ?? 'kingcomments_nl',
+      translation: data['translation'] as String? ?? content.defaultBible,
+      commentary: data['commentary'] as String? ?? content.defaultCommentary,
       fontSize: data['fontSize'] as String? ?? 'base',
       fontFamily: data['fontFamily'] as String? ?? 'serif',
       lineHeight: data['lineHeight'] as String? ?? 'relaxed',

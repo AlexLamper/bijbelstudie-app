@@ -1,6 +1,7 @@
 // Shapes returned by `GET /api/v1/studies`, sourced from
 // `lib/data/curated-studies.ts` on the website.
 
+import '../../../i18n/content.dart';
 import '../../../i18n/i18n.dart';
 
 class StudyLesson {
@@ -176,7 +177,7 @@ class CuratedStudy {
       durationLabel: json['durationLabel'] as String? ?? '',
       startBook: json['startBook'] as String? ?? 'Genesis',
       startChapter: (json['startChapter'] as num?)?.toInt() ?? 1,
-      startVersion: json['startVersion'] as String? ?? 'statenvertaling',
+      startVersion: json['startVersion'] as String? ?? content.defaultBible,
       image: json['image'] as String? ?? '',
       lessons: (json['lessons'] as List? ?? const [])
           .map((l) => StudyLesson.fromJson(l as Map<String, dynamic>))

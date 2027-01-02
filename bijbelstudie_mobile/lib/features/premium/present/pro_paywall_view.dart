@@ -11,6 +11,7 @@ import '../domain/paywall_copy.dart';
 import '../domain/price_framing.dart';
 import '../domain/trial_offer.dart';
 import '../../../i18n/i18n.dart';
+import '../../../i18n/content.dart';
 
 /// The Pro paywall, design 35c.
 ///
@@ -118,7 +119,9 @@ class ProPaywallView extends StatelessWidget {
 
   /// The lines for a reader nothing is known about.
   static final List<String> defaultBenefits = [
-    tr('premium.pro_paywall_view.alle-commentaren-matthew-henry-en-dachsel'),
+    content.hasCommentaries
+        ? tr('premium.pro_paywall_view.alle-commentaren-matthew-henry-en-dachsel')
+        : tr('premium.paywall_copy.offline-lezen-zonder-verbinding'),
     tr('premium.pro_paywall_view.200-ai-vragen-per-dag-in'),
     tr('premium.pro_paywall_view.grondtekst-in-hebreeuws-en-grieks'),
     tr('premium.pro_paywall_view.onbeperkt-notities-bij-elk-vers'),

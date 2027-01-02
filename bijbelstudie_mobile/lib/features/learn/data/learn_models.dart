@@ -1,7 +1,7 @@
 /// "Mijn pad" as `/api/v1/learn` answers it (the website's lib/learn/state.ts).
 library;
 
-import '../../leerpad/data/leerpad_titles.g.dart';
+import '../../leerpad/data/lesson_titles.dart';
 import '../../../i18n/i18n.dart';
 
 int _int(Object? v) => v is num ? v.round() : 0;
@@ -236,7 +236,7 @@ class LearnState {
     final review = _map(j['review']);
     // The server names a lesson after the part of the book it is in, so several
     // in a row are called the same. The lesson itself has a title of its own.
-    final titles = leerpadTitles[_str(study?['id'])] ?? const <int, String>{};
+    final titles = lessonTitles[_str(study?['id'])] ?? const <int, String>{};
     final serverTitle = _str(top?['title']);
     final topDay = top?['day'] is num ? _int(top?['day']) : null;
     final topIsLesson = _list(j['nodes'])

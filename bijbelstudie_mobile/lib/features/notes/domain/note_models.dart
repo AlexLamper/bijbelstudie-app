@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../i18n/content.dart';
 import '../../../i18n/i18n.dart';
 
 /// Records that sync with `/api/v1/{notes,highlights,bookmarks,reading-history}`.
@@ -151,7 +152,7 @@ class StudyNote {
       verseEnd: (data['verseEnd'] as num?)?.toInt(),
       verseText: (data['verseText'] as String? ?? '').trim(),
       noteText: (data['noteText'] as String? ?? '').trim(),
-      translation: data['translation'] as String? ?? 'statenvertaling',
+      translation: data['translation'] as String? ?? content.defaultBible,
       color: HighlightColorX.fromId(data['highlightColor'] as String?),
       tags: (data['tags'] as List<dynamic>? ?? const []).map((e) => e.toString()).toList(),
       isHighlight: record['kind'] == 'highlight',
@@ -202,7 +203,7 @@ class Bookmark {
       book: data['book'] as String? ?? '',
       chapter: (data['chapter'] as num?)?.toInt() ?? 0,
       verse: (data['verse'] as num?)?.toInt(),
-      version: data['version'] as String? ?? 'statenvertaling',
+      version: data['version'] as String? ?? content.defaultBible,
       label: data['label'] as String?,
       updatedAt:
           DateTime.tryParse(record['updatedAt'] as String? ?? '') ?? DateTime.now(),
@@ -244,7 +245,7 @@ class ReadingPosition {
       id: record['id'] as String,
       book: data['book'] as String? ?? '',
       chapter: (data['chapter'] as num?)?.toInt() ?? 0,
-      version: data['version'] as String? ?? 'statenvertaling',
+      version: data['version'] as String? ?? content.defaultBible,
       scrollProgress: (data['scrollProgress'] as num?)?.toDouble() ?? 0,
       readAt: DateTime.tryParse(data['readAt'] as String? ?? '') ?? DateTime.now(),
     );

@@ -12,5 +12,5 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:scaleType="centerCrop"
-        android:contentDescription="Tekst van de dag" />
+        android:contentDescription="@string/verse_widget_title" />
 </FrameLayout>

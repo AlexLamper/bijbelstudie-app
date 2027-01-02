@@ -3,13 +3,15 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>nl</string>
+	<string>en</string>
 	<key>CFBundleLocalizations</key>
 	<array>
+		<string>en</string>
 		<string>nl</string>
+		<string>de</string>
 	</array>
 	<key>CFBundleDisplayName</key>
-	<string>BijbelStudie</string>
+	<string>BibleLeap</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -17,7 +19,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>BijbelStudie</string>
+	<string>BibleLeap</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -99,10 +101,10 @@
 	     this dialog ever appears; contacts are optional and the app works
 	     without them (App Store Review 5.1.1(i) and 5.1.2). -->
 	<key>NSContactsUsageDescription</key>
-	<string>Zo zie je wie van je contacten BijbelStudie al gebruikt en kun je anderen uitnodigen. Namen blijven op je telefoon; naar onze server gaan alleen versleutelde codes.</string>
+	<string>See which of your contacts already use BibleLeap and invite others. Names stay on your phone; only encrypted codes are sent to our server.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>BijbelStudie gebruikt je foto's alleen om een profielfoto te kiezen. Er wordt alleen de foto geüpload die je zelf selecteert.</string>
+	<string>BibleLeap uses your photos only to choose a profile picture. Only the photo you select is uploaded.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>BijbelStudie gebruikt je camera alleen om een profielfoto te maken.</string>
+	<string>BibleLeap uses your camera only to take a profile picture.</string>
 	</dict>
 	</plist>

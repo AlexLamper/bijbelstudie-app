@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import '../../../i18n/content.dart';
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -224,8 +225,8 @@ class ReaderLocationController extends Notifier<ReaderLocation> {
     // The start chapter, but `restored: false`: a placeholder to satisfy the
     // type, not an answer. It is only ever painted once [_hydrate] has confirmed that
     // this reader has genuinely never opened a chapter.
-    return const ReaderLocation(
-      versionId: 'statenvertaling',
+    return ReaderLocation(
+      versionId: content.defaultBible,
       book: BibleBooks.startBook,
       chapter: 1,
     );

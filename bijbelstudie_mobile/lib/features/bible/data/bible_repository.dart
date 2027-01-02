@@ -1,4 +1,5 @@
 import 'package:dio/dio.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/api/api_client.dart';
@@ -42,6 +43,7 @@ class BibleRepository {
     return (data['bibles'] as List<dynamic>)
         .whereType<Map<String, dynamic>>()
         .map(BibleSource.fromJson)
+        .where((b) => content.allowsBible(b.id))
         .toList();
   }
 

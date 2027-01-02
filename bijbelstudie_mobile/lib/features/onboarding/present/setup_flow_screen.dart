@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import '../../../i18n/content.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -591,7 +592,7 @@ class _TranslationStep extends ConsumerWidget {
     // (answer key, translation id or null for unsure, label)
     final choices = <(int, String?, String)>[
       for (var i = 0; i < _choices.length; i++)
-        if (available == null || available.contains(_choices[i].$1))
+        if (content.allowsBible(_choices[i].$1) && (available == null || available.contains(_choices[i].$1)))
           (i, _choices[i].$1, _choices[i].$2),
       for (var i = 0; i < extras.length; i++)
         (_extraBase + i, extras[i].$1, extras[i].$2),

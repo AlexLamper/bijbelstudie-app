@@ -1,4 +1,5 @@
 import '../../studies/data/enrollment_models.dart';
+import '../../../i18n/content.dart' as lang;
 import '../../../i18n/format.dart';
 import '../../../i18n/i18n.dart';
 
@@ -79,12 +80,12 @@ class LessonPayload {
       passage: LessonPassage.fromJson(
         (json['passage'] as Map<String, dynamic>?) ?? const {},
       ),
-      translation: json['translation'] as String? ?? 'statenvertaling',
+      translation: json['translation'] as String? ?? lang.content.defaultBible,
       translations: (json['translations'] as List? ?? const [])
           .whereType<Map<String, dynamic>>()
           .map(LessonTranslation.fromJson)
           .toList(growable: false),
-      commentaryId: json['commentaryId'] as String? ?? 'kingcomments_nl',
+      commentaryId: json['commentaryId'] as String? ?? lang.content.defaultCommentary,
       content: LessonContent.fromJson(
         (json['content'] as Map<String, dynamic>?) ?? const {},
       ),

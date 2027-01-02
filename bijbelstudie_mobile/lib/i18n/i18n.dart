@@ -20,9 +20,11 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'app_locale.dart';
 import 'books.dart';
 import 'nl.g.dart';
+import 'places.dart';
 
 export 'app_locale.dart' show AppLocale;
 export 'books.dart' show bookLabel, refLabel;
+export 'places.dart' show placeLabel;
 
 AppLocale _locale = AppLocale.nl;
 Map<String, String> _texts = const {};
@@ -36,6 +38,7 @@ Future<void> initI18n() async {
   try {
     final json = jsonDecode(await rootBundle.loadString('assets/i18n/${locale.code}.json')) as Map;
     setLocale(locale, json.cast<String, String>());
+    await loadPlaceNames(locale.code);
   } catch (_) {
     // Without its dictionary a language is no use: stay Dutch altogether.
   }

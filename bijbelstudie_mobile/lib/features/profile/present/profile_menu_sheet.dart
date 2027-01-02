@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../i18n/content.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -80,7 +81,7 @@ Future<void> showProfileMenuSheet(
                     tr('profile.profile_menu_sheet.favoriete-teksten'),
                     () => go(() => context.push('/profile/favorieten')),
                   ),
-                  _row(
+                  if (content.dutchExtras) _row(
                     LucideIcons.library,
                     tr('profile.profile_menu_sheet.bibliotheek'),
                     () => go(() => context.go('/bronnen')),

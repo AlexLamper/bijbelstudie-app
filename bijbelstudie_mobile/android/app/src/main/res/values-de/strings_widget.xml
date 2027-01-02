@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="verse_widget_description">Jeden Tag ein Vers auf deinem Startbildschirm</string>
+    <string name="verse_widget_title">Vers des Tages</string>
+</resources>

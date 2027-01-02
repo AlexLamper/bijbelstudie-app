@@ -9,9 +9,15 @@ Werk op de branch `i18n/bibleleap`. Nooit naar `main` pushen zonder ja van Alex:
 
 - `lib/i18n/i18n.dart`: `tr('sleutel', {'veld': waarde})`. De taal wordt een keer gekozen, als eerste in `main()`, en
   verandert daarna niet meer. Daarom mag `tr` overal staan, ook buiten een widget.
-- Volgorde: `--dart-define=APP_LOCALE=de`, dan de opgeslagen keuze (`app.locale`), dan de taal van het toestel, dan Nederlands.
-- Alleen Nederlands staat aan (`_released` in `app_locale.dart`). Opgeslagen keuze en toesteltaal tellen pas mee voor een
-  taal die aan staat, of met de testvlag `--dart-define=I18N_PREVIEW=true`. Een gebruiker ziet dus nooit ineens Duits.
+- Nederlands, Duits en Engels staan aan. Volgorde: `--dart-define=APP_LOCALE=de`, dan de keuze in Instellingen
+  (`app.locale`, geldt na opnieuw openen), dan de taal van het toestel; een onbekende taal krijgt Engels.
+- Wie de app al gebruikte toen er alleen Nederlands was, blijft Nederlands tot hij zelf kiest (zelfde account en notities).
+- Per taal (`lib/i18n/content.dart`, naast `content.ts` en `brand.ts` van de website): merk, server
+  (`de.` / `en.bibleleap.app`), standaardbijbel, commentaren, bibliotheek, socials, inzichten, Joel en Maleachi.
+  Elke taal heeft een eigen server en dus eigen accounts en tokens.
+- Lessen, lestitels en plaatsnamen: `python3 scripts/i18n/lessen.py <website-repo>` kopieert ze van de website.
+- Buiten Dart: `ios/*/{nl,de,en}.lproj`, `res/values{,-nl,-de}`, en de widgets (`app_language`).
+- Winkelteksten: `docs/i18n/winkel/`.
 - `assets/i18n/nl.json` is de bron. Het script schrijft er `lib/i18n/nl.g.dart` van, dat in de app zit: Nederlands
   wacht op geen bestand. Andere talen zijn een asset (regel in `pubspec.yaml`); wat daar ontbreekt is Nederlands.
 - `books.dart`: de Nederlandse boeknaam blijft overal de sleutel, `bookLabel` / `refLabel` maken hem leesbaar
@@ -63,19 +69,16 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
 
 ## Nog te doen
 
-- [ ] Overgenomen Duitse teksten nalezen op hun plek: de website kan een kort woord anders bedoelen
-- [ ] "{kind} bij {reference} verwijderen" krijgt de soort in kleine letters (`note_row.dart`); in het Duits staat hij daarom tussen haakjes
-- [ ] Op een echt toestel kijken in het Duits: lange woorden, afgebroken knoppen
-- [ ] Server: de app praat met `www.bijbelstudie.io` en die antwoordt Nederlands. Duits vraagt een eigen adres
-      (`API_BASE_URL`, `SITE_URL`, `PRIVACY_POLICY_URL`, `TERMS_OF_SERVICE_URL`). Daar komen ook vandaan: studietitels,
-      knoptekst op het lespad, weekdagen in de reeks, foutmeldingen, meldingen
-- [ ] Vaste adressen in tekst en code die naar bijbelstudie.io wijzen: uitnodiging, delen, `AppConfig`
-- [ ] Inhoud per taal: `assets/leerpad/` en `leerpad_titles.g.dart` (1.189 lessen), inzichten, plaatsen op de kaart
-- [ ] Standaardbijbel (`statenvertaling`) en standaardcommentaar (`kingcomments_nl`) per taal; rechten eerst nakijken
-- [ ] Versnummering: `verse_numbering.dart` rekent om naar Nederlandse vertalingen
-- [ ] Buiten Dart: widget op iOS (`ios/VerseWidget`) en Android (`strings_widget.xml`), toestemmingsteksten in `Info.plist`, app-naam, winkelteksten
-- [ ] Een keuze voor de taal in Instellingen; `storeLocale` bestaat al, er roept nog niets hem aan
-- [ ] `friend_suggestions_section.dart` kort "gezamenlijke vrienden" in door woorden te vervangen; in een andere taal staat daar de lange tekst
-- [ ] Voorlezen: de app heeft geen voorleesstem in de code. Komt die er, gebruik dan `appLocale.tag`
+- [ ] **Eerst:** de.bibleleap.app en en.bibleleap.app bestaan nog niet (404). Zonder die sites kan een Duitse of Engelse
+      app niets laden: niet samenvoegen met `main` voor ze live zijn, met `/api/v1`, `/api/bible/daytext` en inloggen
+      met Google en Apple
+- [ ] De Android- en iOS-code (widgets, `Info.plist`, `project.pbxproj`) is niet gebouwd: hier is geen SDK
+- [ ] Op een echt toestel kijken in het Duits en Engels: lange woorden, afgebroken knoppen, appnaam, widget
+- [ ] Overgenomen Duitse teksten nalezen op hun plek
+- [ ] Gedeelde links (App Links / Universal Links) voor de bibleleap-adressen; nu openen die in de browser
+- [ ] Het filmpje van de widget-uitleg (`assets/videos/`) is Nederlands; ook winkelschermafbeeldingen ontbreken
+- [ ] `verse_numbering.ts` op de website kent `bsb` niet, terwijl die Engels telt (Psalm 51 heeft 19 verzen); de app wel
+- [ ] "{kind} bij {reference} verwijderen" krijgt de soort in kleine letters (`note_row.dart`)
+- [ ] `friend_suggestions_section.dart` kort "gezamenlijke vrienden" alleen in het Nederlands in
 
 Bewust Nederlands gebleven: het beheer, voorbeeldgegevens, meldingen over een vraag en de prijsdiagnose (die gaan naar Alex).

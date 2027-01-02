@@ -13,7 +13,30 @@ import WidgetKit
 // are read from the app's own Flutter assets, so nothing is shipped twice.
 
 private let appGroupId = "group.com.bijbel-studie.app"
-private let feedURL = "https://www.bijbelstudie.io/api/bible/daytext"
+
+// The sites of lib/i18n/content.dart, and the words of the widget itself.
+private struct Language {
+    let site: String
+    let bible: String
+    let title: String
+    let name: String
+    let about: String
+    let cacheKey: String
+    let offline: [Verse]
+}
+
+/// The app's language. A widget from before there was a second one is Dutch;
+/// one added before the app was opened follows the phone.
+private var language: Language {
+    let defaults = UserDefaults(suiteName: appGroupId)
+    let code = defaults?.string(forKey: "app_language")
+        ?? (defaults?.string(forKey: "verse_version") != nil ? "nl" : String((Locale.preferredLanguages.first ?? "nl").prefix(2)))
+    switch code {
+    case "nl": return dutch
+    case "de": return german
+    default: return english
+    }
+}
 
 struct Verse: Codable {
     let text: String
@@ -30,6 +53,10 @@ struct Verse: Codable {
         case "hsv": return "HSV"
         case "nbg51": return "NBG51"
         case "openvertaling": return "OV"
+        case "luther1912": return "LUT"
+        case "bsb": return "BSB"
+        case "kjv": return "KJV"
+        case "web": return "WEB"
         default: return ""
         }
     }
@@ -49,16 +76,37 @@ struct Verse: Codable {
     }
 }
 
-// Only for a widget added without any connection: public-domain
-// Statenvertaling, replaced as soon as the feed answers.
-private let offlineVerses = [
-    Verse(text: "Uw woord is een lamp voor mijn voet, en een licht voor mijn pad.",
-          reference: "Psalmen 119:105", book: "Psalmen", chapter: 119, verse: 105,
-          versionId: "statenvertaling", attribution: nil),
-    Verse(text: "De HEERE is mijn Herder, mij zal niets ontbreken.",
-          reference: "Psalmen 23:1", book: "Psalmen", chapter: 23, verse: 1,
-          versionId: "statenvertaling", attribution: nil),
-]
+// The offline verses are only for a widget added without any connection
+// (public-domain texts), replaced as soon as the feed answers. The book stays
+// the Dutch key the app's links use.
+private func psalm(_ chapter: Int, _ verse: Int, _ reference: String, _ versionId: String, _ text: String) -> Verse {
+    Verse(text: text, reference: reference, book: "Psalmen", chapter: chapter, verse: verse,
+          versionId: versionId, attribution: nil)
+}
+
+private let dutch = Language(
+    site: "https://www.bijbelstudie.io", bible: "statenvertaling", title: "TEKST VAN DE DAG",
+    name: "Tekst van de dag", about: "Elke dag een vers op je beginscherm.", cacheKey: "widget_verse",
+    offline: [
+        psalm(119, 105, "Psalmen 119:105", "statenvertaling", "Uw woord is een lamp voor mijn voet, en een licht voor mijn pad."),
+        psalm(23, 1, "Psalmen 23:1", "statenvertaling", "De HEERE is mijn Herder, mij zal niets ontbreken."),
+    ])
+
+private let german = Language(
+    site: "https://de.bibleleap.app", bible: "luther1912", title: "VERS DES TAGES",
+    name: "Vers des Tages", about: "Jeden Tag ein Vers auf deinem Startbildschirm.", cacheKey: "widget_verse_de",
+    offline: [
+        psalm(119, 105, "Psalm 119,105", "luther1912", "Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege."),
+        psalm(23, 1, "Psalm 23,1", "luther1912", "Der HERR ist mein Hirte, mir wird nichts mangeln."),
+    ])
+
+private let english = Language(
+    site: "https://en.bibleleap.app", bible: "bsb", title: "VERSE OF THE DAY",
+    name: "Verse of the day", about: "A verse on your home screen every day.", cacheKey: "widget_verse_en",
+    offline: [
+        psalm(119, 105, "Psalm 119:105", "bsb", "Your word is a lamp to my feet and a light to my path."),
+        psalm(23, 1, "Psalm 23:1", "bsb", "The LORD is my shepherd; I shall not want."),
+    ])
 
 private func dayNumber(_ date: Date) -> Int {
     let parts = Calendar(identifier: .gregorian).dateComponents([.year, .month, .day], from: date)
@@ -84,27 +132,27 @@ struct VerseProvider: TimelineProvider {
     private var defaults: UserDefaults? { UserDefaults(suiteName: appGroupId) }
 
     private var version: String {
-        defaults?.string(forKey: "verse_version") ?? "statenvertaling"
+        defaults?.string(forKey: "verse_version") ?? language.bible
     }
 
     private func cached() -> Verse? {
-        guard let data = defaults?.data(forKey: "widget_verse") else { return nil }
+        guard let data = defaults?.data(forKey: language.cacheKey) else { return nil }
         return try? JSONDecoder().decode(Verse.self, from: data)
     }
 
     private func offline() -> Verse {
-        offlineVerses[dayNumber(Date()) % offlineVerses.count]
+        language.offline[dayNumber(Date()) % language.offline.count]
     }
 
     private func fetch(_ completion: @escaping (Verse?) -> Void) {
-        var components = URLComponents(string: feedURL)!
+        var components = URLComponents(string: "\(language.site)/api/bible/daytext")!
         components.queryItems = [URLQueryItem(name: "version", value: version)]
         let request = URLRequest(url: components.url!, timeoutInterval: 10)
         URLSession.shared.dataTask(with: request) { data, response, _ in
             guard let data, (response as? HTTPURLResponse)?.statusCode == 200,
                   let verse = try? JSONDecoder().decode(Verse.self, from: data)
             else { return completion(nil) }
-            defaults?.set(data, forKey: "widget_verse")
+            defaults?.set(data, forKey: language.cacheKey)
             completion(verse)
         }.resume()
     }
@@ -202,7 +250,7 @@ struct VerseWidgetView: View {
     var body: some View {
         let _ = registerFonts
         VStack(alignment: .leading, spacing: 3) {
-            Text("TEKST VAN DE DAG")
+            Text(language.title)
                 .font(.custom("Inter", fixedSize: 9.5).weight(.bold))
                 .kerning(1.4)
                 .foregroundColor(.white.opacity(0.72))
@@ -256,8 +304,8 @@ struct VerseWidget: Widget {
         StaticConfiguration(kind: kind, provider: VerseProvider()) { entry in
             VerseWidgetView(entry: entry)
         }
-        .configurationDisplayName("Tekst van de dag")
-        .description("Elke dag een vers op je beginscherm.")
+        .configurationDisplayName(language.name)
+        .description(language.about)
         .supportedFamilies([.systemSmall, .systemMedium])
         .contentMarginsDisabledIfAvailable()
     }

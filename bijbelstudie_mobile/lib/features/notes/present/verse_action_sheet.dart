@@ -1,4 +1,5 @@
 import 'dart:async';
+import '../../../i18n/content.dart';
 import 'package:flutter/material.dart';
 
 import '../../premium/present/promo_moments.dart';
@@ -544,7 +545,7 @@ class _VerseActionSheet extends ConsumerWidget {
             const SizedBox(height: 20),
             RuleGrid(
               children: [
-                TourAnchor(
+                if (content.hasCommentaries) TourAnchor(
                   id: TourAnchorIds.sheetCommentary,
                   child: RuleListTile(
                     onTap: () => _openCommentary(context, ref),

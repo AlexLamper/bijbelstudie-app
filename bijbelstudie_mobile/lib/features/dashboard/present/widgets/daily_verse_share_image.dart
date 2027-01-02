@@ -10,6 +10,7 @@ import '../../../../core/theme/app_theme.dart';
 import 'daily_verse_photo.dart';
 import 'daily_verse_scrim.dart';
 import '../../../../i18n/i18n.dart';
+import '../../../../i18n/content.dart';
 
 /// The share image's size in logical pixels; captured at [_pixelRatio] this
 /// is 1440 x 2560, the 9:16 of a WhatsApp or Instagram status. Above the
@@ -320,7 +321,7 @@ class _Wordmark extends StatelessWidget {
           ),
           const SizedBox(width: 7),
           Text(
-            'bijbelstudie.io/app',
+            '${content.host}/app',
             style: AppTheme.bodyStrong.copyWith(
               fontSize: 13,
               letterSpacing: 0.4,

@@ -103,10 +103,14 @@ flutter:
     # The dictionaries. Dutch is compiled in (lib/i18n/nl.g.dart), so only the
     # other languages travel as files.
     - assets/i18n/de.json
+    - assets/i18n/en.json
     - assets/images/
     - assets/images/daytext/
     - assets/leerpad/
     - assets/leerpad/inzichten/
+    # The website's lessons in German and English (scripts/i18n/lessen.py).
+    - assets/leerpad/de/
+    - assets/leerpad/en/
     # Background music (Pro): six public-domain / CC0 loops, ~9 MB. Sources
     # and licences in lib/features/music/data/music_tracks.dart.
     - assets/music/
