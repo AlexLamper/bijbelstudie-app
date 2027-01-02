@@ -21,7 +21,9 @@ Werk op de branch `i18n/bibleleap`. Nooit naar `main` pushen zonder ja van Alex:
 - `assets/i18n/nl.json` is de bron. Het script schrijft er `lib/i18n/nl.g.dart` van, dat in de app zit: Nederlands
   wacht op geen bestand. Andere talen zijn een asset (regel in `pubspec.yaml`); wat daar ontbreekt is Nederlands.
 - `books.dart`: de Nederlandse boeknaam blijft overal de sleutel, `bookLabel` / `refLabel` maken hem leesbaar
-  (`Johannes 3:16` wordt `Johannes 3,16`). Een veld dat `book`, `bookName`, `ref`, `reference` of `passage` heet, gaat er vanzelf doorheen.
+  (`Johannes 3:16` wordt `Johannes 3,16`). Lesverwijzingen en het dagvers
+  van de server blijven Nederlands: toon ze altijd via `refLabel`, ook bij kopieren. De Android- en iOS-widget hebben hun
+  eigen lijst boeknamen (`test_i18n/books_test.dart` vergelijkt ze). Een veld dat `book`, `bookName`, `ref`, `reference` of `passage` heet, gaat er vanzelf doorheen.
 - `format.dart`: datums en getallen. Prijzen komen kant-en-klaar van de winkel. De teksten van Flutter zelf volgen de taal.
 
 ## Draaien

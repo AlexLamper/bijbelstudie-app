@@ -152,7 +152,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
     final books = <_Book>[];
     for (final study in studies) {
       final position = BibleBooks.all.indexOf(
-        BibleBooks.toCanonical(study.shortName),
+        BibleBooks.toCanonical(bookKey(study.shortName)),
       );
       if (position < 0) continue;
       books.add(

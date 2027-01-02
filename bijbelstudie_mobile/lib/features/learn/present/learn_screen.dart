@@ -217,7 +217,7 @@ class _LearnScreenState extends ConsumerState<LearnScreen> {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              PathBackdrop(mood: PathMood.of(study.title), scroll: _scroll),
+              PathBackdrop(mood: PathMood.of('${study.title} ${bookKey(study.shortName)}'), scroll: _scroll),
               RefreshIndicator(
                 color: AppTheme.teal,
                 onRefresh: _refresh,

@@ -525,7 +525,7 @@ class _VerseActionSheet extends ConsumerWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Eyebrow(reference),
+            Eyebrow(refLabel(reference)),
             const SizedBox(height: 12),
             Text(
               verse.text,

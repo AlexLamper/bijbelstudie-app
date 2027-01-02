@@ -106,7 +106,7 @@ class LessonGuideScreen extends ConsumerWidget {
                     ),
                   ),
                   title: scene.title,
-                  text: scene.ref,
+                  text: refLabel(scene.ref),
                 ),
             ]),
           ],

@@ -135,7 +135,7 @@ class _JourneyViewState extends State<JourneyView> {
               controller: _scroll,
               padding: const EdgeInsets.fromLTRB(20, 6, 20, 16),
               children: [
-                LesEyebrow(_now.ref),
+                LesEyebrow(refLabel(_now.ref)),
                 const SizedBox(height: 2),
                 Text(_now.title, style: LesText.question),
                 const SizedBox(height: 10),

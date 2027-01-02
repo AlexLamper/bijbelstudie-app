@@ -168,14 +168,28 @@ String bookLabel(String name) {
 
 final RegExp _reference = RegExp(r'^(\d?\s*\D+?)(\s+\d[\s\S]*)?$');
 
+/// The Dutch key of a name the server already put in the reader's language
+/// ("1. Mose" -> "Genesis"), for a study title that has to be matched with the
+/// canon. Any other name, and every name in Dutch, comes back as it is.
+String bookKey(String name) {
+  final local = _books[appLocale];
+  if (local == null) return name;
+  final index = local.names.split('|').indexOf(name);
+  return index < 0 ? name : BibleBooks.all[index];
+}
+
+/// The lesson data joins two passages of one reference with a Dutch "en".
+final RegExp _and = RegExp(r'(?<=\d) en (?=\d)');
+
 /// "Johannes 3:16-18" -> "Johannes 3,16-18". A book name alone works too; any
 /// other text is left alone.
 String refLabel(String reference) {
   final local = _books[appLocale];
   if (local == null) return reference;
-  final match = _reference.firstMatch(reference);
+  final text = reference.replaceAll(_and, tr('leerpad.verse_numbering.en'));
+  final match = _reference.firstMatch(text);
   final index = match == null ? null : _bookIndex(match[1]!);
-  if (match == null || index == null) return reference;
+  if (match == null || index == null) return text;
   final rest = (match[2] ?? '').replaceAllMapped(RegExp(r'(\d):(\d)'), (m) => '${m[1]}${local.verse}${m[2]}');
   final name = index == _psalms && rest.isNotEmpty ? local.psalm : local.names.split('|')[index];
   return '$name$rest';

@@ -308,7 +308,7 @@ class _Content extends StatelessWidget {
               if (reference.isNotEmpty) ...[
                 const SizedBox(height: 6),
                 Text(
-                  reference,
+                  refLabel(reference),
                   style: AppTheme.meta.copyWith(
                     fontWeight: FontWeight.w700,
                     color: AppTheme.tealStrong,

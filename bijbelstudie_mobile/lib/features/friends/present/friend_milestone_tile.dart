@@ -95,7 +95,7 @@ final _serverOnly = <String, (String, String, IconData, BadgeTone)>{
 /// does not know falls back to the name the server sent along.
 BadgeDefinition friendMilestoneBadge(FriendPost post) {
   final source = post.sourceId ?? '';
-  final reference = post.reference?.trim() ?? '';
+  final reference = refLabel(post.reference?.trim() ?? '');
   final body = post.body.trim();
   BadgeDefinition make(String label, String description, IconData icon, BadgeTone tone) =>
       BadgeDefinition(

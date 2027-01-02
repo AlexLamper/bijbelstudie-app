@@ -137,7 +137,7 @@ class _CrossRefSheetState extends ConsumerState<_CrossRefSheet> {
               children: [
                 Flexible(
                   child: Text(
-                    reference,
+                    refLabel(reference),
                     style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
                     overflow: TextOverflow.ellipsis,
                   ),

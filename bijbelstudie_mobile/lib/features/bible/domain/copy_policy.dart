@@ -101,7 +101,7 @@ String formatVerseForCopy({
   String? attribution,
 }) {
   final cited = (attribution == null || attribution.isEmpty)
-      ? reference
-      : '$reference - $attribution';
+      ? refLabel(reference)
+      : '${refLabel(reference)} - $attribution';
   return '${text.trim()}\n\n$cited';
 }

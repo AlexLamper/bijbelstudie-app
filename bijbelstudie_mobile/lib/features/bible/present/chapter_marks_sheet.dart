@@ -111,7 +111,7 @@ class _MarkRow extends StatelessWidget {
       button: verse != null,
       label: verse != null
           ? tr('bible.chapter_marks_sheet.ga-naar', {'reference': note.reference})
-          : note.reference,
+          : refLabel(note.reference),
       child: RuleListTile(
         onTap: verse == null ? null : () => onJump(verse),
         child: Row(
