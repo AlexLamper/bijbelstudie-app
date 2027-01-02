@@ -40,7 +40,12 @@ String plainText(String s) => s
     .replaceAll(RegExp('[ëéèê]'), 'e')
     .replaceAll(RegExp('[ïí]'), 'i')
     .replaceAll(RegExp('[üú]'), 'u')
-    .replaceAll(RegExp('[öó]'), 'o');
+    .replaceAll(RegExp('[öó]'), 'o')
+    // Spanish, Portuguese and French book names.
+    .replaceAll(RegExp('[áàâã]'), 'a')
+    .replaceAll('ç', 'c')
+    .replaceAll('î', 'i')
+    .replaceAll(RegExp('[ôõ]'), 'o');
 
 /// A book and a chapter in a search: "openbaring 7", "openb 7", "1 kor 13".
 /// Every book that fits the name and has the chapter, in canonical order but

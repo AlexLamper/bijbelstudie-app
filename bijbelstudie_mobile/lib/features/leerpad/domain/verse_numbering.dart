@@ -17,6 +17,7 @@ typedef VersePiece = ({int chapter, int from, int to});
 
 const _english = {
   'asv',
+  'rv1909',
   'bsb',
   'canisiusbijbel',
   'coverdale',
@@ -242,6 +243,63 @@ const _nbgHaggai = <int, List<List<int>>>{
   ],
 };
 
+/// Reina-Valera 1909 counts like the English Bibles, except in these chapters.
+/// No rows: the numbers of the lesson. Checked against its text (Jan 2027).
+const _rv1909 = <String, Map<int, List<List<int>>>>{
+  '1 Samuël': {24: []},
+  'Numeri': {
+    12: [
+      [15, 12, 0],
+      [999, 13, -15],
+    ],
+    13: [
+      [999, 13, 1],
+    ],
+    29: [
+      [39, 29, 0],
+      [999, 30, -39],
+    ],
+    30: [
+      [999, 30, 1],
+    ],
+  },
+  '2 Samuël': {
+    20: [
+      [25, 20, 0],
+      [999, 20, -1],
+    ],
+  },
+  '2 Kronieken': {
+    33: [
+      [22, 33, 0],
+      [999, 33, -1],
+    ],
+  },
+  'Job': {
+    35: [
+      [15, 35, 0],
+      [999, 35, -1],
+    ],
+    39: [],
+    40: [
+      [19, 40, 0],
+      [999, 41, -19],
+    ],
+  },
+  'Hosea': {12: []},
+  'Jona': {
+    1: [
+      [16, 1, 0],
+      [999, 2, -16],
+    ],
+    2: [
+      [999, 2, 1],
+    ],
+  },
+  'Handelingen': {19: []},
+  '2 Korinthe': {13: []},
+};
+
 /// One verse of a lesson in the numbering of [versionId].
 VersePiece _verse(String versionId, String book, int chapter, int verse) {
   final english = _english.contains(versionId);
@@ -259,7 +317,8 @@ VersePiece _verse(String versionId, String book, int chapter, int verse) {
   }
   var rows = const <List<int>>[];
   if (english) {
-    rows = _moved[book]?[chapter] ?? rows;
+    final own = versionId == 'rv1909' ? (_rv1909[book]?[chapter]) : null;
+    rows = own ?? _moved[book]?[chapter] ?? rows;
   } else if (versionId == 'nbg51' && book == 'Haggaï') {
     rows = _nbgHaggai[chapter] ?? rows;
   }

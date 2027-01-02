@@ -29,11 +29,13 @@ final leerpadCourseProvider = FutureProvider.family<LeerpadCourse, String>((
   if (!leerpadIndex.containsKey(studyId)) {
     throw StateError('No leerpad lessons for $studyId');
   }
-  final raw = await rootBundle.loadString(
-    // The website's lessons in this language, copied as they are.
-    appLocale == AppLocale.nl ? 'assets/leerpad/$studyId.json' : 'assets/leerpad/${appLocale.code}/$studyId.json',
-    cache: false,
-  );
+  Future<String> load(String path) => rootBundle.loadString(path, cache: false);
+  // The website's lessons in this language, copied as they are. A study it has
+  // not written yet in this language is read in English.
+  final raw = appLocale == AppLocale.nl
+      ? await load('assets/leerpad/$studyId.json')
+      : await load('assets/leerpad/${appLocale.code}/$studyId.json')
+          .onError((_, _) => load('assets/leerpad/en/$studyId.json'));
   return LeerpadCourse.fromJson(jsonDecode(raw) as Map<String, dynamic>);
 });
 

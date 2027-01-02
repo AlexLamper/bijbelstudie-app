@@ -10,6 +10,7 @@ import 'package:bijbelstudie_mobile/core/data/bible_books.dart';
 import 'package:bijbelstudie_mobile/features/leerpad/data/leerpad_titles.g.dart';
 import 'package:bijbelstudie_mobile/features/leerpad/data/lesson_titles.dart';
 import 'package:bijbelstudie_mobile/i18n/content.dart';
+import 'package:bijbelstudie_mobile/features/leerpad/domain/verse_numbering.dart';
 import 'package:bijbelstudie_mobile/features/learn/data/chapter_query.dart';
 import 'package:bijbelstudie_mobile/features/premium/data/paywall_goal.dart';
 import 'package:bijbelstudie_mobile/i18n/app_locale.dart';
@@ -97,7 +98,7 @@ void main() {
 
   test('a translated text has exactly the places of the Dutch one', () {
     final place = RegExp(r'\{\w+\}');
-    for (final code in ['de', 'en']) {
+    for (final code in ['de', 'en', 'es']) {
       expect(_dict(code).keys, unorderedEquals(nlTexts.keys), reason: code);
       _dict(code).forEach((key, text) {
         expect(place.allMatches(text).map((m) => m[0]).toSet(), place.allMatches(nlTexts[key]!).map((m) => m[0]).toSet(),
@@ -117,6 +118,24 @@ void main() {
       expect(lessonTitles.keys, leerpadTitles.keys);
       expect(lessonTitles['boek-ruth']![1], isNot(leerpadTitles['boek-ruth']![1]));
     }
+  });
+
+  test('es: own server, Bible, books and lessons', () {
+    setLocale(AppLocale.es, _dict('es'));
+    expect(chooseLocale(device: 'es_ES'), AppLocale.es);
+    expect(AppConfig.siteUrl, 'https://es.bibleleap.app');
+    expect(content.bible('statenvertaling'), 'rv1909');
+    expect(BibleBooks.chaptersIn('Joël'), 3);
+    expect(BibleBooks.all.map(bookLabel).toSet(), hasLength(66));
+    for (final book in BibleBooks.all) {
+      final once = refLabel('$book 3:16');
+      expect(refLabel(once), once);
+      expect(chaptersFor('${bookLabel(book)} 1', limit: 66).map((c) => c.book), contains(book));
+    }
+    expect(refLabel('Johannes 3:16'), 'Juan 3:16');
+    expect(refLabel('Psalmen 23:1'), 'Salmo 23:1');
+    expect(lessonTitles.keys, leerpadTitles.keys);
+    expect(versePieces('rv1909', 'Psalmen', 51, 3, 3).single.from, 1);
   });
 
   group('German', () {

@@ -87,6 +87,8 @@
 		B1BE1EAFA20000000000000010 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		B1BE1EAFA20000000000000011 /* nl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = nl; path = nl.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		B1BE1EAFA20000000000000012 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B1BE1EAFA10000000000000013 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B1BE1EAFA20000000000000013 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -278,6 +280,7 @@
 				en,
 				nl,
 				de,
+				es,
 				Base,
 			);
 			mainGroup = 97C146E51CF9000F007C117D;
@@ -421,6 +424,7 @@
 				B1BE1EAFA10000000000000010 /* en */,
 				B1BE1EAFA10000000000000011 /* nl */,
 				B1BE1EAFA10000000000000012 /* de */,
+				B1BE1EAFA10000000000000013 /* es */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";
@@ -431,6 +435,7 @@
 				B1BE1EAFA20000000000000010 /* en */,
 				B1BE1EAFA20000000000000011 /* nl */,
 				B1BE1EAFA20000000000000012 /* de */,
+				B1BE1EAFA20000000000000013 /* es */,
 			);
 			name = InfoPlist.strings;
 			sourceTree = "<group>";

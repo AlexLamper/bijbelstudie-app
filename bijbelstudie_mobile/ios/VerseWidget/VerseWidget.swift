@@ -34,6 +34,7 @@ private var language: Language {
     switch code {
     case "nl": return dutch
     case "de": return german
+    case "es": return spanish
     default: return english
     }
 }
@@ -55,6 +56,7 @@ struct Verse: Codable {
         case "openvertaling": return "OV"
         case "luther1912": return "LUT"
         case "bsb": return "BSB"
+        case "rv1909": return "RV1909"
         case "kjv": return "KJV"
         case "web": return "WEB"
         default: return ""
@@ -106,6 +108,14 @@ private let english = Language(
     offline: [
         psalm(119, 105, "Psalm 119:105", "bsb", "Your word is a lamp to my feet and a light to my path."),
         psalm(23, 1, "Psalm 23:1", "bsb", "The LORD is my shepherd; I shall not want."),
+    ])
+
+private let spanish = Language(
+    site: "https://es.bibleleap.app", bible: "rv1909", title: "VERSÍCULO DEL DÍA",
+    name: "Versículo del día", about: "Cada día un versículo en tu pantalla de inicio.", cacheKey: "widget_verse_es",
+    offline: [
+        psalm(119, 105, "Salmos 119:105", "rv1909", "Lámpara es á mis pies tu palabra, y lumbrera á mi camino."),
+        psalm(23, 1, "Salmos 23:1", "rv1909", "Jehová es mi pastor; nada me faltará."),
     ])
 
 private func dayNumber(_ date: Date) -> Int {

@@ -77,6 +77,13 @@ const Map<AppLocale, AppContent> _content = {
     defaultCommentary: '',
     bibles: {'bsb', 'kjv', 'web'},
   ),
+  AppLocale.es: AppContent(
+    brand: 'BibleLeap',
+    origin: 'https://es.bibleleap.app',
+    defaultBible: 'rv1909',
+    defaultCommentary: '',
+    bibles: {'rv1909', 'kjv', 'web'},
+  ),
 };
 
 /// The content of this run's language.

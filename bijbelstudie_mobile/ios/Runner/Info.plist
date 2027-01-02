@@ -9,6 +9,7 @@
 		<string>en</string>
 		<string>nl</string>
 		<string>de</string>
+		<string>es</string>
 	</array>
 	<key>CFBundleDisplayName</key>
 	<string>BibleLeap</string>
