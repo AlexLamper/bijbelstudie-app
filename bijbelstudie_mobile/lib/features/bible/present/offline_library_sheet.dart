@@ -50,7 +50,7 @@ class _OfflineLibrary extends ConsumerWidget {
               controller: controller,
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
-                Text(location.book, style: AppTheme.h3),
+                Text(bookLabel(location.book), style: AppTheme.h3),
                 const SizedBox(height: 10),
                 BookDownloadButton(
                   versionId: location.versionId,
@@ -214,7 +214,7 @@ class _OfflineBookTile extends ConsumerWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      book.book,
+                      bookLabel(book.book),
                       style: AppTheme.body.copyWith(
                         height: 1.35,
                         fontWeight: FontWeight.w700,

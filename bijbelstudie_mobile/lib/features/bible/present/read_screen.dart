@@ -1154,5 +1154,5 @@ class _ArrowButton extends StatelessWidget {
 /// passage up in that translation themselves.
 Future<void> shareChapter(ChapterContent chapter) {
   final text = chapter.shareText();
-  return Share.share(text ?? chapter.reference, subject: chapter.reference);
+  return Share.share(text ?? refLabel(chapter.reference), subject: refLabel(chapter.reference));
 }

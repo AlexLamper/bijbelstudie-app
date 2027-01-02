@@ -374,7 +374,7 @@ class _BookmarksTab extends ConsumerWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     NoteMetaLine(
-                      reference: bookmark.reference,
+                      reference: refLabel(bookmark.reference),
                       date: dutchRelativeDate(bookmark.updatedAt),
                     ),
                     if (bookmark.label != null) ...[
@@ -410,9 +410,9 @@ class _BookmarksTab extends ConsumerWidget {
       // the quoted text when there is one.
       final label = bookmark.label?.trim();
       final text = (label == null || label.isEmpty)
-          ? bookmark.reference
-          : '$label\n\n${bookmark.reference}';
-      await shareRowText(context, text: text, subject: bookmark.reference);
+          ? refLabel(bookmark.reference)
+          : '$label\n\n${refLabel(bookmark.reference)}';
+      await shareRowText(context, text: text, subject: refLabel(bookmark.reference));
       return;
     }
 

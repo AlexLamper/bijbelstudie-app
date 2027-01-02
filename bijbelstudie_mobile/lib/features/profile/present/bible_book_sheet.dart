@@ -25,7 +25,7 @@ Future<void> showShelfBookSheet(
   required void Function(int chapter) onRead,
 }) => showLearnSheet<void>(
   context,
-  label: book.name,
+  label: bookLabel(book.name),
   scroll: false,
   builder: (_) => _BookSheet(
     book: book,
@@ -85,7 +85,7 @@ class _BookSheetState extends ConsumerState<_BookSheet> {
                   children: [
                     Semantics(
                       header: true,
-                      child: Text(book.name, style: AppTheme.h2),
+                      child: Text(bookLabel(book.name), style: AppTheme.h2),
                     ),
                     Text(
                       book.completed

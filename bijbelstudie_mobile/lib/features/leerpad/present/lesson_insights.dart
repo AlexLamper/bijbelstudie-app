@@ -342,7 +342,7 @@ class _InsightSheetState extends ConsumerState<_InsightSheet> {
             ),
           ),
           const SizedBox(height: 8),
-          Text(now.reference, style: _small),
+          Text(refLabel(now.reference), style: _small),
         ],
       ),
     ),
@@ -466,7 +466,7 @@ class _FullCommentaryScreenState extends ConsumerState<_FullCommentaryScreen> {
                       children: [
                         Text(insight.source.name, style: AppTheme.h2),
                         Text(
-                          '${widget.book} ${insight.chapter}',
+                          refLabel('${widget.book} ${insight.chapter}'),
                           style: AppTheme.meta,
                         ),
                       ],

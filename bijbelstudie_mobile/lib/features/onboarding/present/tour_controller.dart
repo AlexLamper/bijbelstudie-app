@@ -12,6 +12,7 @@ import '../data/onboarding_storage.dart';
 import '../data/preferences_repository.dart';
 import '../domain/guide_machine.dart';
 import 'guide_cues.dart';
+import '../../../i18n/i18n.dart';
 
 export '../domain/guide_machine.dart';
 
@@ -53,7 +54,7 @@ class TourAnchorIds {
 
   /// The Assistent label in Studie's tab row: the label found by its text
   /// inside the row's own anchor (see [TourAnchors.rectFor]).
-  static const aiTab = '$studyMaterialsTabs#Assistent';
+  static final aiTab = '$studyMaterialsTabs#${tr('study.study_screen.assistent')}';
 
   /// The first suggested question in the assistant's empty state.
   static const aiSuggestion = 'ai-suggestion';

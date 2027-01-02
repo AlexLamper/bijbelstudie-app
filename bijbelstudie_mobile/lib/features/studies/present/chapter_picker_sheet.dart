@@ -89,7 +89,7 @@ class _ChapterPickerState extends ConsumerState<_ChapterPicker> {
                     tooltip: tr('studies.chapter_picker_sheet.alle-boeken'),
                   ),
                 Expanded(
-                  child: Text(book ?? tr('studies.chapter_picker_sheet.kies-een-hoofdstuk'), style: AppTheme.displayTitle),
+                  child: Text(book != null ? bookLabel(book) : tr('studies.chapter_picker_sheet.kies-een-hoofdstuk'), style: AppTheme.displayTitle),
                 ),
               ],
             ),
@@ -139,7 +139,7 @@ class _BookList extends StatelessWidget {
             onTap: () => onPick(name),
             child: Row(
               children: [
-                Expanded(child: Text(name, style: AppTheme.bodyStrong)),
+                Expanded(child: Text(bookLabel(name), style: AppTheme.bodyStrong)),
                 Text(
                   (studied[name]?.isNotEmpty ?? false)
                       ? '${studied[name]!.length}/${BibleBooks.chaptersIn(name)}'
@@ -197,7 +197,7 @@ class _ChapterGrid extends StatelessWidget {
               final state = isStudied ? tr('studies.chapter_picker_sheet.bestudeerd') : isRead ? tr('studies.chapter_picker_sheet.gelezen') : '';
               return Semantics(
                 button: true,
-                label: '$book $chapter$state',
+                label: '${refLabel('$book $chapter')}$state',
                 excludeSemantics: true,
                 child: InkWell(
                   borderRadius: BorderRadius.circular(AppTheme.radiusSm),

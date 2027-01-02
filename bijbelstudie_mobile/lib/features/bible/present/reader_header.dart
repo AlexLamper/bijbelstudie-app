@@ -115,7 +115,7 @@ class ReaderTitleBar extends ConsumerWidget {
                           child: Row(
                             children: [
                               Text(
-                                '${location.book} ${location.chapter}',
+                                refLabel('${location.book} ${location.chapter}'),
                                 maxLines: 1,
                                 style: AppTheme.h1.copyWith(
                                   fontSize: size,

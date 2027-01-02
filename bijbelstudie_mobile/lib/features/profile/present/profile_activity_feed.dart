@@ -295,7 +295,7 @@ class _VerseBody extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          note.reference,
+          refLabel(note.reference),
           style: AppTheme.caption.copyWith(
             color: AppTheme.teal,
             fontWeight: FontWeight.w600,
@@ -486,9 +486,9 @@ class _OverflowMenu extends ConsumerWidget {
                 note.verseText.trim(),
                 note.noteText.trim(),
               ],
-              note.reference,
+              refLabel(note.reference),
             ].where((part) => part.isNotEmpty);
-            Share.share(parts.join('\n\n'), subject: note.reference);
+            Share.share(parts.join('\n\n'), subject: refLabel(note.reference));
           case 'study':
             context.push('/studies/${study!.id}');
         }

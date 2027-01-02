@@ -74,7 +74,7 @@ class DailyVerseEntry {
 
   /// What the share sheet and the archive rows show.
   String get referenceWithVersion =>
-      version.isEmpty ? reference : '$reference $version';
+      version.isEmpty ? refLabel(reference) : '${refLabel(reference)} $version';
 }
 
 /// A verse the reader hearted, kept whole rather than as a bare reference.
@@ -106,7 +106,7 @@ class LikedVerse {
 
   /// The reference as it is printed, with the translation label when known.
   String get referenceWithVersion =>
-      version.isEmpty ? reference : '$reference $version';
+      version.isEmpty ? refLabel(reference) : '${refLabel(reference)} $version';
 
   Map<String, dynamic> toJson() => {
     'reference': reference,

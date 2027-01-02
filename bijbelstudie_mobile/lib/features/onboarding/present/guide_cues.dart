@@ -202,7 +202,7 @@ GuideCue cueFor(GuideState state, GuideView view) {
         return GuideCue(
           text: tr('onboarding.guide_cues.tik-bovenaan-op-assistent'),
           gesture: GuideGesture.tap,
-          anchors: const [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
+          anchors: [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
         );
       }
       if (state.asking) {
@@ -313,7 +313,7 @@ GuideCue tipFor(GuideStepId step) => switch (step) {
   GuideStepId.ask => GuideCue(
     text: tr('onboarding.guide_cues.tip-onder-assistent-stel-je-een'),
     gesture: GuideGesture.tap,
-    anchors: const [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
+    anchors: [TourAnchorIds.aiTab, TourAnchorIds.studyMaterialsTabs],
   ),
   GuideStepId.study => GuideCue(
     text: tr('onboarding.guide_cues.tip-houd-een-vers-ingedrukt-en'),

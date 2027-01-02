@@ -7,16 +7,14 @@
 /// they were given.
 library;
 
+import '../core/data/bible_books.dart';
 import 'i18n.dart';
 
 class _Books {
-  const _Books({required this.names, required this.short, required this.psalm, required this.verse});
+  const _Books({required this.names, required this.psalm, required this.verse});
 
   /// The 66 names in canonical order.
   final String names;
-
-  /// As short as a tile needs them.
-  final String short;
 
   /// One psalm, as in "Psalm 23".
   final String psalm;
@@ -36,10 +34,6 @@ const Map<AppLocale, _Books> _books = {
         'Apostelgeschichte|Römer|1. Korinther|2. Korinther|Galater|Epheser|Philipper|Kolosser|1. Thessalonicher|'
         '2. Thessalonicher|1. Timotheus|2. Timotheus|Titus|Philemon|Hebräer|Jakobus|1. Petrus|2. Petrus|1. Johannes|'
         '2. Johannes|3. Johannes|Judas|Offenbarung',
-    short:
-        '1. Mo|2. Mo|3. Mo|4. Mo|5. Mo|Jos|Ri|Rut|1. Sam|2. Sam|1. Kön|2. Kön|1. Chr|2. Chr|Esra|Neh|Est|Hiob|Ps|Spr|Pred|'
-        'Hld|Jes|Jer|Klgl|Hes|Dan|Hos|Joel|Am|Obd|Jona|Mi|Nah|Hab|Zef|Hag|Sach|Mal|Mt|Mk|Lk|Joh|Apg|Röm|1. Kor|2. Kor|Gal|'
-        'Eph|Phil|Kol|1. Thess|2. Thess|1. Tim|2. Tim|Tit|Phlm|Hebr|Jak|1. Petr|2. Petr|1. Joh|2. Joh|3. Joh|Jud|Offb',
   ),
 };
 
@@ -123,15 +117,15 @@ const Map<String, String> _accents = {
   'á': 'a', 'ä': 'a', 'é': 'e', 'è': 'e', 'ë': 'e', 'ê': 'e', 'í': 'i', 'ï': 'i', 'ó': 'o', 'ö': 'o', 'ú': 'u', 'ü': 'u', //
 };
 
-int? _bookIndex(String name) {
-  final plain = name
+String _plain(String name) => name
       .toLowerCase()
       .replaceAllMapped(RegExp('[áäéèëêíïóöúü]'), (m) => _accents[m[0]]!)
       .replaceAll('.', '')
       .replaceAll(RegExp(r'\s+'), ' ')
       .trim();
-  return _index[plain];
-}
+
+/// The canon's place of [name], in any spelling the app knows.
+int? _bookIndex(String name) => _index[_plain(name)] ?? _index[_plain(BibleBooks.toCanonical(name))];
 
 const int _psalms = 18;
 
@@ -141,14 +135,6 @@ String bookLabel(String name) {
   if (local == null) return name;
   final index = _bookIndex(name);
   return index == null ? name : local.names.split('|')[index];
-}
-
-/// "Genesis" -> "1. Mo"; [dutch] is the short name the Dutch app shows.
-String bookShortLabel(String name, String dutch) {
-  final local = _books[appLocale];
-  if (local == null) return dutch;
-  final index = _bookIndex(name);
-  return index == null ? dutch : local.short.split('|')[index];
 }
 
 final RegExp _reference = RegExp(r'^(\d?\s*\D+?)(\s+\d[\s\S]*)?$');

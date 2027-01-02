@@ -105,7 +105,7 @@ class CommentaryNoteAnchor {
   String get sectionLabel => section == 0 ? tr('commentary.commentary_note_anchor.inleiding') : tr('commentary.commentary_note_anchor.vers', {'section': section});
 
   /// Where the note points, for a sheet header: "Genesis 1 - Vers 3".
-  String get reference => '$book $chapter - $sectionLabel';
+  String get reference => '${refLabel('$book $chapter')} - $sectionLabel';
 
   @override
   bool operator ==(Object other) =>

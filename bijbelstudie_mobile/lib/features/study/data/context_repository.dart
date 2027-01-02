@@ -94,7 +94,8 @@ class ContextRepository {
   /// finishes.
   static const int imageLimit = 5;
 
-  Future<String?> getBookSummary(String book, {String lang = 'nl'}) async {
+  Future<String?> getBookSummary(String book, {String? language}) async {
+    final lang = language ?? appLocale.code;
     try {
       final response = await _apiClient.dio.get(
         '/summary',

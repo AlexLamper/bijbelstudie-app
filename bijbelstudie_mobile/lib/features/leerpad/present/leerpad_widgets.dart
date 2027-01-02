@@ -483,8 +483,8 @@ List<Insight> _badgesFor(
 String _labelFor(WidgetRef ref, LeerpadPassage passage) {
   final location = ref.watch(readerLocationProvider);
   return location.restored
-      ? passage.labelIn(location.versionId)
-      : passage.label;
+      ? refLabel(passage.labelIn(location.versionId))
+      : refLabel(passage.label);
 }
 
 /// A passage with its reference on top and the reading settings beside it, in a
@@ -528,10 +528,10 @@ class PassageCard extends ConsumerWidget {
           ],
         ),
         PassageText(passage: passage),
-        if (label != passage.label) ...[
+        if (label != refLabel(passage.label)) ...[
           const SizedBox(height: 8),
           Text(
-            tr('leerpad.leerpad_widgets.in-de-les-deze-vertaling-telt', {'label': passage.label}),
+            tr('leerpad.leerpad_widgets.in-de-les-deze-vertaling-telt', {'label': refLabel(passage.label)}),
             style: LesText.small,
           ),
         ],

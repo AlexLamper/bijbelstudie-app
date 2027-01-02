@@ -64,7 +64,7 @@ class _OriginalVerseSheet extends ConsumerWidget {
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
               children: [
                 Text(
-                  '${chapter.book} ${chapter.chapter}:${verse.number}',
+                  refLabel('${chapter.book} ${chapter.chapter}:${verse.number}'),
                   style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
                 ),
                 const SizedBox(height: 14),

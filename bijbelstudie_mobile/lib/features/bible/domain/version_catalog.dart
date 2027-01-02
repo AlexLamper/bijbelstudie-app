@@ -31,8 +31,12 @@ class VersionCatalog {
 
   /// Language codes in the order their groups appear. Anything not listed
   /// sorts after these, by code, so a new language cannot silently outrank
-  /// Dutch.
-  static final List<String> _languageOrder = ['nl', tr('bible.version_catalog.en')];
+  /// Dutch. In another language the reader's own comes first.
+  static final List<String> _languageOrder = [
+    if (appLocale != AppLocale.nl) appLocale.code,
+    'nl',
+    'en', // i18n-ignore
+  ];
 
   /// Popularity rank inside a language group, low number first.
   static const Map<String, int> _rank = {

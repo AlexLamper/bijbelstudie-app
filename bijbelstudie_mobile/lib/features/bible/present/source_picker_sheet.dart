@@ -616,7 +616,7 @@ class _BookRow extends ConsumerWidget {
             children: [
               Expanded(
                 child: Text(
-                  bookRef.book,
+                  bookLabel(bookRef.book),
                   style: TextStyle(
                     fontFamily: AppTheme.sansFontName,
                     fontSize: 16,

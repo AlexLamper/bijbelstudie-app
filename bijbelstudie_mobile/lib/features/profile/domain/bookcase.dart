@@ -10,7 +10,7 @@ import '../../../i18n/i18n.dart';
 /// on the website; keep the two in step.
 
 /// The short title on a book tile, as the Dutch Bible abbreviates it.
-// i18n-off: the Dutch ones; other languages come from lib/i18n/books.dart.
+// i18n-off: nothing shows these at the moment.
 const Map<String, String> spineLabels = {
   'Genesis': 'Gen', 'Exodus': 'Ex', 'Leviticus': 'Lev', 'Numeri': 'Num',
   'Deuteronomium': 'Deut', 'Jozua': 'Joz', 'Richteren': 'Richt', 'Ruth': 'Ruth',
@@ -95,7 +95,8 @@ List<String> newlyFinishedBooks({required Set<String>? before, required BiblePro
 }
 
 /// "Exodus", "Exodus en Ruth", "Exodus, Ruth en Jona", "4 boeken".
-String joinBookNames(List<String> names) {
+String joinBookNames(List<String> dutchNames) {
+  final names = dutchNames.map(bookLabel).toList(growable: false);
   if (names.isEmpty) return '';
   if (names.length == 1) return names.first;
   if (names.length > 3) return tr('profile.bookcase.boeken-2', {'names': names.length});

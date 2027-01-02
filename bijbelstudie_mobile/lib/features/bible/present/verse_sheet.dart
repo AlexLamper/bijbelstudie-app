@@ -109,7 +109,7 @@ class _VerseSheet extends ConsumerWidget {
         0;
 
     return ReaderSheetBody(
-      title: reference,
+      title: refLabel(reference),
       children: [
         Text(
           verse.text,

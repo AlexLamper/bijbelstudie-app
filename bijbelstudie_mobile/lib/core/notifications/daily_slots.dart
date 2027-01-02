@@ -34,7 +34,7 @@ RenderedVariant dayTextLine(ScheduleVerse? verse) => verse == null
         title: tr('core.notifications.daily_slots.tekst-van-de-dag'),
         body:
             '${shortenLine(verse.text, kDayTextMax - verse.reference.length - 3)}'
-            ' - ${verse.reference}',
+            ' - ${refLabel(verse.reference)}',
       );
 
 /// What the device knows about today, for the evening.

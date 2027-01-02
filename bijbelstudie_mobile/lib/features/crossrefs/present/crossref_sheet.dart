@@ -458,7 +458,7 @@ class _CrossRefRowState extends ConsumerState<_CrossRefRow> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                widget.target.label,
+                refLabel(widget.target.label),
                 style: AppTheme.body.copyWith(
                   height: 1.35,
                   color: AppTheme.tealStrong,

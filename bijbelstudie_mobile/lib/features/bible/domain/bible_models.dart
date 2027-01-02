@@ -123,7 +123,7 @@ class ChapterContent {
         : verses.where((v) => wanted.contains(v.number)).toList();
     if (copyRestricted && selected.length > maxCopyVerses) return null;
     final body = selected.map((v) => '${v.number} ${v.text}').join('\n');
-    return '$body\n\n$reference - $attribution';
+    return '$body\n\n${refLabel(reference)} - $attribution';
   }
 }
 

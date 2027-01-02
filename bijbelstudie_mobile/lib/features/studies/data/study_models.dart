@@ -137,9 +137,9 @@ class CuratedStudy {
   /// that travels. Verses are left off deliberately: this sits on one line of a
   /// card next to two other chips.
   String get scopeLabel {
-    if (lessons.isEmpty) return '$startBook $startChapter';
-    final first = lessons.first.chapterReference;
-    final last = lessons.last.chapterReference;
+    if (lessons.isEmpty) return refLabel('$startBook $startChapter');
+    final first = refLabel(lessons.first.chapterReference);
+    final last = refLabel(lessons.last.chapterReference);
     return first == last ? first : '$first - $last';
   }
 

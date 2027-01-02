@@ -251,7 +251,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
   }
 
   BookTileData _tile(BookProgress book) => BookTileData(
-        title: book.name,
+        title: bookLabel(book.name),
         art: bookArt[canonIndex[book.name]!],
         line: book.completed
             ? tr('profile.bible_progress_screen.helemaal-gelezen')
@@ -273,7 +273,7 @@ class _BibleProgressScreenState extends ConsumerState<BibleProgressScreen> {
     final q = plainText(_search.text.trim());
     final hits = [
       for (final b in p.books)
-        if (plainText(b.name).contains(q) &&
+        if ((plainText(b.name).contains(q) || plainText(bookLabel(b.name)).contains(q)) &&
             (_testament == 0 || b.isNewTestament == (_testament == 2)))
           b,
     ];

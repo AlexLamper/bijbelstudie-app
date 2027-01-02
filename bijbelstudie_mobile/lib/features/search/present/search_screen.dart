@@ -175,7 +175,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                         onTap: () => setState(() => _wholeBible = true),
                       ),
                       AppFilterPill(
-                        label: tr('search.search_screen.alleen', {'location': _scopeBook(location)}),
+                        label: tr('search.search_screen.alleen', {'book': _scopeBook(location)}),
                         selected: !_wholeBible,
                         onTap: () => setState(() => _wholeBible = false),
                       ),
@@ -238,7 +238,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(hit.reference, style: AppTheme.link),
+              Text(refLabel(hit.reference), style: AppTheme.link),
               const SizedBox(height: 2),
               Text.rich(
                 _marked(hit.text),

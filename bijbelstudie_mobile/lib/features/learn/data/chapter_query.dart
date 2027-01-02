@@ -1,5 +1,6 @@
 import '../../../core/data/bible_books.dart';
 import '../../leerpad/data/leerpad_titles.g.dart';
+import '../../../i18n/i18n.dart';
 
 /// One chapter of the Bible as something to study, by its place in the canon.
 class StudyChapter {
@@ -57,7 +58,7 @@ List<StudyChapter> chaptersFor(String query, {int limit = 3}) {
   final fits = <int>[
     if (known >= 0) known,
     for (final (i, book) in BibleBooks.all.indexed)
-      if (i != known && plainText(book).startsWith(name)) i,
+      if (i != known && (plainText(book).startsWith(name) || plainText(bookLabel(book)).startsWith(name))) i,
   ];
   return [
     for (final i in fits)

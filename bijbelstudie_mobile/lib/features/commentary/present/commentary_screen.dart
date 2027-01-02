@@ -50,7 +50,7 @@ class _CommentaryScreenState extends ConsumerState<CommentaryScreen>
                 child: Align(
                   alignment: Alignment.centerLeft,
                   child: Text(
-                    '${location.book} ${location.chapter}',
+                    refLabel('${location.book} ${location.chapter}'),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: AppTheme.h1.copyWith(fontSize: 22),

@@ -48,7 +48,7 @@ class StudyGroup {
       inviteCode: json['inviteCode'] as String?,
       assignment: weekly == null || weekly['book'] == null
           ? null
-          : '${weekly['book']} ${weekly['chapter'] ?? ''}'.trim(),
+          : refLabel('${weekly['book']} ${weekly['chapter'] ?? ''}'.trim()),
     );
   }
 }

@@ -55,7 +55,7 @@ Future<void> showChapterCard(
   closed: GuideSignal.chapterCardClosed,
   show: () => showLearnSheet<void>(
     context,
-    label: chapter.reference,
+    label: refLabel(chapter.reference),
     builder: (_) =>
         _ChapterCard(chapter: chapter, outside: context, fromGrid: fromGrid),
   ),
@@ -96,7 +96,7 @@ class _ChapterSheet extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(book, style: AppTheme.h2),
+                    Text(bookLabel(book), style: AppTheme.h2),
                     Text(
                       tr('learn.chapter_sheet.welk-hoofdstuk-wil-je-bestuderen'),
                       style: AppTheme.meta,
@@ -191,12 +191,12 @@ class _ChapterCard extends ConsumerWidget {
           ],
         ),
         const SizedBox(height: 6),
-        LearnEyebrow(chapter.reference, center: true),
+        LearnEyebrow(refLabel(chapter.reference), center: true),
         const SizedBox(height: 2),
         Semantics(
           header: true,
           child: Text(
-            chapter.title.isEmpty ? chapter.reference : chapter.title,
+            chapter.title.isEmpty ? refLabel(chapter.reference) : chapter.title,
             textAlign: TextAlign.center,
             style: AppTheme.h1,
           ),
@@ -235,7 +235,7 @@ class _ChapterCard extends ConsumerWidget {
         TourAnchor(
           id: TourAnchorIds.learnStart,
           child: LearnButton(
-            label: '${begun ? tr('learn.chapter_sheet.verder-met') : tr('learn.chapter_sheet.start')} ${chapter.reference}',
+            label: '${begun ? tr('learn.chapter_sheet.verder-met') : tr('learn.chapter_sheet.start')} ${refLabel(chapter.reference)}',
             leadingWidget: const LearnPlay(),
             onPressed: () {
               final router = GoRouter.of(context);
@@ -320,7 +320,7 @@ class ChapterGrid extends StatelessWidget {
       button: true,
       selected: chosen,
       label:
-          '$book $n${done
+          '${refLabel('$book $n')}${done
               ? tr('learn.chapter_sheet.bestudeerd')
               : seen
               ? tr('learn.chapter_sheet.gelezen')

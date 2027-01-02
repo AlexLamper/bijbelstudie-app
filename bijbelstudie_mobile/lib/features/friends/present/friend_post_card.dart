@@ -48,7 +48,7 @@ Future<void> showFriendPostMoreSheet(
                   ClipboardData(
                     text: reference == null || reference.isEmpty
                         ? post.body
-                        : '${post.body}\n$reference',
+                        : '${post.body}\n${refLabel(reference)}',
                   ),
                 );
                 Navigator.of(sheetContext).pop();

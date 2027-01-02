@@ -1205,7 +1205,7 @@ class _NavigatorRow extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                 ),
-                Text(entry.reference, style: AppTheme.caption),
+                Text(refLabel(entry.reference), style: AppTheme.caption),
               ],
             ),
           ),

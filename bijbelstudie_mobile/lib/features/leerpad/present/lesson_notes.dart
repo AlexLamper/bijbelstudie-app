@@ -62,7 +62,7 @@ String lessonNoteText({
       [
         _notesHeading,
         for (final n in notes)
-          n.reference.isEmpty ? '- ${n.text}' : '- ${n.reference}: ${n.text}',
+          n.reference.isEmpty ? '- ${n.text}' : '- ${refLabel(n.reference)}: ${n.text}',
       ].join('\n'),
   ].join('\n\n');
   final old = before.trim();
@@ -180,7 +180,7 @@ class _NoteSheetState extends State<_NoteSheet> {
         builder: (context, list, _) => Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            LesEyebrow(widget.reference),
+            LesEyebrow(refLabel(widget.reference)),
             const SizedBox(height: 2),
             Text(tr('leerpad.lesson_notes.notitie'), style: LesText.title),
             const SizedBox(height: 10),
@@ -259,7 +259,7 @@ class _Row extends StatelessWidget {
             children: [
               if (note.reference.isNotEmpty)
                 Text(
-                  note.reference,
+                  refLabel(note.reference),
                   style: LesText.small.copyWith(fontWeight: FontWeight.w700),
                 ),
               Text(note.text, style: LesText.p.copyWith(color: AppTheme.ink)),

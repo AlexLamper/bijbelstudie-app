@@ -169,7 +169,7 @@ abstract final class BadgeCatalog {
   static final Map<String, BadgeDefinition> serverBadges = {
     'streak30': BadgeDefinition(
       id: 'streak30',
-      label: '30-dagenreeks',
+      label: tr('profile.profile_stats.30-dagenreeks'),
       description: tr('profile.profile_stats.30-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
@@ -179,7 +179,7 @@ abstract final class BadgeCatalog {
     ),
     'streak60': BadgeDefinition(
       id: 'streak60',
-      label: '60-dagenreeks',
+      label: tr('profile.profile_stats.60-dagenreeks'),
       description: tr('profile.profile_stats.60-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
@@ -189,7 +189,7 @@ abstract final class BadgeCatalog {
     ),
     'streak90': BadgeDefinition(
       id: 'streak90',
-      label: '90-dagenreeks',
+      label: tr('profile.profile_stats.90-dagenreeks'),
       description: tr('profile.profile_stats.90-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,
@@ -199,7 +199,7 @@ abstract final class BadgeCatalog {
     ),
     'streak120': BadgeDefinition(
       id: 'streak120',
-      label: '120-dagenreeks',
+      label: tr('profile.profile_stats.120-dagenreeks'),
       description: tr('profile.profile_stats.120-dagen-op-rij'),
       icon: Icons.whatshot_outlined,
       tone: BadgeTone.flame,

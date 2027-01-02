@@ -72,9 +72,9 @@ class FriendMilestoneTile extends StatelessWidget {
 
 /// Badges only the server awards, with the copy of its `lib/badgeCatalog.ts`.
 final _serverOnly = <String, (String, String, IconData, BadgeTone)>{
-  'streak60': ('60-dagenreeks', tr('friends.friend_milestone_tile.60-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
-  'streak90': ('90-dagenreeks', tr('friends.friend_milestone_tile.90-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
-  'streak120': ('120-dagenreeks', tr('friends.friend_milestone_tile.120-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
+  'streak60': (tr('friends.friend_milestone_tile.60-dagenreeks'), tr('friends.friend_milestone_tile.60-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
+  'streak90': (tr('friends.friend_milestone_tile.90-dagenreeks'), tr('friends.friend_milestone_tile.90-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
+  'streak120': (tr('friends.friend_milestone_tile.120-dagenreeks'), tr('friends.friend_milestone_tile.120-dagen-op-rij-gelezen'), Icons.local_fire_department, BadgeTone.flame),
   'verified': (tr('friends.friend_milestone_tile.geverifieerd'), tr('friends.friend_milestone_tile.geverifieerd-account'), Icons.verified_outlined, BadgeTone.teal),
   'contributor': (tr('friends.friend_milestone_tile.bijdrager'), tr('friends.friend_milestone_tile.schreef-mee-aan-een-studie'), Icons.volunteer_activism_outlined, BadgeTone.teal),
   'completed5': (tr('friends.friend_milestone_tile.vijf-studies-af'), tr('friends.friend_milestone_tile.5-studies-voltooid'), Icons.school_outlined, BadgeTone.ai),

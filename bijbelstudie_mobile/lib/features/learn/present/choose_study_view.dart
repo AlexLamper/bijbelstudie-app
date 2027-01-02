@@ -37,7 +37,7 @@ class _Book {
   final int position;
   final int done;
 
-  String get title => study.shortName;
+  String get title => bookLabel(study.shortName);
   String get art => bookArt[position];
   bool get old => position < 39;
   String get group =>
@@ -218,7 +218,7 @@ class _ChooseStudyViewState extends ConsumerState<ChooseStudyView> {
         : typed.replaceFirst(RegExp(r'\.?\s*\d+$'), '');
     // A book by its name first; without one, what it is about counts.
     var hits = books
-        .where((b) => plainText(b.study.title).contains(q))
+        .where((b) => plainText(b.study.title).contains(q) || plainText(b.title).contains(q))
         .toList();
     if (q.isNotEmpty && hits.isEmpty) {
       hits = books.where((b) => plainText(b.study.search).contains(q)).toList();
@@ -523,7 +523,7 @@ class _ChapterHit extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(chapter.reference, style: AppTheme.h3),
+                Text(refLabel(chapter.reference), style: AppTheme.h3),
                 if (chapter.title.isNotEmpty)
                   Text(chapter.title, style: AppTheme.meta),
               ],

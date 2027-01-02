@@ -263,7 +263,7 @@ class _BookTile extends ConsumerWidget {
 
     return Semantics(
       button: study != null,
-      label: '$book, ${_statusLabel(status)}',
+      label: '${bookLabel(book)}, ${_statusLabel(status)}',
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
         // A book the catalogue has no study for is inert rather than a tap
@@ -280,7 +280,7 @@ class _BookTile extends ConsumerWidget {
                 : null,
           ),
           child: Text(
-            book,
+            bookLabel(book),
             textAlign: TextAlign.center,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,

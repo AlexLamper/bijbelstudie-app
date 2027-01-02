@@ -22,7 +22,7 @@ import 'books.dart';
 import 'nl.g.dart';
 
 export 'app_locale.dart' show AppLocale;
-export 'books.dart' show bookLabel, bookShortLabel, refLabel;
+export 'books.dart' show bookLabel, refLabel;
 
 AppLocale _locale = AppLocale.nl;
 Map<String, String> _texts = const {};

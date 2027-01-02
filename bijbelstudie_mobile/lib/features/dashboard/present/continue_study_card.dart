@@ -97,7 +97,7 @@ class ResumeCardView extends StatelessWidget {
   Widget build(BuildContext context) {
     final target = item.kind == ResumeKind.chapter ? resumeTargetFor(item.href) : null;
     final chapter = target is ResumeChapter ? target : null;
-    final title = chapter == null ? item.title : BibleBooks.toCanonical(chapter.book);
+    final title = chapter == null ? item.title : bookLabel(BibleBooks.toCanonical(chapter.book));
     // "Les 6 van 50 · Gerechtvaardigd door geloof" -> "Les 6 van 50".
     final line = chapter == null
         ? (item.subtitle?.split(' · ').first.trim() ?? '')

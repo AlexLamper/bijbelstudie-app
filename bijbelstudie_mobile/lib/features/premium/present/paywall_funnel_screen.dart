@@ -358,7 +358,7 @@ class _BenefitsStep extends StatelessWidget {
     StudyGoal.difficultPassages => 'lamp',
     StudyGoal.dailyHabit => 'hourglass',
     StudyGoal.learnAboutJesus => 'manger',
-    StudyGoal.theology => tr('premium.paywall_funnel_screen.boek'),
+    StudyGoal.theology => 'boek', // i18n-ignore
   };
 
   @override

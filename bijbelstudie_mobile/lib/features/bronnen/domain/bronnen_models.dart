@@ -250,7 +250,7 @@ class BronRef {
   bool get hasText => isResolved && text.isNotEmpty;
 
   /// "Romeinen 14".
-  String get chapterLabel => '${bookName ?? readerBook ?? ''} $chapter'.trim();
+  String get chapterLabel => refLabel('${bookName ?? readerBook ?? ''} $chapter'.trim());
 
   factory BronRef.fromJson(Map<String, dynamic> json) {
     final bookName = _optStr(json['bookName']);

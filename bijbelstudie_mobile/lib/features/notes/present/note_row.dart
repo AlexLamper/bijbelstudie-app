@@ -99,7 +99,7 @@ class _NoteRowState extends ConsumerState<NoteRow> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           NoteMetaLine(
-            reference: note.reference,
+            reference: refLabel(note.reference),
             date: dutchRelativeDate(note.updatedAt),
             swatch: note.isHighlight
                 ? AppTheme.highlightDot(note.color.name)
@@ -206,8 +206,8 @@ class _NoteRowState extends ConsumerState<NoteRow> {
   /// which is attribution rather than text and travels freely.
   String _shareReference() {
     final anchor = _anchor;
-    if (anchor == null) return note.reference;
-    return '${note.reference} - ${commentaryDisplayName(anchor.commentaryId)}';
+    if (anchor == null) return refLabel(note.reference);
+    return '${refLabel(note.reference)} - ${commentaryDisplayName(anchor.commentaryId)}';
   }
 
   Future<void> _menu(BuildContext context, WidgetRef ref) async {

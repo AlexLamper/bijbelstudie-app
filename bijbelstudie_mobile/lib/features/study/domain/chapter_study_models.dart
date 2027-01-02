@@ -1,6 +1,7 @@
 import '../../../core/data/bible_books.dart';
 import '../../studies/data/study_models.dart';
 import 'lesson_models.dart';
+import '../../../i18n/i18n.dart';
 
 /// Studying one chapter on its own ("Bestudeer dit hoofdstuk").
 ///
@@ -71,7 +72,7 @@ class ChapterRef {
   /// Chapters in the book.
   final int chapters;
 
-  String get label => '$bookName $chapter';
+  String get label => refLabel('$bookName $chapter');
   String get route => chapterStudyRoute(book, chapter);
 
   static ChapterRef? fromJson(Object? json) {

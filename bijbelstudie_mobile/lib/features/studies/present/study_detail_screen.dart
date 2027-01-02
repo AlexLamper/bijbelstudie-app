@@ -447,7 +447,7 @@ class _LessonRow extends StatelessWidget {
             color: done ? AppTheme.inkMuted : AppTheme.inkFaint,
           );
 
-    final meta = '${lesson.reference} · ${study.minutesPerLesson} min'
+    final meta = '${refLabel(lesson.reference)} · ${study.minutesPerLesson} min'
         '${isCurrent ? tr('studies.study_detail_screen.nu') : ''}';
     final metaStyle = AppTheme.caption.copyWith(
       fontSize: 12,
@@ -748,7 +748,7 @@ class _Notes extends ConsumerWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  '${note.book} ${note.chapter}${note.verse == null ? '' : ':${note.verse}'}',
+                  refLabel('${note.book} ${note.chapter}${note.verse == null ? '' : ':${note.verse}'}'),
                   style: AppTheme.pillLabel.copyWith(color: AppTheme.teal),
                 ),
                 if (note.isStudyReflection)

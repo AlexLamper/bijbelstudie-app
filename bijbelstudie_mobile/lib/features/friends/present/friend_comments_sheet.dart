@@ -224,7 +224,7 @@ class _PostSummary extends StatelessWidget {
         ),
         if (post.reference != null && post.reference!.isNotEmpty) ...[
           const SizedBox(height: 8),
-          Text(post.reference!, style: AppTheme.meta.copyWith(fontWeight: FontWeight.w700, color: AppTheme.tealStrong)),
+          Text(refLabel(post.reference!), style: AppTheme.meta.copyWith(fontWeight: FontWeight.w700, color: AppTheme.tealStrong)),
         ],
         if (post.body.isNotEmpty) ...[
           const SizedBox(height: 4),

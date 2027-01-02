@@ -107,7 +107,7 @@ class LessonWordStep extends ConsumerWidget {
       children: [
         Eyebrow(tr('study.lesson.lesson_steps.lees-eerst-het-bijbelgedeelte')),
         const SizedBox(height: 8),
-        Text(passage.reference, style: AppTheme.displaySmall),
+        Text(refLabel(passage.reference), style: AppTheme.displaySmall),
         if (lesson.content.readingCue != null) ...[
           const SizedBox(height: 10),
           Text(lesson.content.readingCue!, style: AppTheme.bodyMuted),

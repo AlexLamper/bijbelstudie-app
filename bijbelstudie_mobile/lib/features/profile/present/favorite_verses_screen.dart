@@ -162,7 +162,7 @@ class _FavoriteVerseRow extends ConsumerWidget {
         like.text.trim(),
         [like.referenceWithVersion, if (notice != null) notice].join('\n'),
       ].where((part) => part.isNotEmpty).join('\n\n');
-      await shareRowText(context, text: text, subject: like.reference);
+      await shareRowText(context, text: text, subject: refLabel(like.reference));
       return;
     }
 

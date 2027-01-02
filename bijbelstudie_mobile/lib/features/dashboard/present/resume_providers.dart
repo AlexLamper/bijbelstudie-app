@@ -107,7 +107,7 @@ DashboardResume buildLocalResume({
     return DashboardResume(
       primary: ResumeItem(
         kind: ResumeKind.chapter,
-        title: '$book ${lastRead.chapter}',
+        title: refLabel('$book ${lastRead.chapter}'),
         subtitle: total == null ? null : tr('dashboard.resume_providers.van-hoofdstukken', {'total': read.clamp(0, total), 'total2': total}),
         progress: total == null ? null : ResumeProgress(done: read.clamp(0, total), total: total),
         cta: tr('dashboard.resume_providers.verder-lezen'),

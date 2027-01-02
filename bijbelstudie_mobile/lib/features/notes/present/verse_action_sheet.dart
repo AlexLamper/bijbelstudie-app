@@ -194,7 +194,7 @@ Future<void> showAddNoteDialog({
         ),
       ),
       builder: (sheetContext) => _NoteEditorSheet(
-        reference: headerLabel ?? reference,
+        reference: headerLabel ?? refLabel(reference),
         verseText: verseText,
         excerptNotice: excerptNotice,
       ),
@@ -268,7 +268,7 @@ Future<void> showEditNoteDialog({
       ),
     ),
     builder: (sheetContext) => _NoteEditorSheet(
-      reference: note.reference,
+      reference: refLabel(note.reference),
       verseText: note.verseText,
       initialText: note.noteText,
     ),

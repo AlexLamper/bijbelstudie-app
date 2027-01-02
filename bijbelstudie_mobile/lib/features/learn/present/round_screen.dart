@@ -886,7 +886,7 @@ class _RoundScreenState extends ConsumerState<RoundScreen> {
     final ex = turn.exercise;
     final text = [
       feedback.explanation,
-      feedback.reference,
+      if (feedback.reference case final reference?) refLabel(reference),
     ].whereType<String>().where((s) => s.isNotEmpty).join(' - ');
     final passage = VerseReference.parse(feedback.reference);
     // An order question shows its answer in the list itself.

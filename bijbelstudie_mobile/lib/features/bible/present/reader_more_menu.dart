@@ -56,7 +56,7 @@ class ReaderMoreButton extends ConsumerWidget {
         ref.read(pendingNotesTabProvider.notifier).set(NotesTab.bookmarks);
         context.go('/notes');
       case _MoreAction.share:
-        final reference = '${location.book} ${location.chapter}';
+        final reference = refLabel('${location.book} ${location.chapter}');
         shareRowText(context, text: '$reference\n${chapterLink(location)}', subject: reference);
     }
   }

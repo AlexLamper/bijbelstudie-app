@@ -58,7 +58,7 @@ class LessonContextStep extends ConsumerWidget {
       children: [
         Eyebrow(tr('study.lesson.step_context.bijbelse-context')),
         const SizedBox(height: 6),
-        Text(bookName, style: AppTheme.displaySmall),
+        Text(bookLabel(bookName), style: AppTheme.displaySmall),
         const SizedBox(height: 16),
 
         if (images != null)

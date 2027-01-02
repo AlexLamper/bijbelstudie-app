@@ -358,7 +358,7 @@ class _TranslationPickerState extends State<TranslationPicker> {
     // Start expanded when the reader's own choice lives in this section -
     // their pick should never be hidden from them.
     _otherExpanded = widget.sources.any(
-      (s) => s.language != 'nl' && s.id == widget.selected,
+      (s) => s.language != appLocale.code && s.id == widget.selected,
     );
   }
 
@@ -366,8 +366,8 @@ class _TranslationPickerState extends State<TranslationPicker> {
   Widget build(BuildContext context) {
     // Dutch first: this is a Dutch app, and the other languages are the
     // exception a reader goes looking for.
-    final dutch = widget.sources.where((s) => s.language == 'nl').toList(growable: false);
-    final other = widget.sources.where((s) => s.language != 'nl').toList(growable: false);
+    final dutch = widget.sources.where((s) => s.language == appLocale.code).toList(growable: false);
+    final other = widget.sources.where((s) => s.language != appLocale.code).toList(growable: false);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,

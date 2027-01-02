@@ -61,7 +61,7 @@ class _ChapterMarksSheet extends ConsumerWidget {
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
               child: Text(
-                '$book $chapter',
+                refLabel('$book $chapter'),
                 style: AppTheme.h3.copyWith(color: AppTheme.tealStrong),
               ),
             ),
@@ -135,7 +135,7 @@ class _MarkRow extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(note.reference, style: AppTheme.bodyStrong),
+                  Text(refLabel(note.reference), style: AppTheme.bodyStrong),
                   if (bodyText.isNotEmpty) ...[
                     const SizedBox(height: 4),
                     Text(

@@ -586,7 +586,7 @@ class _TranslationStep extends ConsumerWidget {
     final known = {for (final c in _choices) c.$1};
     final extras = [
       for (final v in versions ?? const <BibleSource>[])
-        if (v.language == 'nl' && !known.contains(v.id)) (v.id, v.name),
+        if (v.language == appLocale.code && !known.contains(v.id)) (v.id, v.name),
     ];
     // (answer key, translation id or null for unsure, label)
     final choices = <(int, String?, String)>[

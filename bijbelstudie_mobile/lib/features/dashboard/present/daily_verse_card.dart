@@ -339,7 +339,7 @@ class _DailyVerseCardState extends ConsumerState<DailyVerseCard> {
         ? box.localToGlobal(Offset.zero) & box.size
         : null;
     final messenger = ScaffoldMessenger.maybeOf(buttonContext);
-    final source = version.isEmpty ? reference : '$reference ($version)';
+    final source = version.isEmpty ? refLabel(reference) : '${refLabel(reference)} ($version)';
     try {
       // A 9:16 status image on the day's photo, the way
       // YouVersion shares a verse; the text beside it is only where it came
@@ -551,7 +551,7 @@ class _VerseFace extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            version.isEmpty ? reference : '$reference $version',
+                            version.isEmpty ? refLabel(reference) : '${refLabel(reference)} $version',
                             style: AppTheme.h3.copyWith(
                               color: Colors.white,
                               fontSize: expanded ? 18 : 16,

@@ -173,7 +173,7 @@ class DailyVerseShareCanvas extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final label = version.isEmpty ? reference : '$reference $version';
+    final label = version.isEmpty ? refLabel(reference) : '${refLabel(reference)} $version';
     final notice = attribution;
     return Stack(
       fit: StackFit.expand,
