@@ -8,6 +8,7 @@
 library;
 
 import 'verse_numbering.dart';
+import '../../../i18n/content.dart';
 import '../../../i18n/i18n.dart';
 
 /// A stretch of verses in one chapter. The book defaults to the course's book.
@@ -427,7 +428,7 @@ LeerpadStep _step(Map<String, dynamic> j, String book) {
           for (final s in (j['scenes'] as List).cast<Map<String, dynamic>>())
             LeerpadScene(
               title: s['title'] as String,
-              ref: s['ref'] as String,
+              ref: ownRef(content.defaultBible, s['ref'] as String, book),
               icon: s['icon'] as String? ?? 'book',
               place: s['place'] as String?,
               visual:

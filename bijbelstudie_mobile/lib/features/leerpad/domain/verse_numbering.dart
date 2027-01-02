@@ -8,19 +8,19 @@
 /// Canisiusbijbel (Dec 2026). Keep in step with `lib/leerpad/verseNumbering.ts` in the
 /// website repo.
 /// An unknown translation keeps the numbers of the lesson.
+///
+/// The own Bible of another language (bsb, rv1909, ...) follows its table
+/// instead of the rules here: [tellingen], generated from the website's.
 library;
 
 import '../../../i18n/i18n.dart';
+import 'telling.g.dart';
 
 /// Verses of one chapter, [from] up to and including [to].
 typedef VersePiece = ({int chapter, int from, int to});
 
 const _english = {
   'asv',
-  'lsg1910',
-  'blivre',
-  'rv1909',
-  'bsb',
   'canisiusbijbel',
   'coverdale',
   'elberfelder_1905',
@@ -245,63 +245,6 @@ const _nbgHaggai = <int, List<List<int>>>{
   ],
 };
 
-/// Reina-Valera 1909 counts like the English Bibles, except in these chapters.
-/// No rows: the numbers of the lesson. Checked against its text (Jan 2027).
-const _rv1909 = <String, Map<int, List<List<int>>>>{
-  '1 Samuël': {24: []},
-  'Numeri': {
-    12: [
-      [15, 12, 0],
-      [999, 13, -15],
-    ],
-    13: [
-      [999, 13, 1],
-    ],
-    29: [
-      [39, 29, 0],
-      [999, 30, -39],
-    ],
-    30: [
-      [999, 30, 1],
-    ],
-  },
-  '2 Samuël': {
-    20: [
-      [25, 20, 0],
-      [999, 20, -1],
-    ],
-  },
-  '2 Kronieken': {
-    33: [
-      [22, 33, 0],
-      [999, 33, -1],
-    ],
-  },
-  'Job': {
-    35: [
-      [15, 35, 0],
-      [999, 35, -1],
-    ],
-    39: [],
-    40: [
-      [19, 40, 0],
-      [999, 41, -19],
-    ],
-  },
-  'Hosea': {12: []},
-  'Jona': {
-    1: [
-      [16, 1, 0],
-      [999, 2, -16],
-    ],
-    2: [
-      [999, 2, 1],
-    ],
-  },
-  'Handelingen': {19: []},
-  '2 Korinthe': {13: []},
-};
-
 /// One verse of a lesson in the numbering of [versionId].
 VersePiece _verse(String versionId, String book, int chapter, int verse) {
   final english = _english.contains(versionId);
@@ -319,8 +262,7 @@ VersePiece _verse(String versionId, String book, int chapter, int verse) {
   }
   var rows = const <List<int>>[];
   if (english) {
-    final own = versionId == 'rv1909' ? (_rv1909[book]?[chapter]) : null;
-    rows = own ?? _moved[book]?[chapter] ?? rows;
+    rows = _moved[book]?[chapter] ?? rows;
   } else if (versionId == 'nbg51' && book == 'Haggaï') {
     rows = _nbgHaggai[chapter] ?? rows;
   }
@@ -332,6 +274,20 @@ VersePiece _verse(String versionId, String book, int chapter, int verse) {
   return (chapter: chapter, from: verse, to: verse);
 }
 
+/// One verse in the numbering of an own Bible with the table [moved].
+VersePiece _ownVerse(Map<String, String> moved, int chapter, int verse) {
+  (int, int)? at(int v) {
+    final to = moved['$chapter:$v']?.split(':');
+    return to == null ? null : (int.parse(to[0]), int.parse(to[1]));
+  }
+
+  final (c, from) = at(verse) ?? (chapter, verse);
+  // A verse that is two there: it runs up to where the next one starts.
+  final next = at(verse + 1);
+  final two = next != null && next.$1 == c && next.$2 - 1 > from;
+  return (chapter: c, from: from, to: two ? next.$2 - 1 : from);
+}
+
 /// The passage in the numbering of [versionId]: one piece, or two when it runs
 /// over the end of a chapter there.
 List<VersePiece> versePieces(
@@ -341,9 +297,12 @@ List<VersePiece> versePieces(
   int from,
   int to,
 ) {
+  final table = tellingen[versionId];
   final pieces = <VersePiece>[];
   for (var verse = from; verse <= to; verse++) {
-    final next = _verse(versionId, book, chapter, verse);
+    final next = table == null
+        ? _verse(versionId, book, chapter, verse)
+        : _ownVerse(table[book] ?? const {}, chapter, verse);
     final last = pieces.lastOrNull;
     if (last != null && last.chapter == next.chapter) {
       pieces.last = (
@@ -356,6 +315,33 @@ List<VersePiece> versePieces(
     }
   }
   return pieces;
+}
+
+/// The reference above a scene ("Psalm 51:5-8, 12"), written in the numbering
+/// of the lesson, as the own Bible of a language has it. The German lessons
+/// carry the German book name in [ref], so [book] comes along. Unchanged for a
+/// Bible without a table, so always in Dutch.
+String ownRef(String versionId, String ref, String book) {
+  final match = RegExp(r'^(.+?) (\d+)([:,])(\d.*)$').firstMatch(ref);
+  if (match == null || !tellingen.containsKey(versionId)) return ref;
+  final chapter = int.parse(match[2]!);
+  final colon = match[3]!;
+  int? shown;
+  final rest = match[4]!.replaceAllMapped(RegExp(r'(\d+)(?:-(\d+))?'), (m) {
+    final from = int.parse(m[1]!);
+    final to = int.parse(m[2] ?? m[1]!);
+    final pieces = versePieces(versionId, book, chapter, from, to);
+    final first = pieces.first, last = pieces.last;
+    final start = shown == null || shown == first.chapter
+        ? '${first.from}'
+        : '${first.chapter}$colon${first.from}';
+    shown ??= first.chapter;
+    final end = last.chapter == first.chapter
+        ? '${last.to}'
+        : '${last.chapter}$colon${last.to}';
+    return end == '${first.from}' ? start : '$start-$end';
+  });
+  return '${match[1]} $shown$colon$rest';
 }
 
 /// "Psalmen 51:1-2", or "Job 38:39-41 en 39:1-2".

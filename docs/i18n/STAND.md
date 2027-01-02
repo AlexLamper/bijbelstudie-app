@@ -68,8 +68,9 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
 - [x] Engels: `en.json` is volledig; `--check` is groen
 
 - [x] Spaans, Portugees en Frans: woordenboek volledig (1.301 sleutels van de website, de rest met de hand), `--check` groen
-- [x] Standaardbijbels Reina-Valera 1909, Bíblia Livre en Louis Segond 1910; ze tellen als de Engelse, RV1909 met een
-      eigen lijstje uitzonderingen (`verse_numbering.dart`)
+- [x] Standaardbijbels Reina-Valera 1909, Bíblia Livre en Louis Segond 1910
+- [x] Versnummers van `luther1912`, `bsb`, `rv1909`, `blivre` en `lsg1910` uit de tabellen van de website (`telling.g.dart`, opnieuw
+      maken met `python3 scripts/i18n/telling.py <website-repo>`), ook de verwijzingen boven de scènes
 - [x] Winkelteksten `docs/i18n/winkel/{es,pt,fr}.md`; plaatsnamen in `scripts/i18n/places/` (de website heeft ze nog niet)
 
 - [x] "Studie" heet in het Engels overal "Study" (beide tabbladen, paginatitel van Mijn pad en van een studie).
@@ -85,12 +86,10 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
 - [ ] Portugese en Franse lessen zijn op de website nog niet compleet; ontbrekende studies toont de app in het Engels.
       Draai `lessen.py` opnieuw zodra ze af zijn, en dien de winkelteksten pas daarna in
 - [ ] Spaans, Portugees en Frans laten nalezen door iemand die de taal spreekt
-- [ ] `verseNumbering.ts` op de website kent `rv1909`, `blivre` en `lsg1910` niet
 - [ ] Op een echt toestel kijken in elke taal: lange woorden, afgebroken knoppen, appnaam, widget
 - [ ] Overgenomen Duitse teksten nalezen op hun plek
 - [ ] Gedeelde links (App Links / Universal Links) voor de bibleleap-adressen; nu openen die in de browser
 - [ ] Het filmpje van de widget-uitleg (`assets/videos/`) is Nederlands; ook winkelschermafbeeldingen ontbreken
-- [ ] `verse_numbering.ts` op de website kent `bsb` niet, terwijl die Engels telt (Psalm 51 heeft 19 verzen); de app wel
 - [ ] "{kind} bij {reference} verwijderen" krijgt de soort in kleine letters (`note_row.dart`)
 - [ ] `friend_suggestions_section.dart` kort "gezamenlijke vrienden" alleen in het Nederlands in
 
