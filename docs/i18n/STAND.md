@@ -72,6 +72,10 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
       eigen lijstje uitzonderingen (`verse_numbering.dart`)
 - [x] Winkelteksten `docs/i18n/winkel/{es,pt,fr}.md`; plaatsnamen in `scripts/i18n/places/` (de website heeft ze nog niet)
 
+- [x] "Studie" heet in het Engels overal "Study" (beide tabbladen, paginatitel van Mijn pad en van een studie).
+      "Leap" hoort alleen bij de merknaam: het opstartscherm toont in elke andere taal "BibleLeap", ook in het Duits.
+      es, pt en fr hadden al het gewone woord; Duits gebruikt terecht "Studie"
+
 ## Nog te doen
 
 - [ ] **Eerst:** de `<taal>.bibleleap.app`-sites bestaan nog niet (de en en gaven 404). Zonder die sites kan een
@@ -81,8 +85,6 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
 - [ ] Portugese en Franse lessen zijn op de website nog niet compleet; ontbrekende studies toont de app in het Engels.
       Draai `lessen.py` opnieuw zodra ze af zijn, en dien de winkelteksten pas daarna in
 - [ ] Spaans, Portugees en Frans laten nalezen door iemand die de taal spreekt
-- [ ] Engels: de tabbladen "Studie" heten "Leap" (`reader_header.studie`, `app_router.studie`, overgenomen van het logo
-      op de website); es, pt en fr hebben daar wel het gewone woord
 - [ ] `verseNumbering.ts` op de website kent `rv1909`, `blivre` en `lsg1910` niet
 - [ ] Op een echt toestel kijken in elke taal: lange woorden, afgebroken knoppen, appnaam, widget
 - [ ] Overgenomen Duitse teksten nalezen op hun plek
