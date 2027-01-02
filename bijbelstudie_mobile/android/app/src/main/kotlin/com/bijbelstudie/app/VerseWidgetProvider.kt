@@ -269,6 +269,7 @@ class VerseWidgetProvider : HomeWidgetProvider() {
             "luther1912" to "LUT",
             "bsb" to "BSB",
             "rv1909" to "RV1909",
+            "blivre" to "BLIVRE",
             "kjv" to "KJV",
             "web" to "WEB",
         )
@@ -297,6 +298,10 @@ class VerseWidgetProvider : HomeWidgetProvider() {
             "en" to Language(
                 "https://en.bibleleap.app", "bsb", "VERSE OF THE DAY", "widget_verse_en",
                 offline("Your word is a lamp to my feet and a light to my path.", "Psalm 119:105", "bsb"),
+            ),
+            "pt" to Language(
+                "https://pt.bibleleap.app", "blivre", "VERS\u00cdCULO DO DIA", "widget_verse_pt",
+                offline("Tua palavra \u00e9 l\u00e2mpada para meus p\u00e9s e luz para meu caminho.", "Salmos 119:105", "blivre"),
             ),
             "es" to Language(
                 "https://es.bibleleap.app", "rv1909", "VERS\u00cdCULO DEL D\u00cdA", "widget_verse_es",

@@ -35,6 +35,7 @@ private var language: Language {
     case "nl": return dutch
     case "de": return german
     case "es": return spanish
+    case "pt": return portuguese
     default: return english
     }
 }
@@ -57,6 +58,7 @@ struct Verse: Codable {
         case "luther1912": return "LUT"
         case "bsb": return "BSB"
         case "rv1909": return "RV1909"
+        case "blivre": return "BLIVRE"
         case "kjv": return "KJV"
         case "web": return "WEB"
         default: return ""
@@ -116,6 +118,14 @@ private let spanish = Language(
     offline: [
         psalm(119, 105, "Salmos 119:105", "rv1909", "Lámpara es á mis pies tu palabra, y lumbrera á mi camino."),
         psalm(23, 1, "Salmos 23:1", "rv1909", "Jehová es mi pastor; nada me faltará."),
+    ])
+
+private let portuguese = Language(
+    site: "https://pt.bibleleap.app", bible: "blivre", title: "VERSÍCULO DO DIA",
+    name: "Versículo do dia", about: "Um versículo por dia na sua tela inicial.", cacheKey: "widget_verse_pt",
+    offline: [
+        psalm(119, 105, "Salmos 119:105", "blivre", "Tua palavra é lâmpada para meus pés e luz para meu caminho."),
+        psalm(23, 1, "Salmos 23:1", "blivre", "Salmo de Davi: O SENHOR é meu pastor, nada me faltará."),
     ])
 
 private func dayNumber(_ date: Date) -> Int {

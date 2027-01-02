@@ -21,7 +21,7 @@ out = ['// Written by scripts/i18n/lessen.py. Do not edit.', '',
        '/// The lesson titles of `leerpad_titles.g.dart` in the other languages.',
        'const leerpadTitlesIntl = <String, Map<String, Map<int, String>>>{']
 missing = {}
-for lang in ('de', 'en', 'es'):
+for lang in ('de', 'en', 'es', 'pt'):
     target = f'{app}/assets/leerpad/{lang}'
     os.makedirs(target, exist_ok=True)
     out.append(f"  '{lang}': {{")

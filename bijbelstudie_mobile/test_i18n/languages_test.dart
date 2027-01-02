@@ -98,7 +98,7 @@ void main() {
 
   test('a translated text has exactly the places of the Dutch one', () {
     final place = RegExp(r'\{\w+\}');
-    for (final code in ['de', 'en', 'es']) {
+    for (final code in ['de', 'en', 'es', 'pt']) {
       expect(_dict(code).keys, unorderedEquals(nlTexts.keys), reason: code);
       _dict(code).forEach((key, text) {
         expect(place.allMatches(text).map((m) => m[0]).toSet(), place.allMatches(nlTexts[key]!).map((m) => m[0]).toSet(),
@@ -136,6 +136,24 @@ void main() {
     expect(refLabel('Psalmen 23:1'), 'Salmo 23:1');
     expect(lessonTitles.keys, leerpadTitles.keys);
     expect(versePieces('rv1909', 'Psalmen', 51, 3, 3).single.from, 1);
+  });
+
+  test('pt: own server, Bible, books and lessons', () {
+    setLocale(AppLocale.pt, _dict('pt'));
+    expect(chooseLocale(device: 'pt_BR'), AppLocale.pt);
+    expect(AppConfig.siteUrl, 'https://pt.bibleleap.app');
+    expect(content.bible('statenvertaling'), 'blivre');
+    expect(BibleBooks.chaptersIn('Joël'), 3);
+    expect(BibleBooks.all.map(bookLabel).toSet(), hasLength(66));
+    for (final book in BibleBooks.all) {
+      final once = refLabel('$book 3:16');
+      expect(refLabel(once), once);
+      expect(chaptersFor('${bookLabel(book)} 1', limit: 66).map((c) => c.book), contains(book));
+    }
+    expect(refLabel('Johannes 3:16'), 'João 3:16');
+    expect(refLabel('Psalmen 23:1'), 'Salmo 23:1');
+    expect(lessonTitles.keys, leerpadTitles.keys);
+    expect(versePieces('blivre', 'Psalmen', 51, 3, 3).single.from, 1);
   });
 
   group('German', () {
