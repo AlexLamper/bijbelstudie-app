@@ -136,6 +136,8 @@ Verdict judge(StringLiteral node, String text) {
   final sentence = !RegExp(r'^[/#@]\w').hasMatch(t) && t.contains(' ') && _word.hasMatch(t) && !t.contains('://');
   if (RegExp(r'^(https?:|mailto:|tel:|/|#|@|\.|assets/|package:|\?|&)').hasMatch(t) && !sentence) return Verdict.code;
   if (RegExp(r'^[\w.-]+\.(png|jpg|svg|webp|wav|mp3|json|mp4|ttf|db|com|io|nl|org)$').hasMatch(t)) return Verdict.code;
+  // "30-dagenreeks"
+  if (RegExp(r'^\d+-dag').hasMatch(t)) return Verdict.text;
   if (RegExp(r'^[a-z0-9]+([_.:/-][a-z0-9]*)+$').hasMatch(t)) return Verdict.code;
   if (RegExp(r'^[a-z]+([A-Z][a-z0-9]*)+$').hasMatch(t)) return Verdict.code;
   if (RegExp(r'^(CREATE|SELECT|DELETE|INSERT|UPDATE|ALTER|DROP|PRAGMA) ').hasMatch(t)) return Verdict.code;
@@ -143,6 +145,9 @@ Verdict judge(StringLiteral node, String text) {
 
   final method = node.thisOrAncestorOfType<MethodDeclaration>();
   if (method?.name.lexeme == 'toString' && RegExp(r'^\w+(\(|:)').hasMatch(t)) return Verdict.code;
+
+  // ['nl', 'en']: languages, not the word "en".
+  if (RegExp(r'^[a-z]{2}$').hasMatch(text) && node.parent is ListLiteral) return Verdict.code;
 
   bool? shown;
   AstNode child = node;

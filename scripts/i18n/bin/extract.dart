@@ -5,7 +5,7 @@
 ///   dart run bin/extract.dart --write         rewrite the files
 ///   dart run bin/extract.dart --doubt         also list the strings it left alone but that look like text
 ///
-/// Run from `scripts/i18n`, after `flutter pub get` in `bijbelstudie_mobile`.
+/// Run it from `scripts/i18n`, after `flutter pub get` in `bijbelstudie_mobile`.
 /// Re-runnable on purpose: `main` keeps getting plain Dutch text. After a merge
 /// run it again and only the new text moves. nl.json holds the exact characters
 /// that stood in the code, and `bin/prove.dart` proves it.
@@ -30,7 +30,7 @@ import 'package:bijbelstudie_i18n/rules.dart';
 import 'package:bijbelstudie_i18n/strings.dart';
 import 'package:path/path.dart' as p;
 
-final app = p.normalize(p.absolute('../../bijbelstudie_mobile'));
+final app = p.normalize(p.join(p.dirname(p.fromUri(Platform.script)), '../../../bijbelstudie_mobile'));
 final nlFile = File(p.join(app, 'assets/i18n/nl.json'));
 final nlDart = File(p.join(app, 'lib/i18n/nl.g.dart'));
 
@@ -99,6 +99,12 @@ Future<void> main(List<String> args) async {
   nlFile.parent.createSync(recursive: true);
   nlFile.writeAsStringSync('${const JsonEncoder.withIndent('  ').convert(sorted)}\n');
   nlDart.writeAsStringSync(nlSource(sorted));
+  // The other languages drop what Dutch dropped; bin/translate.dart fills them.
+  for (final f in nlFile.parent.listSync().whereType<File>()) {
+    if (!f.path.endsWith('.json') || p.equals(f.path, nlFile.path)) continue;
+    final other = (jsonDecode(f.readAsStringSync()) as Map)..removeWhere((key, _) => !sorted.containsKey(key));
+    f.writeAsStringSync('${const JsonEncoder.withIndent('  ').convert(other)}\n');
+  }
   print('${report.length} teksten verplaatst uit $changed bestanden; nl.json heeft nu ${sorted.length} sleutels');
 }
 
