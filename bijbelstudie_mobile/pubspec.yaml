@@ -106,6 +106,7 @@ flutter:
     - assets/i18n/en.json
     - assets/i18n/es.json
     - assets/i18n/pt.json
+    - assets/i18n/fr.json
     - assets/images/
     - assets/images/daytext/
     - assets/leerpad/
@@ -115,6 +116,7 @@ flutter:
     - assets/leerpad/en/
     - assets/leerpad/es/
     - assets/leerpad/pt/
+    - assets/leerpad/fr/
     # Background music (Pro): six public-domain / CC0 loops, ~9 MB. Sources
     # and licences in lib/features/music/data/music_tracks.dart.
     - assets/music/

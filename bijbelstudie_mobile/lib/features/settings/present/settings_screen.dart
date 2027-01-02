@@ -1546,6 +1546,7 @@ class _LanguageSectionState extends State<_LanguageSection> {
       (AppLocale.en, 'English'), // i18n-ignore
       (AppLocale.es, 'Español'), // i18n-ignore
       (AppLocale.pt, 'Português'), // i18n-ignore
+      (AppLocale.fr, 'Français'), // i18n-ignore
     ];
     return _SettingsGroup(
       title: tr('settings.settings_screen.taal'),

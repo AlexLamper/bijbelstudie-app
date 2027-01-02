@@ -9,7 +9,8 @@ enum AppLocale {
   de('de', 'DE', decimal: ',', thousands: '.', timeZone: 'Europe/Berlin'),
   en('en', 'US', decimal: '.', thousands: ',', timeZone: 'America/New_York'),
   es('es', 'ES', decimal: ',', thousands: '.', timeZone: 'Europe/Madrid'),
-  pt('pt', 'BR', decimal: ',', thousands: '.', timeZone: 'America/Sao_Paulo');
+  pt('pt', 'BR', decimal: ',', thousands: '.', timeZone: 'America/Sao_Paulo'),
+  fr('fr', 'FR', decimal: ',', thousands: '\u202f', timeZone: 'Europe/Paris');
 
   const AppLocale(
     this.code,
@@ -42,7 +43,7 @@ enum AppLocale {
 
 /// Languages every reader may get: the app follows the phone, and Instellingen
 /// can overrule it.
-const Set<AppLocale> _released = {AppLocale.nl, AppLocale.de, AppLocale.en, AppLocale.es, AppLocale.pt};
+const Set<AppLocale> _released = {AppLocale.nl, AppLocale.de, AppLocale.en, AppLocale.es, AppLocale.pt, AppLocale.fr};
 
 /// `--dart-define=APP_LOCALE=de` builds the app in one language, whatever else
 /// is set.

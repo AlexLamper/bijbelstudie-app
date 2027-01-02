@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="verse_widget_description">Chaque jour un verset sur ton écran d’accueil</string>
+    <string name="verse_widget_title">Verset du jour</string>
+</resources>

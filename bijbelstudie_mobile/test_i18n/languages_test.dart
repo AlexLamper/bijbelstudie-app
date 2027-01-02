@@ -35,7 +35,7 @@ void main() {
       expect(chooseLocale(device: 'de_AT'), AppLocale.de);
       expect(chooseLocale(device: 'en_GB'), AppLocale.en);
       expect(chooseLocale(device: 'nl_BE'), AppLocale.nl);
-      expect(chooseLocale(device: 'fr'), AppLocale.en);
+      expect(chooseLocale(device: 'it'), AppLocale.en);
       expect(chooseLocale(), AppLocale.nl);
       expect(chooseLocale(device: 'und'), AppLocale.nl);
     });
@@ -98,7 +98,7 @@ void main() {
 
   test('a translated text has exactly the places of the Dutch one', () {
     final place = RegExp(r'\{\w+\}');
-    for (final code in ['de', 'en', 'es', 'pt']) {
+    for (final code in ['de', 'en', 'es', 'pt', 'fr']) {
       expect(_dict(code).keys, unorderedEquals(nlTexts.keys), reason: code);
       _dict(code).forEach((key, text) {
         expect(place.allMatches(text).map((m) => m[0]).toSet(), place.allMatches(nlTexts[key]!).map((m) => m[0]).toSet(),
@@ -154,6 +154,24 @@ void main() {
     expect(refLabel('Psalmen 23:1'), 'Salmo 23:1');
     expect(lessonTitles.keys, leerpadTitles.keys);
     expect(versePieces('blivre', 'Psalmen', 51, 3, 3).single.from, 1);
+  });
+
+  test('fr: own server, Bible, books and lessons', () {
+    setLocale(AppLocale.fr, _dict('fr'));
+    expect(chooseLocale(device: 'fr_FR'), AppLocale.fr);
+    expect(AppConfig.siteUrl, 'https://fr.bibleleap.app');
+    expect(content.bible('statenvertaling'), 'lsg1910');
+    expect(BibleBooks.chaptersIn('Joël'), 3);
+    expect(BibleBooks.all.map(bookLabel).toSet(), hasLength(66));
+    for (final book in BibleBooks.all) {
+      final once = refLabel('$book 3:16');
+      expect(refLabel(once), once);
+      expect(chaptersFor('${bookLabel(book)} 1', limit: 66).map((c) => c.book), contains(book));
+    }
+    expect(refLabel('Johannes 3:16'), 'Jean 3.16');
+    expect(refLabel('Psalmen 23:1'), 'Psaume 23.1');
+    expect(lessonTitles.keys, leerpadTitles.keys);
+    expect(versePieces('lsg1910', 'Psalmen', 51, 3, 3).single.from, 1);
   });
 
   group('German', () {
