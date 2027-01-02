@@ -58,12 +58,13 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
 - [x] 38 routes met voorbeeldgegevens: alle teksten en voorleeslabels gelijk aan `main`. Van ongeveer 11 daarvan
       (lespad, lessen, een studie, bibliotheek) is zonder server alleen het laden te zien; daar geldt alleen `prove.dart`
 - [x] `flutter analyze`: 6 meldingen, dezelfde als op `main`
-- [x] Duits: 1.307 teksten, bijna allemaal letterlijk van de website overgenomen
+- [x] Duits: alle 2.656 sleutels (1.307 van de website, de rest met de hand); `--check` is groen
+- [x] Engels: `en.json` is volledig; `--check` is groen
 
 ## Nog te doen
 
-- [ ] De rest van het Duits (1.348 sleutels, 1.250 verschillende teksten). Ook de overgenomen teksten nalezen op hun plek: de website
-      kan een kort woord anders bedoelen. `ken` in "hoofdstuk{ken}" wordt in het Duits leeg; wordt nu met de hand vertaald
+- [ ] Overgenomen Duitse teksten nalezen op hun plek: de website kan een kort woord anders bedoelen
+- [ ] "{kind} bij {reference} verwijderen" krijgt de soort in kleine letters (`note_row.dart`); in het Duits staat hij daarom tussen haakjes
 - [ ] Op een echt toestel kijken in het Duits: lange woorden, afgebroken knoppen
 - [ ] Server: de app praat met `www.bijbelstudie.io` en die antwoordt Nederlands. Duits vraagt een eigen adres
       (`API_BASE_URL`, `SITE_URL`, `PRIVACY_POLICY_URL`, `TERMS_OF_SERVICE_URL`). Daar komen ook vandaan: studietitels,

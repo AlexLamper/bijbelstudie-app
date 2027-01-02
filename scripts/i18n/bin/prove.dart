@@ -60,6 +60,8 @@ const rewritten = <String, List<String>>{
   'features/premium/present/pro_celebration_screen.dart': [
     'Offline lezen', 'Alle commentaren', 'Grondtekst', 'Meer AI-vragen', 'Onbeperkt notities', 'Achtergrondmuziek', //
   ],
+  // One sentence for one and one for more, instead of a Dutch "e" glued on.
+  'features/dashboard/present/widgets/home_header_actions.dart': ['', 'e', 'Vriendenkring, {} nieuw{} {}'],
   // The language and the zone themselves.
   'features/onboarding/present/setup_flow_screen.dart': ['nl'],
   'features/studies/present/study_settings_sheet.dart': ['nl', 'nl', 'nl'],

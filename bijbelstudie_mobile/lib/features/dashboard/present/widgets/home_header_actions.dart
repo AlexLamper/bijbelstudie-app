@@ -31,7 +31,9 @@ class FriendsCircleButton extends ConsumerWidget {
         button: true,
         label: badge == 0
             ? (dot ? tr('dashboard.widgets.home_header_actions.vriendenkring-er-is-iets-nieuws') : tr('dashboard.widgets.home_header_actions.vriendenkring'))
-            : tr('dashboard.widgets.home_header_actions.vriendenkring-nieuw', {'badge': badge, 'badge2': badge == 1 ? '' : 'e', 'berichten': badge == 1 ? tr('dashboard.widgets.home_header_actions.bericht') : tr('dashboard.widgets.home_header_actions.berichten')}),
+            : badge == 1
+                ? tr('dashboard.widgets.home_header_actions.vriendenkring-nieuw', {'badge': badge, 'berichten': tr('dashboard.widgets.home_header_actions.bericht')})
+                : tr('dashboard.widgets.home_header_actions.vriendenkring-nieuw-meervoud', {'badge': badge, 'berichten': tr('dashboard.widgets.home_header_actions.berichten')}),
         child: SizedBox.square(
           dimension: size,
           child: Stack(
