@@ -1,7 +1,7 @@
 # De app in andere talen (BibleLeap) - stand en vervolg
 
 Lees dit eerst in elke sessie. Doel: de Nederlandse app blijft precies zoals hij is, dezelfde code kan ook een andere
-taal tonen. Eerst Duits. De website doet hetzelfde, zie `docs/i18n/STAND.md` in de repo van de website.
+taal tonen. Duits was de eerste. De website doet hetzelfde, zie `docs/i18n/STAND.md` in de repo van de website.
 
 Werk op de branch `i18n/bibleleap`. Nooit naar `main` pushen zonder ja van Alex: dat bouwt en uploadt naar de winkels.
 
@@ -9,14 +9,14 @@ Werk op de branch `i18n/bibleleap`. Nooit naar `main` pushen zonder ja van Alex:
 
 - `lib/i18n/i18n.dart`: `tr('sleutel', {'veld': waarde})`. De taal wordt een keer gekozen, als eerste in `main()`, en
   verandert daarna niet meer. Daarom mag `tr` overal staan, ook buiten een widget.
-- Nederlands, Duits en Engels staan aan. Volgorde: `--dart-define=APP_LOCALE=de`, dan de keuze in Instellingen
+- Nederlands, Duits, Engels, Spaans, Portugees (Brazilië) en Frans staan aan. Volgorde: `--dart-define=APP_LOCALE=de`, dan de keuze in Instellingen
   (`app.locale`, geldt na opnieuw openen), dan de taal van het toestel; een onbekende taal krijgt Engels.
 - Wie de app al gebruikte toen er alleen Nederlands was, blijft Nederlands tot hij zelf kiest (zelfde account en notities).
 - Per taal (`lib/i18n/content.dart`, naast `content.ts` en `brand.ts` van de website): merk, server
-  (`de.` / `en.bibleleap.app`), standaardbijbel, commentaren, bibliotheek, socials, inzichten, Joel en Maleachi.
+  (`<taal>.bibleleap.app`), standaardbijbel, commentaren, bibliotheek, socials, inzichten, Joel en Maleachi.
   Elke taal heeft een eigen server en dus eigen accounts en tokens.
 - Lessen, lestitels en plaatsnamen: `python3 scripts/i18n/lessen.py <website-repo>` kopieert ze van de website.
-- Buiten Dart: `ios/*/{nl,de,en}.lproj`, `res/values{,-nl,-de}`, en de widgets (`app_language`).
+- Buiten Dart: `ios/*/{nl,de,en,es,pt,fr}.lproj`, `res/values{,-nl,-de,-es,-pt,-fr}`, en de widgets (`app_language`).
 - Winkelteksten: `docs/i18n/winkel/`.
 - `assets/i18n/nl.json` is de bron. Het script schrijft er `lib/i18n/nl.g.dart` van, dat in de app zit: Nederlands
   wacht op geen bestand. Andere talen zijn een asset (regel in `pubspec.yaml`); wat daar ontbreekt is Nederlands.
@@ -67,13 +67,24 @@ woordenboek `<haken>`: wat er geen heeft staat nog vast, of is inhoud.
 - [x] Duits: alle 2.656 sleutels (1.307 van de website, de rest met de hand); `--check` is groen
 - [x] Engels: `en.json` is volledig; `--check` is groen
 
+- [x] Spaans, Portugees en Frans: woordenboek volledig (1.301 sleutels van de website, de rest met de hand), `--check` groen
+- [x] Standaardbijbels Reina-Valera 1909, Bíblia Livre en Louis Segond 1910; ze tellen als de Engelse, RV1909 met een
+      eigen lijstje uitzonderingen (`verse_numbering.dart`)
+- [x] Winkelteksten `docs/i18n/winkel/{es,pt,fr}.md`; plaatsnamen in `scripts/i18n/places/` (de website heeft ze nog niet)
+
 ## Nog te doen
 
-- [ ] **Eerst:** de.bibleleap.app en en.bibleleap.app bestaan nog niet (404). Zonder die sites kan een Duitse of Engelse
-      app niets laden: niet samenvoegen met `main` voor ze live zijn, met `/api/v1`, `/api/bible/daytext` en inloggen
+- [ ] **Eerst:** de `<taal>.bibleleap.app`-sites bestaan nog niet (de en en gaven 404). Zonder die sites kan een
+      anderstalige app niets laden: niet samenvoegen met `main` voor ze live zijn, met `/api/v1`, `/api/bible/daytext` en inloggen
       met Google en Apple
 - [ ] De Android- en iOS-code (widgets, `Info.plist`, `project.pbxproj`) is niet gebouwd: hier is geen SDK
-- [ ] Op een echt toestel kijken in het Duits en Engels: lange woorden, afgebroken knoppen, appnaam, widget
+- [ ] Portugese en Franse lessen zijn op de website nog niet compleet; ontbrekende studies toont de app in het Engels.
+      Draai `lessen.py` opnieuw zodra ze af zijn, en dien de winkelteksten pas daarna in
+- [ ] Spaans, Portugees en Frans laten nalezen door iemand die de taal spreekt
+- [ ] Engels: de tabbladen "Studie" heten "Leap" (`reader_header.studie`, `app_router.studie`, overgenomen van het logo
+      op de website); es, pt en fr hebben daar wel het gewone woord
+- [ ] `verseNumbering.ts` op de website kent `rv1909`, `blivre` en `lsg1910` niet
+- [ ] Op een echt toestel kijken in elke taal: lange woorden, afgebroken knoppen, appnaam, widget
 - [ ] Overgenomen Duitse teksten nalezen op hun plek
 - [ ] Gedeelde links (App Links / Universal Links) voor de bibleleap-adressen; nu openen die in de browser
 - [ ] Het filmpje van de widget-uitleg (`assets/videos/`) is Nederlands; ook winkelschermafbeeldingen ontbreken
